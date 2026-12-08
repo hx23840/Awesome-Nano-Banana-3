@@ -1,0 +1,80 @@
+name: Submit a New Case
+description: Share a Nano Banana 3 prompt, showcase, or nominate a great X (Twitter) post
+title: "[Case]: "
+labels: ["new-case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to **Awesome Nano Banana 3**!
+        Featured creators receive permanent credit linking to their GitHub/X profile plus free creator credits on [awesomenanobanana3.com](https://awesomenanobanana3.com/?ref=github&src=issue).
+
+  - type: input
+    id: title
+    attributes:
+      label: Case Title (English / 中文)
+      placeholder: "e.g. 8K Luxury Watch Macro Shot / 8K 机械表微距棚拍"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - new-in-v3 (New in Nano Banana 3 — 8K & Transparent PNG)
+        - ecommerce (E-commerce & Product Design)
+        - character-consistency (Character & Identity Consistency)
+        - 3d-stickers (3D Figurines, Isometric & Stickers)
+        - editing (Precision Image Editing)
+        - benchmarks (Model Benchmarks — v3 vs v2.1)
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: Model Version
+      placeholder: "e.g. Nano Banana 3 / Nano Banana 2.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full Prompt
+      description: Paste the complete, reproducible prompt.
+      placeholder: "Paste full prompt here..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: images
+    attributes:
+      label: Input & Output Images
+      description: Drag and drop your output image (and optional input/reference image) below.
+      placeholder: "Drop images here..."
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: Original X (Twitter) / Source Post URL (Optional)
+      description: If you are nominating a great post from X or another platform, paste the original link so we can credit the creator properly.
+      placeholder: "https://x.com/username/status/1234567890"
+
+  - type: input
+    id: author
+    attributes:
+      label: Creator Name & Profile Link (GitHub or X)
+      placeholder: "e.g. @yourhandle — https://x.com/yourhandle"
+    validations:
+      required: true
+
+  - type: input
+    id: reward_email
+    attributes:
+      label: awesomenanobanana3.com Account Email (Optional, for Creator Credits)
+      description: Leave blank if you do not need free creator credits.
+      placeholder: "you@example.com"

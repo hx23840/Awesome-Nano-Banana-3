@@ -1,0 +1,174 @@
+{
+  "site": {
+    "brand": "Awesome Nano Banana 3",
+    "baseUrl": "https://awesomenanobanana3.com",
+    "repoSlug": "hx23840/Awesome-Nano-Banana-3",
+    "lastUpdated": "2026-12-08"
+  },
+  "categories": [
+    {
+      "id": "new-in-v3",
+      "icon": "🔥",
+      "name_en": "New in Nano Banana 3 (8K & Transparent PNG)",
+      "name_zh": "Nano Banana 3 新特性专区（8K 与透明底 PNG）",
+      "desc_en": "Showcases highlighting rumored and upcoming Nano Banana 3 capabilities: ultra-sharp 8K output and native transparent PNG assets.",
+      "desc_zh": "聚焦 Nano Banana 3 核心新能力：8K 超高清细节输出与原生透明背景 PNG 素材。"
+    },
+    {
+      "id": "ecommerce",
+      "icon": "🛍️",
+      "name_en": "E-commerce & Product Design",
+      "name_zh": "电商视觉与商业产品设计",
+      "desc_en": "Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.",
+      "desc_zh": "商业棚拍产品图、微距质感、包装样机与高转化电商场景图。"
+    },
+    {
+      "id": "character-consistency",
+      "icon": "👤",
+      "name_en": "Character & Identity Consistency",
+      "name_zh": "人物与 IP 一致性",
+      "desc_en": "Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.",
+      "desc_zh": "多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。"
+    },
+    {
+      "id": "3d-stickers",
+      "icon": "🎨",
+      "name_en": "3D Figurines, Isometric & Stickers",
+      "name_zh": "3D 盲盒手办、微缩景观与贴纸",
+      "desc_en": "Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.",
+      "desc_zh": "高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。"
+    },
+    {
+      "id": "editing",
+      "icon": "✏️",
+      "name_en": "Precision Image Editing",
+      "name_zh": "自然语言精准修图与重打光",
+      "desc_en": "Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.",
+      "desc_zh": "自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。"
+    },
+    {
+      "id": "benchmarks",
+      "icon": "🆚",
+      "name_en": "Model Benchmarks (v3 vs v2.1)",
+      "name_zh": "模型横评对比（v3 vs v2.1）",
+      "desc_en": "Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.",
+      "desc_zh": "同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。"
+    }
+  ],
+  "cases": [
+    {
+      "slug": "transparent-png-kawaii-sticker-pack",
+      "category": "new-in-v3",
+      "title_en": "Native Transparent PNG Kawaii Sticker Pack",
+      "title_zh": "原生透明底 PNG 可爱风贴纸套组",
+      "model": "Nano Banana 3 (Preview Template)",
+      "tags": ["transparent-png", "stickers", "design"],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/case-transparent-sticker.svg",
+      "prompt": "A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearing futuristic headphones, holding a camera, drinking boba tea, coding on a laptop, skateboarding, and giving a thumbs up. Clean thick white die-cut border around each sticker, crisp vector-like cel shading, isolated on a pure transparent PNG background with zero drop shadow artifacts.",
+      "curatedFrom": "original",
+      "sourceUrl": null,
+      "author": {
+        "name": "Awesome Nano Banana 3",
+        "handle": null,
+        "url": "https://awesomenanobanana3.com"
+      }
+    },
+    {
+      "slug": "8k-luxury-watch-macro",
+      "category": "ecommerce",
+      "title_en": "8K Luxury Chronograph Watch Macro Studio Shot",
+      "title_zh": "8K 奢华机械表微距棚拍电商主图",
+      "model": "Nano Banana 3 (Preview Template)",
+      "tags": ["8k", "ecommerce", "macro"],
+      "featured": true,
+      "inputImage": "assets/previews/sample-input-product.svg",
+      "outputImage": "assets/previews/case-8k-product.svg",
+      "prompt": "Transform the uploaded watch photo into an ultra-detailed 8K commercial macro studio photograph. Resting on dark brushed slate stone with subtle morning water droplets, dramatic rim lighting highlighting brushed titanium chamfers, sapphire crystal anti-reflective sheen, and crisp dial engravings. Shot on 100mm macro lens, f/4, commercial luxury advertising grade.",
+      "curatedFrom": "original",
+      "sourceUrl": null,
+      "author": {
+        "name": "Awesome Nano Banana 3",
+        "handle": null,
+        "url": "https://awesomenanobanana3.com"
+      }
+    },
+    {
+      "slug": "consistent-character-3-view-sheet",
+      "category": "character-consistency",
+      "title_en": "Consistent Character 3-View Turnaround Sheet",
+      "title_zh": "高一致性人物三视图设定表",
+      "model": "Nano Banana 2.1 -> 3 Ready",
+      "tags": ["consistency", "character-design", "turnaround"],
+      "featured": true,
+      "inputImage": "assets/previews/sample-input-portrait.svg",
+      "outputImage": "assets/previews/case-character-turnaround.svg",
+      "prompt": "Create a clean professional character design turnaround sheet based on the reference portrait, keeping exact facial identity, hairstyle, and proportions consistent across all views. Three full-body standing views side-by-side: front view, side profile view, and back view. Wearing a minimalist techwear olive jacket, dark cargo pants, and white sneakers. Neutral light gray studio background, soft even lighting, crisp production reference sheet.",
+      "curatedFrom": "original",
+      "sourceUrl": null,
+      "author": {
+        "name": "Awesome Nano Banana 3",
+        "handle": null,
+        "url": "https://awesomenanobanana3.com"
+      }
+    },
+    {
+      "slug": "3d-blind-box-cyberpunk-figurine",
+      "category": "3d-stickers",
+      "title_en": "3D Blind-Box Collectible Figurine on Desk",
+      "title_zh": "3D 盲盒潮玩手办桌面实拍感",
+      "model": "Nano Banana 2.1 -> 3 Ready",
+      "tags": ["3d", "figurine", "blind-box"],
+      "featured": true,
+      "inputImage": "assets/previews/sample-input-portrait.svg",
+      "outputImage": "assets/previews/case-3d-figurine.svg",
+      "prompt": "Turn the subject from the reference photo into a cute chibi vinyl blind-box collectible figurine (Pop Mart style) standing on a circular clear acrylic base. Matte PVC and glossy accent textures, oversized expressive eyes while preserving recognizable hair and outfit details. Placed on a warm wooden desk next to its retail collector box, soft natural window light, shallow depth of field.",
+      "curatedFrom": "original",
+      "sourceUrl": null,
+      "author": {
+        "name": "Awesome Nano Banana 3",
+        "handle": null,
+        "url": "https://awesomenanobanana3.com"
+      }
+    },
+    {
+      "slug": "precision-golden-hour-relighting",
+      "category": "editing",
+      "title_en": "Precision Golden Hour Relighting & Wardrobe Swap",
+      "title_zh": "自然语言精准重打光与换装",
+      "model": "Nano Banana 2.1 -> 3 Ready",
+      "tags": ["editing", "relighting", "portrait"],
+      "featured": true,
+      "inputImage": "assets/previews/sample-input-portrait.svg",
+      "outputImage": "assets/previews/case-lighting-edit.svg",
+      "prompt": "Keep the person's exact face, expression, hair, and pose unchanged. Relight the entire scene with warm cinematic golden hour sunlight coming from the left, adding natural rim light on the hair and soft warm shadows. Change the outfit to a tailored cream linen blazer over a black crewneck tee, and replace the background with a softly blurred Tokyo rooftop terrace at sunset.",
+      "curatedFrom": "original",
+      "sourceUrl": null,
+      "author": {
+        "name": "Awesome Nano Banana 3",
+        "handle": null,
+        "url": "https://awesomenanobanana3.com"
+      }
+    },
+    {
+      "slug": "typography-poster-v3-vs-v21",
+      "category": "benchmarks",
+      "title_en": "Dense Multilingual Typography Poster Benchmark",
+      "title_zh": "高密度多语言文字海报排版基准测试",
+      "model": "Nano Banana 3 (Launch Benchmark)",
+      "tags": ["benchmark", "typography", "poster"],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/case-v3-typography-benchmark.svg",
+      "prompt": "A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white paper. Bold black grotesque headline at the top reading 'NANO BANANA 3', subheadline '8K MULTIMODAL IMAGE ENGINE', a vibrant neon yellow geometric banana silhouette in the center, and a crisp clean 3-column metadata footer reading 'DECEMBER 2026 / 8K RESOLUTION / TRANSPARENT PNG'. Every single letter sharply rendered with accurate kerning and zero spelling errors.",
+      "curatedFrom": "original",
+      "sourceUrl": null,
+      "author": {
+        "name": "Awesome Nano Banana 3",
+        "handle": null,
+        "url": "https://awesomenanobanana3.com"
+      }
+    }
+  ]
+}

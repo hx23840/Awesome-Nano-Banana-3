@@ -1,0 +1,14 @@
+{
+  "name": "awesome-nano-banana-3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated Nano Banana 3 prompts, 8K & transparent PNG showcases, character consistency cases, and 1-click online playground.",
+  "scripts": {
+    "build:readme": "node scripts/build_readme.mjs",
+    "check": "node scripts/build_readme.mjs --check",
+    "ingest:x": "node scripts/ingest_x.mjs",
+    "draft:x": "node scripts/draft_x_thread.mjs"
+  },
+  "license": "MIT"
+}
