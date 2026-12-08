@@ -1,0 +1,77 @@
+{
+  "model": "gemini-nano-banana-3",
+  "size": "2K",
+  "runAt": "2026-12-08T22:47:17.499Z",
+  "results": [
+    {
+      "id": "01-dense-multilingual-poster",
+      "ok": true,
+      "file": "01-dense-multilingual-poster.jpg",
+      "bytes": 1718517,
+      "elapsedSec": 23.1
+    },
+    {
+      "id": "04-ecommerce-packaging-logo-lock",
+      "ok": true,
+      "file": "04-ecommerce-packaging-logo-lock.jpg",
+      "bytes": 2289435,
+      "elapsedSec": 34.2
+    },
+    {
+      "id": "02-8k-skin-and-watch-macro",
+      "ok": true,
+      "file": "02-8k-skin-and-watch-macro.jpg",
+      "bytes": 2838431,
+      "elapsedSec": 69.9
+    },
+    {
+      "id": "05-character-3view-consistency",
+      "ok": true,
+      "file": "05-character-3view-consistency.jpg",
+      "bytes": 2052530,
+      "elapsedSec": 24.3
+    },
+    {
+      "id": "06-hands-complex-interaction",
+      "ok": true,
+      "file": "06-hands-complex-interaction.jpg",
+      "bytes": 2599080,
+      "elapsedSec": 30.9
+    },
+    {
+      "id": "07-strict-spatial-logic-reflection",
+      "ok": true,
+      "file": "07-strict-spatial-logic-reflection.jpg",
+      "bytes": 2036229,
+      "elapsedSec": 43.9
+    },
+    {
+      "id": "03-transparent-png-stickers",
+      "ok": true,
+      "file": "03-transparent-png-stickers.png",
+      "bytes": 8003264,
+      "elapsedSec": 135.8
+    },
+    {
+      "id": "08-extreme-wide-banner-4to1",
+      "ok": true,
+      "file": "08-extreme-wide-banner-4to1.jpg",
+      "bytes": 3523969,
+      "elapsedSec": 44.2
+    },
+    {
+      "id": "09-search-grounded-infographic",
+      "ok": true,
+      "file": "09-search-grounded-infographic.jpg",
+      "bytes": 1820638,
+      "elapsedSec": 22.7
+    },
+    {
+      "id": "10-isometric-diorama-and-4panel-comic",
+      "ok": true,
+      "file": "10-isometric-diorama-and-4panel-comic.jpg",
+      "bytes": 2327560,
+      "elapsedSec": 28.7
+    }
+  ]
+}

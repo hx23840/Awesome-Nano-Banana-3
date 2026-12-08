@@ -94,7 +94,7 @@ Create a commercial skincare campaign hero composed for native 4-layer decomposi
     <th align="center">生成效果预览 (Output)</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/case-transparent-sticker.svg" alt="原生透明底 PNG 可爱风贴纸套组 output" width="520" /></td>
+    <td align="center"><img src="assets/previews/nb3-stickers.webp" alt="原生透明底 PNG 可爱风贴纸套组 output" width="520" /></td>
   </tr>
 </table>
 
@@ -122,7 +122,7 @@ A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearin
   </tr>
   <tr>
     <td align="center"><img src="assets/previews/sample-input-product.svg" alt="8K 奢华机械表微距棚拍电商主图 input" width="360" /></td>
-    <td align="center"><img src="assets/previews/case-8k-product.svg" alt="8K 奢华机械表微距棚拍电商主图 output" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-watch-macro.webp" alt="8K 奢华机械表微距棚拍电商主图 output" width="360" /></td>
   </tr>
 </table>
 
@@ -150,7 +150,7 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
   </tr>
   <tr>
     <td align="center"><img src="assets/previews/sample-input-portrait.svg" alt="高一致性人物三视图设定表 input" width="360" /></td>
-    <td align="center"><img src="assets/previews/case-character-turnaround.svg" alt="高一致性人物三视图设定表 output" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-character-3view.webp" alt="高一致性人物三视图设定表 output" width="360" /></td>
   </tr>
 </table>
 

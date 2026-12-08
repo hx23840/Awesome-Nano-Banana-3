@@ -94,7 +94,7 @@ Create a commercial skincare campaign hero composed for native 4-layer decomposi
     <th align="center">Output Preview</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/case-transparent-sticker.svg" alt="Native Transparent PNG Kawaii Sticker Pack output" width="520" /></td>
+    <td align="center"><img src="assets/previews/nb3-stickers.webp" alt="Native Transparent PNG Kawaii Sticker Pack output" width="520" /></td>
   </tr>
 </table>
 
@@ -122,7 +122,7 @@ Studio product photography, macro shots, packaging mockups, and high-converting 
   </tr>
   <tr>
     <td align="center"><img src="assets/previews/sample-input-product.svg" alt="8K Luxury Chronograph Watch Macro Studio Shot input" width="360" /></td>
-    <td align="center"><img src="assets/previews/case-8k-product.svg" alt="8K Luxury Chronograph Watch Macro Studio Shot output" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-watch-macro.webp" alt="8K Luxury Chronograph Watch Macro Studio Shot output" width="360" /></td>
   </tr>
 </table>
 
@@ -150,7 +150,7 @@ Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving
   </tr>
   <tr>
     <td align="center"><img src="assets/previews/sample-input-portrait.svg" alt="Consistent Character 3-View Turnaround Sheet input" width="360" /></td>
-    <td align="center"><img src="assets/previews/case-character-turnaround.svg" alt="Consistent Character 3-View Turnaround Sheet output" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-character-3view.webp" alt="Consistent Character 3-View Turnaround Sheet output" width="360" /></td>
   </tr>
 </table>
 
