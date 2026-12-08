@@ -124,10 +124,12 @@ Design a Swiss modernist launch poster as a layered SVG with live editable text 
 
 <table>
   <tr>
+    <th align="center">输入参考图 (Input)</th>
     <th align="center">生成效果预览 (Output)</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/case-layer-split.webp" alt="原生 3–6 层图层拆分电商海报（自动智能背景补全） output" width="520" /></td>
+    <td align="center"><img src="assets/previews/input-skincare-jar.webp" alt="原生 3–6 层图层拆分电商海报（自动智能背景补全） input" width="360" /></td>
+    <td align="center"><img src="assets/previews/case-layer-split.webp" alt="原生 3–6 层图层拆分电商海报（自动智能背景补全） output" width="360" /></td>
   </tr>
 </table>
 
@@ -141,7 +143,7 @@ Create a commercial skincare campaign hero composed for native 4-layer decomposi
 
 ### 5. 原生透明底 PNG 可爱风贴纸套组
 
-> **模型**：Nano Banana 3 (Preview Template) ｜ **标签**：`transparent-png` `stickers` `design` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`transparent-png` `stickers` `design` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
@@ -167,16 +169,14 @@ A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearin
 
 ### 6. 8K 奢华机械表微距棚拍电商主图
 
-> **模型**：Nano Banana 3 (Preview Template) ｜ **标签**：`8k` `ecommerce` `macro` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`8k` `ecommerce` `macro` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
-    <th align="center">输入参考图 (Input)</th>
     <th align="center">生成效果预览 (Output)</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/sample-input-product.svg" alt="8K 奢华机械表微距棚拍电商主图 input" width="360" /></td>
-    <td align="center"><img src="assets/previews/nb3-watch-macro.webp" alt="8K 奢华机械表微距棚拍电商主图 output" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-watch-macro.webp" alt="8K 奢华机械表微距棚拍电商主图 output" width="520" /></td>
   </tr>
 </table>
 
@@ -195,7 +195,7 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
 
 ### 7. 高一致性人物三视图设定表
 
-> **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
@@ -203,7 +203,7 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
     <th align="center">生成效果预览 (Output)</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/sample-input-portrait.svg" alt="高一致性人物三视图设定表 input" width="360" /></td>
+    <td align="center"><img src="assets/previews/input-portrait.webp" alt="高一致性人物三视图设定表 input" width="360" /></td>
     <td align="center"><img src="assets/previews/nb3-character-3view.webp" alt="高一致性人物三视图设定表 output" width="360" /></td>
   </tr>
 </table>
@@ -223,7 +223,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 ### 8. 3D 盲盒潮玩手办桌面实拍感
 
-> **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
@@ -231,8 +231,8 @@ Create a clean professional character design turnaround sheet based on the refer
     <th align="center">生成效果预览 (Output)</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/sample-input-portrait.svg" alt="3D 盲盒潮玩手办桌面实拍感 input" width="360" /></td>
-    <td align="center"><img src="assets/previews/case-3d-figurine.svg" alt="3D 盲盒潮玩手办桌面实拍感 output" width="360" /></td>
+    <td align="center"><img src="assets/previews/input-portrait.webp" alt="3D 盲盒潮玩手办桌面实拍感 input" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-3d-figurine.webp" alt="3D 盲盒潮玩手办桌面实拍感 output" width="360" /></td>
   </tr>
 </table>
 
@@ -272,7 +272,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ### 10. 自然语言精准重打光与换装
 
-> **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
@@ -280,8 +280,8 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
     <th align="center">生成效果预览 (Output)</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/sample-input-portrait.svg" alt="自然语言精准重打光与换装 input" width="360" /></td>
-    <td align="center"><img src="assets/previews/case-lighting-edit.svg" alt="自然语言精准重打光与换装 output" width="360" /></td>
+    <td align="center"><img src="assets/previews/input-portrait.webp" alt="自然语言精准重打光与换装 input" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-lighting-edit.webp" alt="自然语言精准重打光与换装 output" width="360" /></td>
   </tr>
 </table>
 
@@ -300,14 +300,14 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 ### 11. 高密度多语言文字海报排版基准测试
 
-> **模型**：Nano Banana 3 (Launch Benchmark) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
     <th align="center">生成效果预览 (Output)</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/case-v3-typography-benchmark.svg" alt="高密度多语言文字海报排版基准测试 output" width="520" /></td>
+    <td align="center"><img src="assets/previews/nb3-poster.webp" alt="高密度多语言文字海报排版基准测试 output" width="520" /></td>
   </tr>
 </table>
 

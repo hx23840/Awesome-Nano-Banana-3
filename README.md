@@ -124,10 +124,12 @@ Design a Swiss modernist launch poster as a layered SVG with live editable text 
 
 <table>
   <tr>
+    <th align="center">Input / Reference</th>
     <th align="center">Output Preview</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/case-layer-split.webp" alt="Native 3–6 Layer Split E-Commerce Ad with Smart Inpainting output" width="520" /></td>
+    <td align="center"><img src="assets/previews/input-skincare-jar.webp" alt="Native 3–6 Layer Split E-Commerce Ad with Smart Inpainting input" width="360" /></td>
+    <td align="center"><img src="assets/previews/case-layer-split.webp" alt="Native 3–6 Layer Split E-Commerce Ad with Smart Inpainting output" width="360" /></td>
   </tr>
 </table>
 
@@ -141,7 +143,7 @@ Create a commercial skincare campaign hero composed for native 4-layer decomposi
 
 ### 5. Native Transparent PNG Kawaii Sticker Pack
 
-> **Model**: Nano Banana 3 (Preview Template) | **Tags**: `transparent-png` `stickers` `design` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `transparent-png` `stickers` `design` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
@@ -167,16 +169,14 @@ Studio product photography, macro shots, packaging mockups, and high-converting 
 
 ### 6. 8K Luxury Chronograph Watch Macro Studio Shot
 
-> **Model**: Nano Banana 3 (Preview Template) | **Tags**: `8k` `ecommerce` `macro` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `8k` `ecommerce` `macro` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
-    <th align="center">Input / Reference</th>
     <th align="center">Output Preview</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/sample-input-product.svg" alt="8K Luxury Chronograph Watch Macro Studio Shot input" width="360" /></td>
-    <td align="center"><img src="assets/previews/nb3-watch-macro.webp" alt="8K Luxury Chronograph Watch Macro Studio Shot output" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-watch-macro.webp" alt="8K Luxury Chronograph Watch Macro Studio Shot output" width="520" /></td>
   </tr>
 </table>
 
@@ -195,7 +195,7 @@ Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving
 
 ### 7. Consistent Character 3-View Turnaround Sheet
 
-> **Model**: Nano Banana 2.1 -> 3 Ready | **Tags**: `consistency` `character-design` `turnaround` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `consistency` `character-design` `turnaround` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
@@ -203,7 +203,7 @@ Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving
     <th align="center">Output Preview</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/sample-input-portrait.svg" alt="Consistent Character 3-View Turnaround Sheet input" width="360" /></td>
+    <td align="center"><img src="assets/previews/input-portrait.webp" alt="Consistent Character 3-View Turnaround Sheet input" width="360" /></td>
     <td align="center"><img src="assets/previews/nb3-character-3view.webp" alt="Consistent Character 3-View Turnaround Sheet output" width="360" /></td>
   </tr>
 </table>
@@ -223,7 +223,7 @@ Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets 
 
 ### 8. 3D Blind-Box Collectible Figurine on Desk
 
-> **Model**: Nano Banana 2.1 -> 3 Ready | **Tags**: `3d` `figurine` `blind-box` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `3d` `figurine` `blind-box` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
@@ -231,8 +231,8 @@ Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets 
     <th align="center">Output Preview</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/sample-input-portrait.svg" alt="3D Blind-Box Collectible Figurine on Desk input" width="360" /></td>
-    <td align="center"><img src="assets/previews/case-3d-figurine.svg" alt="3D Blind-Box Collectible Figurine on Desk output" width="360" /></td>
+    <td align="center"><img src="assets/previews/input-portrait.webp" alt="3D Blind-Box Collectible Figurine on Desk input" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-3d-figurine.webp" alt="3D Blind-Box Collectible Figurine on Desk output" width="360" /></td>
   </tr>
 </table>
 
@@ -272,7 +272,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ### 10. Precision Golden Hour Relighting & Wardrobe Swap
 
-> **Model**: Nano Banana 2.1 -> 3 Ready | **Tags**: `editing` `relighting` `portrait` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `editing` `relighting` `portrait` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
@@ -280,8 +280,8 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
     <th align="center">Output Preview</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/sample-input-portrait.svg" alt="Precision Golden Hour Relighting &amp; Wardrobe Swap input" width="360" /></td>
-    <td align="center"><img src="assets/previews/case-lighting-edit.svg" alt="Precision Golden Hour Relighting &amp; Wardrobe Swap output" width="360" /></td>
+    <td align="center"><img src="assets/previews/input-portrait.webp" alt="Precision Golden Hour Relighting &amp; Wardrobe Swap input" width="360" /></td>
+    <td align="center"><img src="assets/previews/nb3-lighting-edit.webp" alt="Precision Golden Hour Relighting &amp; Wardrobe Swap output" width="360" /></td>
   </tr>
 </table>
 
@@ -300,14 +300,14 @@ Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting
 
 ### 11. Dense Multilingual Typography Poster Benchmark
 
-> **Model**: Nano Banana 3 (Launch Benchmark) | **Tags**: `benchmark` `typography` `poster` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `typography` `poster` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
 <table>
   <tr>
     <th align="center">Output Preview</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/previews/case-v3-typography-benchmark.svg" alt="Dense Multilingual Typography Poster Benchmark output" width="520" /></td>
+    <td align="center"><img src="assets/previews/nb3-poster.webp" alt="Dense Multilingual Typography Poster Benchmark output" width="520" /></td>
   </tr>
 </table>
 
