@@ -8,17 +8,17 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/Cases-6-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
+[![Cases](https://img.shields.io/badge/Cases-8-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
 
 </div>
 
-> **🚨 Nano Banana 3 发布追踪（更新于 2026-12-08）**
-> - Google Cloud Gemini API 配额目录已出现 `gemini-nano-banana-3` 标识。
-> - `google-genai` Python SDK `3.8.0` 已新增 **8K 分辨率输出** 与 **透明背景 PNG** 代码支持。
-> - 官方正式开放后，本仓库将在 **第一时间** 上线 Nano Banana 3 实测原图与 v3 vs v2.1 横评对比，欢迎先点 **Star** 收藏！
+> **🚀 Nano Banana 3 正式发布！（更新于 2026-12-09 · 官方模型 ID：`gemini-nano-banana-3`）**
+> - **官方发布页**：[Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) ｜ [Google AI Studio 直达](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)
+> - **六大核心升级**：**原生 3–6 层图层拆分**（智能背景补全）、**可编辑活文字分层 SVG**（自适应光影/阴影/3D贴合，零加价）、**原生透明底 PNG**（0.930 分，2.17× NB 2.1）、**2K/4K/8K 超清**（$0.0336–$0.3402）、**多轮涂抹/蒙版精准编辑**（0.824）、**HEX 色值与字体品牌控制**。
+> - **DeepMind 官方跑分**：图层拆分 `1109 Elo`（vs GPT-Image-2.5 `997`）｜分层 SVG `1093 Elo`（vs `994`）｜透明通道 `0.930`（vs NB2.1 `0.429`）｜智能体思考 `0.601`（3× NB2.1）｜角色/商品一致性 `1053 Elo`。
 
 ## 🚀 快速开始（如何使用 Nano Banana 3）
 
@@ -29,7 +29,7 @@
 
 ## 📚 目录导航
 
-- 🔥 [Nano Banana 3 新特性专区（8K 与透明底 PNG）](#new-in-v3) (1)
+- 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (3)
 - 🛍️ [电商视觉与商业产品设计](#ecommerce) (1)
 - 👤 [人物与 IP 一致性](#character-consistency) (1)
 - 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (1)
@@ -39,11 +39,53 @@
 ---
 
 <a id="new-in-v3"></a>
-## 🔥 Nano Banana 3 新特性专区（8K 与透明底 PNG）
+## 🔥 Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）
 
-聚焦 Nano Banana 3 核心新能力：8K 超高清细节输出与原生透明背景 PNG 素材。
+聚焦 Nano Banana 3（gemini-nano-banana-3）正式版核心新能力：8K 超清、原生透明底 PNG、3–6 层原生图层拆分与可编辑分层 SVG。
 
-### 1. 原生透明底 PNG 可爱风贴纸套组
+### 1. 可编辑活文字分层 SVG 品牌海报（支持一键本地化改字）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`svg` `editable-text` `hex-brand` `new-in-v3` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com) ｜ **原帖**：[查看原帖](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/case-editable-svg.webp" alt="可编辑活文字分层 SVG 品牌海报（支持一键本地化改字） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Design a Swiss modernist launch poster as a layered SVG with live editable text and separate vector/image groups. Exact brand palette: #111318 obsidian background, #FFE629 neon banana yellow geometric centerpiece, #FFFFFF grotesque headline 'NANO BANANA 3'. Keep headline, date block, and 3-column footer as live editable SVG text nodes for instant localization.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/layered-editable-svg-poster?ref=github&case=layered-editable-svg-poster) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/layered-editable-svg-poster?ref=github&case=layered-editable-svg-poster&action=hd)
+
+### 2. 原生 3–6 层图层拆分电商海报（自动智能背景补全）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`layer-splitting` `ecommerce` `transparent-png` `new-in-v3` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com) ｜ **原帖**：[查看原帖](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/case-layer-split.webp" alt="原生 3–6 层图层拆分电商海报（自动智能背景补全） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Create a commercial skincare campaign hero composed for native 4-layer decomposition: (1) wet dark basalt stone background with soft morning sunlight, (2) matte terracotta 'TERRA Botanical Cream' jar with 100% locked label, (3) fresh eucalyptus sprig foreground prop, and (4) clean promotional headline overlay. Ensure clean smart-inpainted background behind the product layer.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/native-layer-split-product-ad?ref=github&case=native-layer-split-product-ad) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/native-layer-split-product-ad?ref=github&case=native-layer-split-product-ad&action=hd)
+
+### 3. 原生透明底 PNG 可爱风贴纸套组
 
 > **模型**：Nano Banana 3 (Preview Template) ｜ **标签**：`transparent-png` `stickers` `design` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -69,7 +111,7 @@ A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearin
 
 商业棚拍产品图、微距质感、包装样机与高转化电商场景图。
 
-### 2. 8K 奢华机械表微距棚拍电商主图
+### 4. 8K 奢华机械表微距棚拍电商主图
 
 > **模型**：Nano Banana 3 (Preview Template) ｜ **标签**：`8k` `ecommerce` `macro` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -97,7 +139,7 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
 
 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。
 
-### 3. 高一致性人物三视图设定表
+### 5. 高一致性人物三视图设定表
 
 > **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -125,7 +167,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。
 
-### 4. 3D 盲盒潮玩手办桌面实拍感
+### 6. 3D 盲盒潮玩手办桌面实拍感
 
 > **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -153,7 +195,7 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。
 
-### 5. 自然语言精准重打光与换装
+### 7. 自然语言精准重打光与换装
 
 > **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -181,7 +223,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。
 
-### 6. 高密度多语言文字海报排版基准测试
+### 8. 高密度多语言文字海报排版基准测试
 
 > **模型**：Nano Banana 3 (Launch Benchmark) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 

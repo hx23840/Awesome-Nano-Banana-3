@@ -207,16 +207,16 @@ function buildReadme(data, lang) {
 
   const tracker = isZh
     ? [
-        `> **🚨 Nano Banana 3 发布追踪（更新于 ${site.lastUpdated}）**`,
-        '> - Google Cloud Gemini API 配额目录已出现 `gemini-nano-banana-3` 标识。',
-        '> - `google-genai` Python SDK `3.8.0` 已新增 **8K 分辨率输出** 与 **透明背景 PNG** 代码支持。',
-        '> - 官方正式开放后，本仓库将在 **第一时间** 上线 Nano Banana 3 实测原图与 v3 vs v2.1 横评对比，欢迎先点 **Star** 收藏！',
+        `> **🚀 Nano Banana 3 正式发布！（更新于 ${site.lastUpdated} · 官方模型 ID：\`gemini-nano-banana-3\`）**`,
+        '> - **官方发布页**：[Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) ｜ [Google AI Studio 直达](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)',
+        '> - **六大核心升级**：**原生 3–6 层图层拆分**（智能背景补全）、**可编辑活文字分层 SVG**（自适应光影/阴影/3D贴合，零加价）、**原生透明底 PNG**（0.930 分，2.17× NB 2.1）、**2K/4K/8K 超清**（$0.0336–$0.3402）、**多轮涂抹/蒙版精准编辑**（0.824）、**HEX 色值与字体品牌控制**。',
+        '> - **DeepMind 官方跑分**：图层拆分 `1109 Elo`（vs GPT-Image-2.5 `997`）｜分层 SVG `1093 Elo`（vs `994`）｜透明通道 `0.930`（vs NB2.1 `0.429`）｜智能体思考 `0.601`（3× NB2.1）｜角色/商品一致性 `1053 Elo`。',
       ].join('\n')
     : [
-        `> **🚨 Nano Banana 3 Release Tracker (Updated ${site.lastUpdated})**`,
-        '> - `gemini-nano-banana-3` has surfaced in Google Cloud Gemini API quota catalogs.',
-        '> - `google-genai` Python SDK `3.8.0` added code plumbing for **8K output** and **transparent PNG backgrounds**.',
-        '> - **Star this repo** to get notified as we publish live Nano Banana 3 showcases and v3 vs v2.1 benchmarks on launch day!',
+        `> **🚀 Nano Banana 3 Officially Released! (Updated ${site.lastUpdated} · Official Model ID: \`gemini-nano-banana-3\`)**`,
+        '> - **Official Release**: [Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) | [Try in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)',
+        '> - **6 Headline Upgrades**: **Native 3–6 Layer Splitting** (smart background inpainting), **Layered SVG with Live Editable Text** (adaptive lighting, shadows & 3D wrapping, zero surcharge), **Native Transparent PNG** (`0.930` vs `0.429` NB 2.1), **2K/4K/8K Resolution** (`$0.0336`–`$0.3402`), **Multi-Turn Sketch/Mask Edits** (`0.824`), and **HEX Color & Font Brand Control**.',
+        '> - **Official DeepMind Evaluations**: Layer Decomposition `1109 Elo` (vs GPT-Image-2.5 `997`) | Layered SVG `1093 Elo` (vs `994`) | Transparency `0.930` (2.17× NB 2.1) | Agentic Thinking `0.601` (3× NB 2.1) | Character & Product Lock `1053 Elo`.',
       ].join('\n');
 
   const quickStart = isZh

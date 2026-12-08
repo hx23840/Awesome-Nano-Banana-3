@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Nano Banana 2.1 vs Nano Banana 3 vs ChatGPT GPT Image 2.6 — Launch Benchmark Pack",
+    "createdAt": "2026-12-08",
+    "models": [
+      {
+        "id": "nano-banana-2.1",
+        "name": "Nano Banana 2.1 (Gemini 3.1 Flash Image)",
+        "role": "Previous-gen Google baseline"
+      },
+      {
+        "id": "nano-banana-3",
+        "name": "Nano Banana 3 (gemini-nano-banana-3)",
+        "role": "Upcoming Google flagship challenger"
+      },
+      {
+        "id": "gpt-image-2.6-sunburst",
+        "name": "ChatGPT GPT Image 2.6 Sunburst",
+        "role": "OpenAI Nov 2026 flagship competitor"
+      }
+    ],
+    "referenceRepos": [
+      "https://github.com/PicoTrex/Awesome-Nano-Banana-images",
+      "https://github.com/ZizheRuan/awesome-nanobanana2",
+      "https://github.com/EvoLinkAI/Awesome-Nano-Banana-2-prompt",
+      "https://github.com/ZeroLu/awesome-nanobanana-pro",
+      "https://github.com/yvalue/1k-awesome-nano-banana-prompts"
+    ]
+  },
+  "benchmarks": [
+    {
+      "id": "01-dense-multilingual-poster",
+      "rank": 1,
+      "title_en": "Dense Multilingual Typography & Small-Print Exhibition Poster",
+      "title_zh": "高密度中英双语小字海报与排版",
+      "viralPotential": "S",
+      "aspectRatio": "3:4",
+      "requiresInputImage": false,
+      "nb2Weakness": "小字号文本、长段落与复杂排版在 1K/2K 下易模糊、拼写漂移或中英混排错字",
+      "gpt26Angle": "GPT Image 2.6 的核心王牌区（强视觉推理 + 精准文字排版），最适合正面硬碰硬",
+      "nb3ExpectedLeap": "检验 Nano Banana 3 能否在密集小字和 CJK/EN 混排上追平或反超 GPT Image 2.6",
+      "prompt": "A Swiss modernist design exhibition poster in 3:4 aspect ratio printed on subtle textured off-white cotton paper. Bold black grotesque headline at top: 'DESIGNING INTELLIGENCE'. Subtitle right below: '2026 MULTIMODAL VISUAL BENCHMARK / 多模态视觉基准展'. Center geometric graphic: a vibrant neon yellow abstract banana silhouette overlapping a crisp matte black circle. Bottom 3-column fine-print footer in clean small sans-serif font: Column 1: 'DATE: DEC 8-20, 2026 / 东京・上海・旧金山'; Column 2: 'SPECS: 8K RESOLUTION / TRANSPARENT PNG / ZERO SPELLING ERRORS'; Column 3: 'CURATED BY: AWESOMENANOBANANA3.COM'. Sharp kerning, museum-grade print typography, zero garbled glyphs.",
+      "zoomCheckpoints": [
+        "底部三栏小字英文是否有漏字母或变形（尤其是 AWESOMENANOBANANA3.COM）",
+        "中文字体笔画是否完整清晰（多模态视觉基准展、东京・上海・旧金山）",
+        "三栏对齐与字距（kerning）是否具备专业平面设计水准"
+      ],
+      "xPostHookEn": "Text & small-print stress test: Nano Banana 2.1 vs Nano Banana 3 vs ChatGPT GPT Image 2.6. Zoom into the bottom 3-column fine print 👀",
+      "xPostHookZh": "小字与中英混排地狱测试：Nano Banana 2.1 vs Nano Banana 3 vs ChatGPT GPT Image 2.6！直接放大看底部三栏小字 👀"
+    },
+    {
+      "id": "02-8k-skin-and-watch-macro",
+      "rank": 2,
+      "title_en": "8K Human Skin Pores + Luxury Mechanical Watch Macro",
+      "title_zh": "8K 皮肤毛孔质感 + 奢华机械表微距",
+      "viralPotential": "S",
+      "aspectRatio": "16:9",
+      "requiresInputImage": false,
+      "nb2Weakness": "容易出现过度磨皮的“AI 油光感（AI sheen）”，且最高分辨率止步 4K",
+      "gpt26Angle": "GPT Image 2.6 Sunburst 在自然肤质和去油光上口碑极佳，但无原生 8K 输出",
+      "nb3ExpectedLeap": "实测 SDK 3.8.0 泄露的原生 8K 输出细节与去油光真实度",
+      "prompt": "Ultra-detailed 8K editorial macro close-up photograph of a watchmaker's weathered wrist wearing a brushed titanium mechanical chronograph watch. Visible natural skin pores, fine arm hairs, subtle fabric weave on a charcoal wool cuff, and microscopic brushing lines and anti-reflective sapphire glare on the watch bezel. Soft diffused north-facing window light from camera left, shot on Hasselblad X2D 100C with 90mm macro lens at f/4, raw unretouched Kodak Portra 400 film realism, zero plastic AI sheen.",
+      "zoomCheckpoints": [
+        "100% 放大看皮肤毛孔、细微汗毛和毛衣纤维是否自然而非塑料涂抹感",
+        "表盘刻度、指针边缘与拉丝钛金属反光是否锐利无扭曲",
+        "暗部阴影过渡是否自然（对比 AI 油光感）"
+      ],
+      "xPostHookEn": "8K realism test (no AI sheen): Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6 Sunburst. Zoom 300% into the skin pores & watch dial.",
+      "xPostHookZh": "去 AI 油光 + 8K 极限细节实测：Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6 Sunburst，放大 300% 看皮肤毛孔和表盘刻度！"
+    },
+    {
+      "id": "03-transparent-png-stickers",
+      "rank": 3,
+      "title_en": "Native Transparent PNG Die-Cut Stickers & Fine Hair Edge",
+      "title_zh": "原生透明底 PNG 贴纸套组与发丝边缘抠图",
+      "viralPotential": "S",
+      "aspectRatio": "1:1",
+      "requiresInputImage": false,
+      "nb2Weakness": "无法原生输出真透明 Alpha 通道 PNG，常生成假棋盘格背景或脏边",
+      "gpt26Angle": "设计师刚需场景；对比透明边缘洁净度与直接进 Figma/Photoshop 的可用性",
+      "nb3ExpectedLeap": "直接验证 SDK 3.8.0 泄露的原生透明背景 PNG 杀手级特性",
+      "prompt": "A set of 6 kawaii die-cut vinyl stickers of a futuristic neon banana mascot: wearing studio headphones, sipping iced matcha, coding on a laptop, riding a skateboard, holding a retro camera, and giving a peace sign. Crisp uniform white die-cut border around each sticker, clean cel-shaded vector finish, arranged neatly on a 100% pure transparent PNG alpha background with zero checkerboard pattern, zero gray halo, and zero drop shadows.",
+      "zoomCheckpoints": [
+        "背景是否为真正透明 Alpha 通道（而非画出来的假灰白棋盘格）",
+        "白色模切边缘与细小轮廓处是否存在杂色毛边/灰晕",
+        "6 个贴纸的角色造型是否保持统一画风"
+      ],
+      "xPostHookEn": "Native Transparent PNG test for designers: Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6. Can you drop it straight into Figma?",
+      "xPostHookZh": "设计师刚需测试（原生透明底 PNG）：Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6，谁能直接拖进 Figma/PS 零抠图？"
+    },
+    {
+      "id": "04-ecommerce-packaging-logo-lock",
+      "rank": 4,
+      "title_en": "E-Commerce Product Background Swap with Strict Logo Lock",
+      "title_zh": "电商产品换场景图 + 严格锁死包装文字与 Logo",
+      "viralPotential": "S",
+      "aspectRatio": "1:1",
+      "requiresInputImage": true,
+      "nb2Weakness": "对话式修图时常“顺手乱改”受保护的包装文字、瓶身比例或品牌 Logo",
+      "gpt26Angle": "GPT Image 2.6 Sunburst 强项（精准局改与多图参考保真）",
+      "nb3ExpectedLeap": "检验 Nano Banana 3 商业电商修图能否做到 100% 锁死原产品像素与标签文字",
+      "prompt": "Keep the uploaded skincare jar's exact shape, proportions, matte terracotta texture, wooden cap, and every single letter on the label ('TERRA' and 'Botanical Cream') 100% identical with zero alteration. Place the jar on a wet dark basalt stone slab beside a fresh eucalyptus sprig. Soft spa morning sunlight from the left casting a realistic wet reflection and gentle contact shadow. Commercial skincare campaign photography, 85mm lens, shallow depth of field.",
+      "zoomCheckpoints": [
+        "原产品标签上的每一个字母和字体是否 100% 未变形、未拼错",
+        "瓶身尺寸比例、材质和盖子纹理是否与原图严格一致",
+        "底部倒影与接触阴影是否贴合真实物理光照"
+      ],
+      "xPostHookEn": "E-commerce logo-lock torture test: swap the background without warping a single letter on the product label. NB 2.1 vs NB 3 vs GPT Image 2.6.",
+      "xPostHookZh": "电商换背景地狱测试：不许改动瓶身一个字母和比例！Nano Banana 2.1 vs 3 vs GPT Image 2.6 谁真正能直接商用？"
+    },
+    {
+      "id": "05-character-3view-consistency",
+      "rank": 5,
+      "title_en": "Single Portrait to 3-View Turnaround & Dynamic Pose Unlock",
+      "title_zh": "单张人像 → 三视图设定表与自然换姿（拒绝僵硬锁姿）",
+      "viralPotential": "S",
+      "aspectRatio": "16:9",
+      "requiresInputImage": true,
+      "nb2Weakness": "多轮编辑中存在身份微漂移，且容易出现“僵硬复刻原图姿势（persistent subject pose）”问题",
+      "gpt26Angle": "对比 GPT Image 2.6 Sunburst 的跨视角人脸一致性与自然动态感",
+      "nb3ExpectedLeap": "检验 Nano Banana 3 能否在保持 1:1 人脸还原的同时彻底解放身体姿态",
+      "prompt": "Using the reference portrait, generate a clean professional 3-view character turnaround sheet (front view, left side profile, back view) of the exact same person preserving identical facial structure, hairstyle, and natural skin tone. Dress them in a tailored olive techwear jacket, dark tapered cargo pants, and white minimalist sneakers. Relaxed natural standing posture (do not rigidly copy the input photo's head tilt). Neutral studio gray backdrop, even commercial key lighting.",
+      "zoomCheckpoints": [
+        "正面与侧面轮廓是否一眼能认出是同一个人（无网红脸漂移）",
+        "服装细节（口袋、拉链、鞋带）在正/侧/背三视角是否逻辑自洽",
+        "头部与身体姿态是否自然解放，没有机械照搬原图角度"
+      ],
+      "xPostHookEn": "Identity consistency benchmark (single photo -> 3-view character sheet): Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6.",
+      "xPostHookZh": "人物一致性经典测试（单张照片出正/侧/背三视图）：Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6 谁最像本人？"
+    },
+    {
+      "id": "06-hands-complex-interaction",
+      "rank": 6,
+      "title_en": "Close-Up Hands Playing Guitar & Pouring Glass Water",
+      "title_zh": "双手复杂交互测试（按弦弹吉他 / 倒水进透明玻璃杯）",
+      "viralPotential": "A",
+      "aspectRatio": "3:2",
+      "requiresInputImage": false,
+      "nb2Weakness": "手指与细长物体交互时仍偶发手指融合、关节僵硬或透视穿模",
+      "gpt26Angle": "对比 GPT Image 2.6 的解剖结构准确度与玻璃折射物理真实感",
+      "nb3ExpectedLeap": "检验 Nano Banana 3 手部解剖结构与透明液体折射物理一致性",
+      "prompt": "Candid close-up documentary photograph of a barista's two hands pouring hot amber pour-over coffee from a thin gooseneck kettle into a clear ribbed glass server resting on a digital coffee scale reading '240g'. Every finger on both hands clearly separated with natural knuckles, tendons, and realistic grip around the handle. Rising steam, warm cafe window backlight, crisp glass refraction, shot on 50mm f/2.0.",
+      "zoomCheckpoints": [
+        "左右手各自是否严格 5 根手指、无融合粘连或反人类弯曲",
+        "手握壶柄的力学接触点是否真实（不悬空、不穿模）",
+        "电子秤屏幕数字 '240g' 与玻璃杯折射水流是否符合光学常识"
+      ],
+      "xPostHookEn": "The ultimate AI hand + physics test (pour-over coffee + glass refraction + digital scale '240g'): NB 2.1 vs NB 3 vs GPT Image 2.6.",
+      "xPostHookZh": "AI 生图终极翻车重灾区（双手交互 + 玻璃折射 + 电子秤精准读数 240g）：NB 2.1 vs NB 3 vs GPT Image 2.6！"
+    },
+    {
+      "id": "07-strict-spatial-logic-reflection",
+      "rank": 7,
+      "title_en": "Strict Spatial Logic (Left/Center/Right) & Mirror Reflection",
+      "title_zh": "严苛空间方位控制与镜面物理反射",
+      "viralPotential": "A",
+      "aspectRatio": "16:9",
+      "requiresInputImage": false,
+      "nb2Weakness": "复杂多约束提示词容易漏指令，严格左右方位与物理镜面逻辑经常搞反",
+      "gpt26Angle": "GPT Image 2.6 视觉推理的传统优势项目，极适合测 NB3 推理能力是否补齐",
+      "nb3ExpectedLeap": "检验 Nano Banana 3 在多约束空间布局与物理反射上的指令遵循率",
+      "prompt": "A bright minimalist wooden desk photographed straight-on against a clean rectangular wall mirror. Strict left-to-right placement on the desk: on the far LEFT is a red ceramic mug; in the exact CENTER is a yellow banana standing upright next to a closed silver laptop; on the far RIGHT is a small green potted cactus. The wall mirror behind the desk accurately reflects the back sides of the red mug on the left, the banana and laptop in the center, and the cactus on the right. Soft natural daylight, crisp architectural photography.",
+      "zoomCheckpoints": [
+        "桌面从左到右是否严格满足：红杯(左) → 香蕉+合上的银色笔记本(中) → 绿仙人掌(右)",
+        "镜子里的反射位置与背面朝向是否符合物理规律（没有多出或少掉物体）",
+        "笔记本是否严格遵守“合上（closed）”的约束"
+      ],
+      "xPostHookEn": "Spatial reasoning & mirror physics stress test (strict left/center/right + accurate reflection): NB 2.1 vs NB 3 vs GPT Image 2.6.",
+      "xPostHookZh": "空间逻辑 + 镜面物理推理硬核测试（严格左/中/右物体 + 镜中背面反射）：NB 2.1 vs NB 3 vs GPT Image 2.6 谁全对？"
+    },
+    {
+      "id": "08-extreme-wide-banner-4to1",
+      "rank": 8,
+      "title_en": "Ultra-Wide 4:1 Panoramic Cyberpunk Street Banner",
+      "title_zh": "极限 4:1 超宽画幅赛博朋克全景横幅",
+      "viralPotential": "A",
+      "aspectRatio": "4:1",
+      "requiresInputImage": false,
+      "nb2Weakness": "NB 2 早期在超宽画幅有明显竖向拼接缝隙（2.1 改善但仍需严检边缘连贯性）",
+      "gpt26Angle": "GPT Image 2.6 对超宽/极限原生画幅支持较受限，这是 Google 系的差异化赛场",
+      "nb3ExpectedLeap": "检验 Nano Banana 3 在极限超宽横幅下的构图连贯性与零拼缝表现",
+      "prompt": "An ultra-wide 4:1 panoramic website hero banner of a rain-slicked Tokyo cyberpunk alleyway at dusk. Seamless continuous perspective from left to right: a glowing neon ramen shop with crisp Japanese kanji signage on the left, a wet cobblestone street with colorful reflections leading into misty skyscrapers in the center, and a futuristic electric monorail crossing an elevated bridge on the right. Zero vertical seams, zero tiling artifacts, cinematic anamorphic lens.",
+      "zoomCheckpoints": [
+        "画面横向是否存在任何隐形竖向拼接缝隙或重复贴图（tiling）",
+        "地面雨水和霓虹灯透视是否从最左到最右连贯统一",
+        "对比模型是否能原生输出超宽 4:1 而非强行裁切/黑边"
+      ],
+      "xPostHookEn": "Ultra-wide 4:1 banner test (zero seams?): Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6.",
+      "xPostHookZh": "4:1 极限超宽横幅测试（还有拼接竖纹吗？）：Nano Banana 2.1 vs 3 vs GPT Image 2.6！"
+    },
+    {
+      "id": "09-search-grounded-infographic",
+      "rank": 9,
+      "title_en": "Structured 4-Step Process Infographic with Clean Icons",
+      "title_zh": "结构化四步流程信息图（图标 + 排版 + 逻辑）",
+      "viralPotential": "A",
+      "aspectRatio": "4:5",
+      "requiresInputImage": false,
+      "nb2Weakness": "信息图步骤编号偶发跳号、箭头指向错乱或小字标注模糊",
+      "gpt26Angle": "对比 Google Search Grounding 知识准确度与 GPT Image 2.6 信息架构清晰度",
+      "nb3ExpectedLeap": "检验 Nano Banana 3 能否一步直出“可直接发社媒/PPT”的商业级信息图",
+      "prompt": "Create a clean vertical 4:5 minimalist flat-vector infographic titled 'From Seed to Cup: Specialty Coffee Lifecycle' on a warm cream background with deep forest green accents. Divided into 4 clearly numbered horizontal cards with crisp vector icons and directional arrows: '1. Cultivation — High-altitude cherries grown in volcanic soil', '2. Harvesting — Hand-picked at peak ripeness', '3. Roasting — Precision heat unlocks aroma', '4. Brewing — 93°C water extraction for balanced flavor'. Balanced whitespace, bold geometric sans-serif headings, 100% legible body text, zero gibberish.",
+      "zoomCheckpoints": [
+        "4 个步骤的编号（1-4）与箭头流程顺序是否完全正确",
+        "副标题小字（如 93°C、volcanic soil）是否零错字、可直接商用",
+        "整体视觉留白与对齐是否达到设计师 PPT 交付标准"
+      ],
+      "xPostHookEn": "One-shot infographic test (can it replace Canva?): Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6.",
+      "xPostHookZh": "一句话直出商业信息图测试（能替代 Canva 吗？）：Nano Banana 2.1 vs 3 vs GPT Image 2.6！"
+    },
+    {
+      "id": "10-isometric-diorama-and-4panel-comic",
+      "rank": 10,
+      "title_en": "4-Panel Consistent Comic Strip (Robot Tasting a Lemon)",
+      "title_zh": "四格连环漫画角色一致性（机器人吃柠檬名场面）",
+      "viralPotential": "S",
+      "aspectRatio": "1:1",
+      "requiresInputImage": false,
+      "nb2Weakness": "多格漫画中角色外形易逐格变样，气泡文字偶发遮脸或拼写错误",
+      "gpt26Angle": "X 与小红书最高收藏/转发率的病毒级内容形态；顺便对比叙事幽默感",
+      "nb3ExpectedLeap": "检验 Nano Banana 3 多格分镜的角色一致性、表情夸张度与对话气泡精准度",
+      "prompt": "A clean 2x2 four-panel comic strip telling a funny short story about a cute retro silver robot tasting a lemon for the first time. Vibrant modern graphic novel line art with crisp white gutters between panels. Panel 1: The silver robot curiously inspects a bright yellow lemon with speech bubble 'SCANNING: CITRUS FRUIT'. Panel 2: The robot takes a big bite. Panel 3: The robot's face scrunches up intensely with sparks popping out of its ears. Panel 4: The robot's digital screen eyes turn into dizzy spirals with bold comic caption 'SYSTEM ERROR: TOO SOUR!'. Identical robot design across all 4 panels.",
+      "zoomCheckpoints": [
+        "4 个格子里的银色机器人外形、天线和配色是否完全一致",
+        "两处英文台词 'SCANNING: CITRUS FRUIT' 与 'SYSTEM ERROR: TOO SOUR!' 是否精准无错字",
+        "情绪递进与喜剧张力哪家最像人类漫画家画的"
+      ],
+      "xPostHookEn": "4-panel comic consistency & humor test (Robot tastes a lemon 🍋): Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6. Which one wins?",
+      "xPostHookZh": "四格漫画一致性 + 喜剧张力测试（机器人第一次吃柠檬 🍋）：Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6，你投谁？"
+    }
+  ]
+}

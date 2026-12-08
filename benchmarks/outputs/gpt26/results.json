@@ -1,0 +1,83 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "ranAt": "2026-12-08T13:18:38.544Z",
+  "results": [
+    {
+      "id": "01-dense-multilingual-poster",
+      "status": "skipped",
+      "file": "benchmarks/outputs/gpt26/01-dense-multilingual-poster.png"
+    },
+    {
+      "id": "02-8k-skin-and-watch-macro",
+      "status": "ok",
+      "taskId": "task_01M9AWPZ4NX1Y0V28XJXZ0N06M",
+      "ms": 39573,
+      "size": "16:9",
+      "file": "benchmarks/outputs/gpt26/02-8k-skin-and-watch-macro.png"
+    },
+    {
+      "id": "03-transparent-png-stickers",
+      "status": "ok",
+      "taskId": "task_01M9AWQ0034JYZD6C510ZBT1RX",
+      "ms": 128435,
+      "size": "1:1",
+      "file": "benchmarks/outputs/gpt26/03-transparent-png-stickers.png"
+    },
+    {
+      "id": "04-ecommerce-packaging-logo-lock",
+      "status": "ok",
+      "taskId": "task_01M9AWQ1WG7JTWJA92F8702D57",
+      "ms": 35558,
+      "size": "1:1",
+      "file": "benchmarks/outputs/gpt26/04-ecommerce-packaging-logo-lock.png"
+    },
+    {
+      "id": "05-character-3view-consistency",
+      "status": "ok",
+      "taskId": "task_01M9AWR3S2A1DXY9B3XS2YPF5K",
+      "ms": 42283,
+      "size": "16:9",
+      "file": "benchmarks/outputs/gpt26/05-character-3view-consistency.png"
+    },
+    {
+      "id": "06-hands-complex-interaction",
+      "status": "ok",
+      "taskId": "task_01M9AWR3S7WNHHAPHM5SHETBZY",
+      "ms": 44369,
+      "size": "3:2",
+      "file": "benchmarks/outputs/gpt26/06-hands-complex-interaction.png"
+    },
+    {
+      "id": "07-strict-spatial-logic-reflection",
+      "status": "ok",
+      "taskId": "task_01M9AWS961X6K4SQTYYS3PAG0H",
+      "ms": 40372,
+      "size": "16:9",
+      "file": "benchmarks/outputs/gpt26/07-strict-spatial-logic-reflection.png"
+    },
+    {
+      "id": "08-extreme-wide-banner-4to1",
+      "status": "ok",
+      "taskId": "task_01M9AWSF3H2TJBSYTYTE9QKWP9",
+      "ms": 88860,
+      "size": "21:9",
+      "file": "benchmarks/outputs/gpt26/08-extreme-wide-banner-4to1.png"
+    },
+    {
+      "id": "09-search-grounded-infographic",
+      "status": "ok",
+      "taskId": "task_01M9AWTJASJGCQKZJPCJEW48EK",
+      "ms": 47423,
+      "size": "4:5",
+      "file": "benchmarks/outputs/gpt26/09-search-grounded-infographic.png"
+    },
+    {
+      "id": "10-isometric-diorama-and-4panel-comic",
+      "status": "ok",
+      "taskId": "task_01M9AWTTK3Z7V12B9H1NC6XC31",
+      "ms": 63598,
+      "size": "1:1",
+      "file": "benchmarks/outputs/gpt26/10-isometric-diorama-and-4panel-comic.png"
+    }
+  ]
+}

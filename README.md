@@ -8,17 +8,17 @@
 
 **English** · [简体中文](README_zh.md)
 
-[![Cases](https://img.shields.io/badge/Cases-6-facc15?style=for-the-badge&labelColor=111827)](#table-of-contents)
+[![Cases](https://img.shields.io/badge/Cases-8-facc15?style=for-the-badge&labelColor=111827)](#table-of-contents)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
 
 </div>
 
-> **🚨 Nano Banana 3 Release Tracker (Updated 2026-12-08)**
-> - `gemini-nano-banana-3` has surfaced in Google Cloud Gemini API quota catalogs.
-> - `google-genai` Python SDK `3.8.0` added code plumbing for **8K output** and **transparent PNG backgrounds**.
-> - **Star this repo** to get notified as we publish live Nano Banana 3 showcases and v3 vs v2.1 benchmarks on launch day!
+> **🚀 Nano Banana 3 Officially Released! (Updated 2026-12-09 · Official Model ID: `gemini-nano-banana-3`)**
+> - **Official Release**: [Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) | [Try in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)
+> - **6 Headline Upgrades**: **Native 3–6 Layer Splitting** (smart background inpainting), **Layered SVG with Live Editable Text** (adaptive lighting, shadows & 3D wrapping, zero surcharge), **Native Transparent PNG** (`0.930` vs `0.429` NB 2.1), **2K/4K/8K Resolution** (`$0.0336`–`$0.3402`), **Multi-Turn Sketch/Mask Edits** (`0.824`), and **HEX Color & Font Brand Control**.
+> - **Official DeepMind Evaluations**: Layer Decomposition `1109 Elo` (vs GPT-Image-2.5 `997`) | Layered SVG `1093 Elo` (vs `994`) | Transparency `0.930` (2.17× NB 2.1) | Agentic Thinking `0.601` (3× NB 2.1) | Character & Product Lock `1053 Elo`.
 
 ## 🚀 Quick Start (How to Use Nano Banana 3)
 
@@ -29,7 +29,7 @@
 
 ## 📚 Table of Contents
 
-- 🔥 [New in Nano Banana 3 (8K & Transparent PNG)](#new-in-v3) (1)
+- 🔥 [New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)](#new-in-v3) (3)
 - 🛍️ [E-commerce & Product Design](#ecommerce) (1)
 - 👤 [Character & Identity Consistency](#character-consistency) (1)
 - 🎨 [3D Figurines, Isometric & Stickers](#3d-stickers) (1)
@@ -39,11 +39,53 @@
 ---
 
 <a id="new-in-v3"></a>
-## 🔥 New in Nano Banana 3 (8K & Transparent PNG)
+## 🔥 New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)
 
-Showcases highlighting rumored and upcoming Nano Banana 3 capabilities: ultra-sharp 8K output and native transparent PNG assets.
+Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
 
-### 1. Native Transparent PNG Kawaii Sticker Pack
+### 1. Layered SVG Campaign Poster with Live Editable Text
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `svg` `editable-text` `hex-brand` `new-in-v3` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com) | **Source**: [Original Post](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/case-editable-svg.webp" alt="Layered SVG Campaign Poster with Live Editable Text output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Design a Swiss modernist launch poster as a layered SVG with live editable text and separate vector/image groups. Exact brand palette: #111318 obsidian background, #FFE629 neon banana yellow geometric centerpiece, #FFFFFF grotesque headline 'NANO BANANA 3'. Keep headline, date block, and 3-column footer as live editable SVG text nodes for instant localization.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/layered-editable-svg-poster?ref=github&case=layered-editable-svg-poster) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/layered-editable-svg-poster?ref=github&case=layered-editable-svg-poster&action=hd)
+
+### 2. Native 3–6 Layer Split E-Commerce Ad with Smart Inpainting
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `layer-splitting` `ecommerce` `transparent-png` `new-in-v3` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com) | **Source**: [Original Post](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/case-layer-split.webp" alt="Native 3–6 Layer Split E-Commerce Ad with Smart Inpainting output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Create a commercial skincare campaign hero composed for native 4-layer decomposition: (1) wet dark basalt stone background with soft morning sunlight, (2) matte terracotta 'TERRA Botanical Cream' jar with 100% locked label, (3) fresh eucalyptus sprig foreground prop, and (4) clean promotional headline overlay. Ensure clean smart-inpainted background behind the product layer.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/native-layer-split-product-ad?ref=github&case=native-layer-split-product-ad) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/native-layer-split-product-ad?ref=github&case=native-layer-split-product-ad&action=hd)
+
+### 3. Native Transparent PNG Kawaii Sticker Pack
 
 > **Model**: Nano Banana 3 (Preview Template) | **Tags**: `transparent-png` `stickers` `design` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -69,7 +111,7 @@ A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearin
 
 Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 
-### 2. 8K Luxury Chronograph Watch Macro Studio Shot
+### 4. 8K Luxury Chronograph Watch Macro Studio Shot
 
 > **Model**: Nano Banana 3 (Preview Template) | **Tags**: `8k` `ecommerce` `macro` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -97,7 +139,7 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
 
 Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 
-### 3. Consistent Character 3-View Turnaround Sheet
+### 5. Consistent Character 3-View Turnaround Sheet
 
 > **Model**: Nano Banana 2.1 -> 3 Ready | **Tags**: `consistency` `character-design` `turnaround` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -125,7 +167,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
 
-### 4. 3D Blind-Box Collectible Figurine on Desk
+### 6. 3D Blind-Box Collectible Figurine on Desk
 
 > **Model**: Nano Banana 2.1 -> 3 Ready | **Tags**: `3d` `figurine` `blind-box` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -153,7 +195,7 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
 
-### 5. Precision Golden Hour Relighting & Wardrobe Swap
+### 7. Precision Golden Hour Relighting & Wardrobe Swap
 
 > **Model**: Nano Banana 2.1 -> 3 Ready | **Tags**: `editing` `relighting` `portrait` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -181,7 +223,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-### 6. Dense Multilingual Typography Poster Benchmark
+### 8. Dense Multilingual Typography Poster Benchmark
 
 > **Model**: Nano Banana 3 (Launch Benchmark) | **Tags**: `benchmark` `typography` `poster` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 

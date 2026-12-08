@@ -3,16 +3,16 @@
     "brand": "Awesome Nano Banana 3",
     "baseUrl": "https://awesomenanobanana3.com",
     "repoSlug": "hx23840/Awesome-Nano-Banana-3",
-    "lastUpdated": "2026-12-08"
+    "lastUpdated": "2026-12-09"
   },
   "categories": [
     {
       "id": "new-in-v3",
       "icon": "🔥",
-      "name_en": "New in Nano Banana 3 (8K & Transparent PNG)",
-      "name_zh": "Nano Banana 3 新特性专区（8K 与透明底 PNG）",
-      "desc_en": "Showcases highlighting rumored and upcoming Nano Banana 3 capabilities: ultra-sharp 8K output and native transparent PNG assets.",
-      "desc_zh": "聚焦 Nano Banana 3 核心新能力：8K 超高清细节输出与原生透明背景 PNG 素材。"
+      "name_en": "New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)",
+      "name_zh": "Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）",
+      "desc_en": "Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.",
+      "desc_zh": "聚焦 Nano Banana 3（gemini-nano-banana-3）正式版核心新能力：8K 超清、原生透明底 PNG、3–6 层原生图层拆分与可编辑分层 SVG。"
     },
     {
       "id": "ecommerce",
@@ -56,6 +56,44 @@
     }
   ],
   "cases": [
+    {
+      "slug": "layered-editable-svg-poster",
+      "category": "new-in-v3",
+      "title_en": "Layered SVG Campaign Poster with Live Editable Text",
+      "title_zh": "可编辑活文字分层 SVG 品牌海报（支持一键本地化改字）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": ["svg", "editable-text", "hex-brand", "new-in-v3"],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/case-editable-svg.webp",
+      "prompt": "Design a Swiss modernist launch poster as a layered SVG with live editable text and separate vector/image groups. Exact brand palette: #111318 obsidian background, #FFE629 neon banana yellow geometric centerpiece, #FFFFFF grotesque headline 'NANO BANANA 3'. Keep headline, date block, and 3-column footer as live editable SVG text nodes for instant localization.",
+      "curatedFrom": "original",
+      "sourceUrl": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+      "author": {
+        "name": "Awesome Nano Banana 3",
+        "handle": null,
+        "url": "https://awesomenanobanana3.com"
+      }
+    },
+    {
+      "slug": "native-layer-split-product-ad",
+      "category": "new-in-v3",
+      "title_en": "Native 3–6 Layer Split E-Commerce Ad with Smart Inpainting",
+      "title_zh": "原生 3–6 层图层拆分电商海报（自动智能背景补全）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": ["layer-splitting", "ecommerce", "transparent-png", "new-in-v3"],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/case-layer-split.webp",
+      "prompt": "Create a commercial skincare campaign hero composed for native 4-layer decomposition: (1) wet dark basalt stone background with soft morning sunlight, (2) matte terracotta 'TERRA Botanical Cream' jar with 100% locked label, (3) fresh eucalyptus sprig foreground prop, and (4) clean promotional headline overlay. Ensure clean smart-inpainted background behind the product layer.",
+      "curatedFrom": "original",
+      "sourceUrl": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+      "author": {
+        "name": "Awesome Nano Banana 3",
+        "handle": null,
+        "url": "https://awesomenanobanana3.com"
+      }
+    },
     {
       "slug": "transparent-png-kawaii-sticker-pack",
       "category": "new-in-v3",
