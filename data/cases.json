@@ -57,6 +57,63 @@
   ],
   "cases": [
     {
+      "slug": "x-fofr-transparent-game-sprites",
+      "category": "new-in-v3",
+      "title_en": "2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)",
+      "title_zh": "原生 4 通道透明底 2D 游戏精灵动画帧（源自 @fofrAI 爆款玩法）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": ["transparent-png", "game-sprites", "consistency", "x-curated"],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-fofr-sprites.webp",
+      "prompt": "A clean horizontal 4-frame 2D side-scrolling platformer jump animation sprite sheet (idle, crouch, mid-air jump, landing) of a cute retro-futuristic neon banana hero wearing cyan sneakers and a tiny jetpack. Identical character proportions, pixel-crisp cel shading, evenly spaced on a 100% pure transparent PNG alpha background with zero scenery, zero ground, and zero checkerboard.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/fofrAI/status/2130387363301879969",
+      "author": {
+        "name": "fofr",
+        "handle": "@fofrAI",
+        "url": "https://x.com/fofrAI"
+      }
+    },
+    {
+      "slug": "x-genevieve-parallax-scroll-website",
+      "category": "new-in-v3",
+      "title_en": "One-Shot Parallax Scroll Website Foreground Layer (via @genevieve__h)",
+      "title_zh": "透明图层一键生成视差滚动（Parallax）网站前景层（源自 @genevieve__h）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": ["transparent-png", "parallax", "web-design", "x-curated"],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-genevieve-parallax.webp",
+      "prompt": "A stylized foreground parallax website hero illustration layer featuring a silhouette of a futuristic Tokyo balcony with a glowing neon banana lantern, lush potted monstera leaves, and floating golden sparkles, isolated cleanly on a 100% pure transparent PNG alpha background for smooth web scroll depth compositing.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/genevieve__h/status/2130348417347948565",
+      "author": {
+        "name": "genevieveh@",
+        "handle": "@genevieve__h",
+        "url": "https://x.com/genevieve__h"
+      }
+    },
+    {
+      "slug": "x-ghumare-4-layer-poster-decomposition",
+      "category": "editing",
+      "title_en": "4-Layer Poster Decomposition & Multi-Layer Stack Workflow (via @ghumare64)",
+      "title_zh": "4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": ["layer-splitting", "poster", "workflow", "x-curated"],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-ghumare-layers.webp",
+      "prompt": "Isometric 3D exploded layer-stack visualization showing a modern Swiss design poster cleanly decomposed into 4 floating translucent parallel layers over a dark obsidian studio background: bottom textured paper layer, vibrant yellow geometric shape layer, brushed product hero layer, and sharp floating grotesque typography layer labeled 'LAYER 1' through 'LAYER 4'. Crisp architectural lighting, ultra-clean studio render.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/ghumare64/status/2130379021024116909",
+      "author": {
+        "name": "Rohit Ghumare",
+        "handle": "@ghumare64",
+        "url": "https://x.com/ghumare64"
+      }
+    },
+    {
       "slug": "layered-editable-svg-poster",
       "category": "new-in-v3",
       "title_en": "Layered SVG Campaign Poster with Live Editable Text",

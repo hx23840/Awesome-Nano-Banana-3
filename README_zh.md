@@ -8,7 +8,7 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/Cases-8-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
+[![Cases](https://img.shields.io/badge/Cases-11-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
@@ -27,13 +27,25 @@
 | **Google AI Studio / Vertex AI（官方）** | 开发者 / 已有 GCP 账号 | 官方原生 API 与控制台，需自行配置 Key 与配额 | [aistudio.google.com](https://aistudio.google.com/) |
 | **Awesome Nano Banana 3 在线工作台** | 设计师 / 创作者 / 免配置尝鲜 | 免配 API Key，内置本仓库全部 Prompt 模板一键运行，支持 8K 与透明底 PNG 导出 | [在线生图](https://awesomenanobanana3.com/generate?ref=github) · [在线修图](https://awesomenanobanana3.com/edit?ref=github) · [8K 专区](https://awesomenanobanana3.com/8k?ref=github) · [透明 PNG](https://awesomenanobanana3.com/transparent-png?ref=github) |
 
+## 🆚 真机三方同 Prompt 横评（Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6）
+
+> 全部 10 组原始实测图与 Prompt 均开源存放在 [`benchmarks/`](benchmarks/) 目录。
+
+![TEST 01 Multilingual Typography](assets/benchmarks/compare-01-typography-poster.jpg)
+
+![TEST 02 8K Watch Macro](assets/benchmarks/compare-02-8k-watch-macro.jpg)
+
+![TEST 03 Native Transparent PNG](assets/benchmarks/compare-03-transparent-stickers.jpg)
+
+![TEST 04 E-Commerce Logo Lock](assets/benchmarks/compare-04-ecommerce-logo-lock.jpg)
+
 ## 📚 目录导航
 
-- 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (3)
+- 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (5)
 - 🛍️ [电商视觉与商业产品设计](#ecommerce) (1)
 - 👤 [人物与 IP 一致性](#character-consistency) (1)
 - 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (1)
-- ✏️ [自然语言精准修图与重打光](#editing) (1)
+- ✏️ [自然语言精准修图与重打光](#editing) (2)
 - 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (1)
 
 ---
@@ -43,7 +55,49 @@
 
 聚焦 Nano Banana 3（gemini-nano-banana-3）正式版核心新能力：8K 超清、原生透明底 PNG、3–6 层原生图层拆分与可编辑分层 SVG。
 
-### 1. 可编辑活文字分层 SVG 品牌海报（支持一键本地化改字）
+### 1. 原生 4 通道透明底 2D 游戏精灵动画帧（源自 @fofrAI 爆款玩法）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`transparent-png` `game-sprites` `consistency` `x-curated` ｜ **作者**：[fofr (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130387363301879969)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-fofr-sprites.webp" alt="原生 4 通道透明底 2D 游戏精灵动画帧（源自 @fofrAI 爆款玩法） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+A clean horizontal 4-frame 2D side-scrolling platformer jump animation sprite sheet (idle, crouch, mid-air jump, landing) of a cute retro-futuristic neon banana hero wearing cyan sneakers and a tiny jetpack. Identical character proportions, pixel-crisp cel shading, evenly spaced on a 100% pure transparent PNG alpha background with zero scenery, zero ground, and zero checkerboard.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-fofr-transparent-game-sprites?ref=github&case=x-fofr-transparent-game-sprites) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-fofr-transparent-game-sprites?ref=github&case=x-fofr-transparent-game-sprites&action=hd)
+
+### 2. 透明图层一键生成视差滚动（Parallax）网站前景层（源自 @genevieve__h）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`transparent-png` `parallax` `web-design` `x-curated` ｜ **作者**：[genevieveh@ (@genevieve__h)](https://x.com/genevieve__h) ｜ **原帖**：[查看原帖](https://x.com/genevieve__h/status/2130348417347948565)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-genevieve-parallax.webp" alt="透明图层一键生成视差滚动（Parallax）网站前景层（源自 @genevieve__h） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+A stylized foreground parallax website hero illustration layer featuring a silhouette of a futuristic Tokyo balcony with a glowing neon banana lantern, lush potted monstera leaves, and floating golden sparkles, isolated cleanly on a 100% pure transparent PNG alpha background for smooth web scroll depth compositing.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-genevieve-parallax-scroll-website?ref=github&case=x-genevieve-parallax-scroll-website) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-genevieve-parallax-scroll-website?ref=github&case=x-genevieve-parallax-scroll-website&action=hd)
+
+### 3. 可编辑活文字分层 SVG 品牌海报（支持一键本地化改字）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`svg` `editable-text` `hex-brand` `new-in-v3` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com) ｜ **原帖**：[查看原帖](https://deepmind.google/models/nano-banana/nano-banana-3/)
 
@@ -64,7 +118,7 @@ Design a Swiss modernist launch poster as a layered SVG with live editable text 
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/layered-editable-svg-poster?ref=github&case=layered-editable-svg-poster) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/layered-editable-svg-poster?ref=github&case=layered-editable-svg-poster&action=hd)
 
-### 2. 原生 3–6 层图层拆分电商海报（自动智能背景补全）
+### 4. 原生 3–6 层图层拆分电商海报（自动智能背景补全）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`layer-splitting` `ecommerce` `transparent-png` `new-in-v3` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com) ｜ **原帖**：[查看原帖](https://deepmind.google/models/nano-banana/nano-banana-3/)
 
@@ -85,7 +139,7 @@ Create a commercial skincare campaign hero composed for native 4-layer decomposi
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/native-layer-split-product-ad?ref=github&case=native-layer-split-product-ad) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/native-layer-split-product-ad?ref=github&case=native-layer-split-product-ad&action=hd)
 
-### 3. 原生透明底 PNG 可爱风贴纸套组
+### 5. 原生透明底 PNG 可爱风贴纸套组
 
 > **模型**：Nano Banana 3 (Preview Template) ｜ **标签**：`transparent-png` `stickers` `design` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -111,7 +165,7 @@ A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearin
 
 商业棚拍产品图、微距质感、包装样机与高转化电商场景图。
 
-### 4. 8K 奢华机械表微距棚拍电商主图
+### 6. 8K 奢华机械表微距棚拍电商主图
 
 > **模型**：Nano Banana 3 (Preview Template) ｜ **标签**：`8k` `ecommerce` `macro` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -139,7 +193,7 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
 
 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。
 
-### 5. 高一致性人物三视图设定表
+### 7. 高一致性人物三视图设定表
 
 > **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -167,7 +221,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。
 
-### 6. 3D 盲盒潮玩手办桌面实拍感
+### 8. 3D 盲盒潮玩手办桌面实拍感
 
 > **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -195,7 +249,28 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。
 
-### 7. 自然语言精准重打光与换装
+### 9. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`layer-splitting` `poster` `workflow` `x-curated` ｜ **作者**：[Rohit Ghumare (@ghumare64)](https://x.com/ghumare64) ｜ **原帖**：[查看原帖](https://x.com/ghumare64/status/2130379021024116909)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-ghumare-layers.webp" alt="4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Isometric 3D exploded layer-stack visualization showing a modern Swiss design poster cleanly decomposed into 4 floating translucent parallel layers over a dark obsidian studio background: bottom textured paper layer, vibrant yellow geometric shape layer, brushed product hero layer, and sharp floating grotesque typography layer labeled 'LAYER 1' through 'LAYER 4'. Crisp architectural lighting, ultra-clean studio render.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition&action=hd)
+
+### 10. 自然语言精准重打光与换装
 
 > **模型**：Nano Banana 2.1 -> 3 Ready ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -223,7 +298,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。
 
-### 8. 高密度多语言文字海报排版基准测试
+### 11. 高密度多语言文字海报排版基准测试
 
 > **模型**：Nano Banana 3 (Launch Benchmark) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 

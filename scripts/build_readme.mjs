@@ -227,6 +227,18 @@ function buildReadme(data, lang) {
         '| :--- | :--- | :--- | :--- |',
         '| **Google AI Studio / Vertex AI（官方）** | 开发者 / 已有 GCP 账号 | 官方原生 API 与控制台，需自行配置 Key 与配额 | [aistudio.google.com](https://aistudio.google.com/) |',
         `| **Awesome Nano Banana 3 在线工作台** | 设计师 / 创作者 / 免配置尝鲜 | 免配 API Key，内置本仓库全部 Prompt 模板一键运行，支持 8K 与透明底 PNG 导出 | [在线生图](${baseUrl}/generate?ref=github) · [在线修图](${baseUrl}/edit?ref=github) · [8K 专区](${baseUrl}/8k?ref=github) · [透明 PNG](${baseUrl}/transparent-png?ref=github) |`,
+        '',
+        '## 🆚 真机三方同 Prompt 横评（Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6）',
+        '',
+        '> 全部 10 组原始实测图与 Prompt 均开源存放在 [`benchmarks/`](benchmarks/) 目录。',
+        '',
+        '![TEST 01 Multilingual Typography](assets/benchmarks/compare-01-typography-poster.jpg)',
+        '',
+        '![TEST 02 8K Watch Macro](assets/benchmarks/compare-02-8k-watch-macro.jpg)',
+        '',
+        '![TEST 03 Native Transparent PNG](assets/benchmarks/compare-03-transparent-stickers.jpg)',
+        '',
+        '![TEST 04 E-Commerce Logo Lock](assets/benchmarks/compare-04-ecommerce-logo-lock.jpg)',
       ].join('\n')
     : [
         '## 🚀 Quick Start (How to Use Nano Banana 3)',
@@ -235,6 +247,18 @@ function buildReadme(data, lang) {
         '| :--- | :--- | :--- | :--- |',
         '| **Google AI Studio / Vertex AI (Official)** | Developers with GCP accounts | Official API & developer console; requires API key & quota setup | [aistudio.google.com](https://aistudio.google.com/) |',
         `| **Awesome Nano Banana 3 Playground** | Designers & creators (zero setup) | No API key needed, 1-click remix for every case in this repo, 8K & transparent PNG workflows | [Generate](${baseUrl}/generate?ref=github) · [Edit](${baseUrl}/edit?ref=github) · [8K Studio](${baseUrl}/8k?ref=github) · [Transparent PNG](${baseUrl}/transparent-png?ref=github) |`,
+        '',
+        '## 🆚 Live 3-Way Same-Prompt Benchmarks (Nano Banana 2.1 vs. Nano Banana 3 vs. GPT Image 2.6)',
+        '',
+        '> All 10 raw benchmark outputs and reproducible scripts are open-sourced in [`benchmarks/`](benchmarks/).',
+        '',
+        '![TEST 01 Multilingual Typography](assets/benchmarks/compare-01-typography-poster.jpg)',
+        '',
+        '![TEST 02 8K Watch Macro](assets/benchmarks/compare-02-8k-watch-macro.jpg)',
+        '',
+        '![TEST 03 Native Transparent PNG](assets/benchmarks/compare-03-transparent-stickers.jpg)',
+        '',
+        '![TEST 04 E-Commerce Logo Lock](assets/benchmarks/compare-04-ecommerce-logo-lock.jpg)',
       ].join('\n');
 
   const tocTitle = isZh ? '## 📚 目录导航' : '## 📚 Table of Contents';
