@@ -433,6 +433,126 @@
         "handle": "@fofrAI",
         "url": "https://x.com/fofrAI"
       }
+    },
+    {
+      "slug": "x-sundarpichai-official-launch",
+      "category": "new-in-v3",
+      "title_en": "Official Nano Banana 3 Launch: Precision Object Edit, Transparency & HEX Control (via @sundarpichai)",
+      "title_zh": "Google CEO 官宣 Nano Banana 3 五大核心升级：单物体精准修图、透明底与 HEX 控色（源自 @sundarpichai）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "official",
+        "hex-brand",
+        "transparent-png",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-sundarpichai-official-launch.webp",
+      "prompt": "Isolate and edit only the target subject in this scene without altering anything else: adjust the hero object's surface to exact brand HEX #FFE629, export on a clean transparent PNG background, and preserve consistent lighting, typography, and subject proportions across multi-turn edits.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/sundarpichai/status/2130354457565421885",
+      "author": {
+        "name": "Sundar Pichai",
+        "handle": "@sundarpichai",
+        "url": "https://x.com/sundarpichai"
+      }
+    },
+    {
+      "slug": "x-songyoupeng-visual-perception",
+      "category": "new-in-v3",
+      "title_en": "Vision Banana Inside Nano Banana 3: Promptable Visual Perception in Plain English (via @songyoupeng)",
+      "title_zh": "Vision Banana 正式并入 Nano Banana 3：自然语言直接做视觉感知与分割（源自 @songyoupeng）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "visual-perception",
+        "segmentation",
+        "vision-banana",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-songyoupeng-visual-perception.webp",
+      "prompt": "Perform visual perception on the uploaded scene in plain English: output a clean pixel-aligned semantic segmentation overlay highlighting every distinct foreground object in high-contrast flat RGB mask colors, keeping exact camera geometry and pixel alignment identical to the source image.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/songyoupeng/status/2130352899301728466",
+      "author": {
+        "name": "Songyou Peng",
+        "handle": "@songyoupeng",
+        "url": "https://x.com/songyoupeng"
+      }
+    },
+    {
+      "slug": "x-skalskip92-segmentation-masks",
+      "category": "benchmarks",
+      "title_en": "Segmentation Mask VLM Benchmark: 71.3% Mask F1@50 at $0.12/Image (via @skalskip92)",
+      "title_zh": "VLM 图像分割掩码基准实测：71.3% Mask F1@50，更快更便宜（源自 @skalskip92）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "benchmark",
+        "segmentation",
+        "vlm",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-skalskip92-segmentation-masks.webp",
+      "prompt": "Generate an exact pixel-aligned instance segmentation mask for the uploaded image: render each detected target object as a crisp solid high-contrast silhouette mask on a uniform dark background, preserving exact object boundaries, scale, and canvas coordinates.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/skalskip92/status/2130449930921844847",
+      "author": {
+        "name": "Piotr Skalski (SkalskiP)",
+        "handle": "@skalskip92",
+        "url": "https://x.com/skalskip92"
+      }
+    },
+    {
+      "slug": "x-fofrai-modern-photography-book",
+      "category": "editing",
+      "title_en": "Unusual Modern Glossy Photography Book Page with Printed Caption (via @fofrAI)",
+      "title_zh": "前卫现代摄影画册铜版纸实拍内页与印刷图注（源自 @fofrAI 爆款 Prompt）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "editorial",
+        "photography",
+        "print",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-fofrai-modern-photography-book.webp",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/fofrAI/status/2130381776535347616",
+      "author": {
+        "name": "fofr",
+        "handle": "@fofrAI",
+        "url": "https://x.com/fofrAI"
+      }
+    },
+    {
+      "slug": "x-iamemily2050-early-access-showcase",
+      "category": "character-consistency",
+      "title_en": "Early-Access 8K Fidelity, Consistent Characters & Style Reuse Showcase (via @IamEmily2050)",
+      "title_zh": "抢先体验实测：8K 像素保真、角色一致性与多轮零偏色修图（源自 @IamEmily2050）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "8k",
+        "consistency",
+        "style-reuse",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-iamemily2050-early-access-showcase.webp",
+      "prompt": "Editorial portrait and style-consistent 8K study showcasing zero color shift, fine pixel fidelity, natural skin texture, and exact HEX palette adherence across multi-turn creative edits. Keep facial identity, lighting direction, and composition locked.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/IamEmily2050/status/2130351856237031701",
+      "author": {
+        "name": "Emily",
+        "handle": "@IamEmily2050",
+        "url": "https://x.com/IamEmily2050"
+      }
     }
   ]
 }
