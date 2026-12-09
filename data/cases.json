@@ -825,6 +825,31 @@
         "handle": "@aisdk",
         "url": "https://x.com/aisdk"
       }
+    },
+    {
+      "slug": "x-zondarkai-nb3-vs-gpt26-9scene-benchmark",
+      "category": "benchmarks",
+      "title_en": "9-Scene Head-to-Head Benchmark: Nano Banana 3 vs GPT Image 2.6 (Thinking High)",
+      "title_zh": "9 组高难场景横评：Nano Banana 3 vs GPT Image 2.6（Thinking High）",
+      "model": "Nano Banana 3 vs GPT Image 2.6",
+      "tags": [
+        "benchmark",
+        "gpt-image-2.6",
+        "photorealism",
+        "physics",
+        "portraits"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-zondarkai-nb3-vs-gpt26-benchmark.webp",
+      "prompt": "9-scene controlled comparison (Thinking: High; Top/Left = Nano Banana 3, Bottom/Right = GPT Image 2.6) across epic spectacles, high-speed physics, backlit water, multi-person dinner, and close-up portraits. Key finding: Nano Banana 3 wins on photorealism, restrained natural color/lighting, facial likeness, and hand reliability; GPT Image 2.6 wins on dramatic camera framing and immediate cinematic atmosphere.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/ZondarkAI/status/2130381504899666001",
+      "author": {
+        "name": "Zondark",
+        "handle": "@ZondarkAI",
+        "url": "https://x.com/ZondarkAI"
+      }
     }
   ]
 }

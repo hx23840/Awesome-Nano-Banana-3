@@ -8,13 +8,13 @@
 
 公式リリース後の実測済み **Nano Banana 3**（`gemini-nano-banana-3` / `GEMPIX 3`）プロンプト集 — X クリエイター実作・3モデル比較ベンチマーク・ワンクリックオンラインスタジオ対応。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-32-facc15?style=flat&labelColor=111827)](#目次) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-33-facc15?style=flat&labelColor=111827)](#目次) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
 
 [![English](https://img.shields.io/badge/English-334155?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-F5D033?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
 
 **[🌐 Browse Prompt Library](https://awesomenanobanana3.com/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ Open NB3 Online Studio](https://awesomenanobanana3.com/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D Sprite Sheet Generator](https://awesomenanobanana3.com/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 Prompt Guide](https://awesomenanobanana3.com/prompt-guide?ref=github)**
 
-**32** Post-Launch Verified Real Cases (100% Source-Attributed) · **8** Core Capabilities · **8** Languages · AI-Ready [`llms.txt`](llms.txt) · Updated `2026-12-09`
+**33** Post-Launch Verified Real Cases (100% Source-Attributed) · **8** Core Capabilities · **8** Languages · AI-Ready [`llms.txt`](llms.txt) · Updated `2026-12-09`
 
 </div>
 
@@ -88,7 +88,7 @@
 | 👤 [**Character & Identity Consistency**](#character-consistency) | **4** | Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers. | [Browse Cases](#character-consistency) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=character-consistency) |
 | 🎨 [**3D Figurines, Isometric & Stickers**](#3d-stickers) | **3** | Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing. | [Browse Cases](#3d-stickers) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=3d-stickers) |
 | ✏️ [**Precision Image Editing**](#editing) | **3** | Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity. | [Browse Cases](#editing) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=editing) |
-| 🆚 [**Model Benchmarks (v3 vs v2.1)**](#benchmarks) | **4** | Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity. | [Browse Cases](#benchmarks) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
+| 🆚 [**Model Benchmarks (v3 vs v2.1)**](#benchmarks) | **5** | Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity. | [Browse Cases](#benchmarks) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
 
 ## 🚀 クイックスタート（Nano Banana 3 の使い方）
 
@@ -116,7 +116,7 @@
 - 👤 [Character & Identity Consistency](#character-consistency) (4)
 - 🎨 [3D Figurines, Isometric & Stickers](#3d-stickers) (3)
 - ✏️ [Precision Image Editing](#editing) (3)
-- 🆚 [Model Benchmarks (v3 vs v2.1)](#benchmarks) (4)
+- 🆚 [Model Benchmarks (v3 vs v2.1)](#benchmarks) (5)
 
 ---
 
@@ -843,6 +843,27 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 ```
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism&action=hd)
+
+### 33. 9-Scene Head-to-Head Benchmark: Nano Banana 3 vs GPT Image 2.6 (Thinking High)
+
+> **Model**: Nano Banana 3 vs GPT Image 2.6 | **Tags**: `benchmark` `gpt-image-2.6` `photorealism` `physics` `portraits` | **Author**: [Zondark (@ZondarkAI)](https://x.com/ZondarkAI) | **Source**: [Original Post](https://x.com/ZondarkAI/status/2130381504899666001)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-zondarkai-nb3-vs-gpt26-benchmark.webp" alt="9-Scene Head-to-Head Benchmark: Nano Banana 3 vs GPT Image 2.6 (Thinking High) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+9-scene controlled comparison (Thinking: High; Top/Left = Nano Banana 3, Bottom/Right = GPT Image 2.6) across epic spectacles, high-speed physics, backlit water, multi-person dinner, and close-up portraits. Key finding: Nano Banana 3 wins on photorealism, restrained natural color/lighting, facial likeness, and hand reliability; GPT Image 2.6 wins on dramatic camera framing and immediate cinematic atmosphere.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark&action=hd)
 
 ---
 

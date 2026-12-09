@@ -8,13 +8,13 @@
 
 发布后真实实测 **Nano Banana 3**（`gemini-nano-banana-3` / `GEMPIX 3`）精选提示词库 — 100% 真实社区出图与 X 原作者溯源、真机三方横评与一键在线工作台。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-32-facc15?style=flat&labelColor=111827)](#目录导航) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-33-facc15?style=flat&labelColor=111827)](#目录导航) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
 
 [![English](https://img.shields.io/badge/English-334155?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-F5D033?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-334155?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
 
 **[🌐 在线浏览全部提示词](https://awesomenanobanana3.com/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ 打开 NB3 在线工作台](https://awesomenanobanana3.com/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D 精灵图生成器](https://awesomenanobanana3.com/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 官方提示词指南](https://awesomenanobanana3.com/prompt-guide?ref=github)**
 
-**32** 个发布后真实实测案例（100% 附 X 原帖溯源） · **8** 大原生能力 · **8** 种语言 · 同步提供 [`llms.txt`](llms.txt) · 更新于 `2026-12-09`
+**33** 个发布后真实实测案例（100% 附 X 原帖溯源） · **8** 大原生能力 · **8** 种语言 · 同步提供 [`llms.txt`](llms.txt) · 更新于 `2026-12-09`
 
 </div>
 
@@ -88,7 +88,7 @@
 | 👤 [**人物与 IP 一致性**](#character-consistency) | **4** | 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。 | [查看案例](#character-consistency) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=character-consistency) |
 | 🎨 [**3D 盲盒手办、微缩景观与贴纸**](#3d-stickers) | **3** | 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。 | [查看案例](#3d-stickers) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=3d-stickers) |
 | ✏️ [**自然语言精准修图与重打光**](#editing) | **3** | 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。 | [查看案例](#editing) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=editing) |
-| 🆚 [**模型横评对比（v3 vs v2.1）**](#benchmarks) | **4** | 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。 | [查看案例](#benchmarks) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
+| 🆚 [**模型横评对比（v3 vs v2.1）**](#benchmarks) | **5** | 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。 | [查看案例](#benchmarks) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
 
 ## 🚀 快速开始（如何使用 Nano Banana 3）
 
@@ -116,7 +116,7 @@
 - 👤 [人物与 IP 一致性](#character-consistency) (4)
 - 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (3)
 - ✏️ [自然语言精准修图与重打光](#editing) (3)
-- 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (4)
+- 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (5)
 
 ---
 
@@ -843,6 +843,27 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 ```
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism&action=hd)
+
+### 33. 9 组高难场景横评：Nano Banana 3 vs GPT Image 2.6（Thinking High）
+
+> **模型**：Nano Banana 3 vs GPT Image 2.6 ｜ **标签**：`benchmark` `gpt-image-2.6` `photorealism` `physics` `portraits` ｜ **作者**：[Zondark (@ZondarkAI)](https://x.com/ZondarkAI) ｜ **原帖**：[查看原帖](https://x.com/ZondarkAI/status/2130381504899666001)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-zondarkai-nb3-vs-gpt26-benchmark.webp" alt="9 组高难场景横评：Nano Banana 3 vs GPT Image 2.6（Thinking High） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+9-scene controlled comparison (Thinking: High; Top/Left = Nano Banana 3, Bottom/Right = GPT Image 2.6) across epic spectacles, high-speed physics, backlit water, multi-person dinner, and close-up portraits. Key finding: Nano Banana 3 wins on photorealism, restrained natural color/lighting, facial likeness, and hand reliability; GPT Image 2.6 wins on dramatic camera framing and immediate cinematic atmosphere.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark&action=hd)
 
 ---
 
