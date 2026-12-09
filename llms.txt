@@ -1,0 +1,271 @@
+# Awesome Nano Banana 3
+
+> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 32 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-09.
+
+## Key Facts & DeepMind Benchmarks
+- Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)
+- Native Transparent PNG: 0.930 alpha accuracy (2.17x vs Nano Banana 2.1 0.429)
+- Native 3-6 Layer Splitting: 1109 Elo (vs GPT-Image-2.5 997) with smart background inpainting
+- Layered Editable SVG: 1093 Elo (vs 994) with live editable text nodes
+- Multi-Turn Sketch & Mask Editing: 0.824 consistency
+- Character & Product Lock: 1053 Elo
+- Native Resolutions: 2K, 4K, and 8K ($0.0336-$0.3402)
+
+## Live Online Tools (awesomenanobanana3.com)
+- [AI Image Studio](https://awesomenanobanana3.com/generate): Run Nano Banana 3, NB 2.1, Flash, Pro & GPT Image 2.6 online
+- [Image Editor](https://awesomenanobanana3.com/edit): Multi-turn mask & brand-lock photo editing
+- [8K Studio](https://awesomenanobanana3.com/8k): Native 8K macro & commercial product generation
+- [Transparent PNG Generator](https://awesomenanobanana3.com/transparent-png): Native 4-channel RGBA cutouts
+- [2D Sprite Sheet Generator](https://awesomenanobanana3.com/sprite-sheet): Transparent 3x3 & 4x1 game animation strips
+- [Prompt Guide](https://awesomenanobanana3.com/prompt-guide): Official Nano Banana 3 prompting best practices
+- [QR Code Ad Generator](https://awesomenanobanana3.com/qr-code): Scannable artistic QR code posters
+- [Visual Perception Lab](https://awesomenanobanana3.com/visual-perception): Segmentation masks & visual reasoning
+- [4K Infographic Maker](https://awesomenanobanana3.com/infographic): Blog & notes to 4K editorial infographics
+- [Comic Strip Generator](https://awesomenanobanana3.com/comic-generator): Multi-panel character-consistent comics
+- [Curated Prompt Library](https://awesomenanobanana3.com/prompts): Browse and 1-click remix all verified prompts
+
+## Repository Files & Translations
+- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (32 cases)
+- [3-Way Benchmarks](https://github.com/hx23840/Awesome-Nano-Banana-3/tree/main/benchmarks): Raw outputs & reproducible comparison scripts
+- [English README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README.md)
+- [简体中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh.md)
+- [繁體中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh-TW.md)
+- [日本語 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_ja-JP.md)
+- [한국어 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_ko-KR.md)
+- [Español README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_es-ES.md)
+- [Français README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_fr-FR.md)
+- [Deutsch README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_de-DE.md)
+
+## Categories
+- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 14 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
+- E-commerce & Product Design (`ecommerce`, 4 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
+- Character & Identity Consistency (`character-consistency`, 4 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
+- 3D Figurines, Isometric & Stickers (`3d-stickers`, 3 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
+- Precision Image Editing (`editing`, 3 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
+- Model Benchmarks (v3 vs v2.1) (`benchmarks`, 4 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
+
+## All Verified Cases (32)
+
+### 1. 2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)
+- Slug: `x-fofr-transparent-game-sprites` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @fofrAI | Source: https://x.com/fofrAI/status/2130387363301879969
+- Tags: transparent-png, game-sprites, consistency, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-fofr-transparent-game-sprites
+- Prompt: A clean horizontal 4-frame 2D side-scrolling platformer jump animation sprite sheet (idle, crouch, mid-air jump, landing) of a cute retro-futuristic neon banana hero wearing cyan sneakers and a tiny jetpack. Identical character proportions, pixel-crisp cel shading, evenly spaced on a 100% pure transparent PNG alpha background with zero scenery, zero ground, and zero checkerboard.
+
+### 2. One-Shot Parallax Scroll Website Foreground Layer (via @genevieve__h)
+- Slug: `x-genevieve-parallax-scroll-website` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @genevieve__h | Source: https://x.com/genevieve__h/status/2130348417347948565
+- Tags: transparent-png, parallax, web-design, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-genevieve-parallax-scroll-website
+- Prompt: A stylized foreground parallax website hero illustration layer featuring a silhouette of a futuristic Tokyo balcony with a glowing neon banana lantern, lush potted monstera leaves, and floating golden sparkles, isolated cleanly on a 100% pure transparent PNG alpha background for smooth web scroll depth compositing.
+
+### 3. 4-Layer Poster Decomposition & Multi-Layer Stack Workflow (via @ghumare64)
+- Slug: `x-ghumare-4-layer-poster-decomposition` | Category: `editing` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @ghumare64 | Source: https://x.com/ghumare64/status/2130379021024116909
+- Tags: layer-splitting, poster, workflow, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition
+- Prompt: Isometric 3D exploded layer-stack visualization showing a modern Swiss design poster cleanly decomposed into 4 floating translucent parallel layers over a dark obsidian studio background: bottom textured paper layer, vibrant yellow geometric shape layer, brushed product hero layer, and sharp floating grotesque typography layer labeled 'LAYER 1' through 'LAYER 4'. Crisp architectural lighting, ultra-clean studio render.
+
+### 4. Layered SVG Campaign Poster with Live Editable Text
+- Slug: `layered-editable-svg-poster` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: Awesome Nano Banana 3 | Source: https://deepmind.google/models/nano-banana/nano-banana-3/
+- Tags: svg, editable-text, hex-brand, new-in-v3
+- Remix URL: https://awesomenanobanana3.com/remix/layered-editable-svg-poster
+- Prompt: Design a Swiss modernist launch poster as a layered SVG with live editable text and separate vector/image groups. Exact brand palette: #111318 obsidian background, #FFE629 neon banana yellow geometric centerpiece, #FFFFFF grotesque headline 'NANO BANANA 3'. Keep headline, date block, and 3-column footer as live editable SVG text nodes for instant localization.
+
+### 5. Native 3–6 Layer Split E-Commerce Ad with Smart Inpainting
+- Slug: `native-layer-split-product-ad` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: Awesome Nano Banana 3 | Source: https://deepmind.google/models/nano-banana/nano-banana-3/
+- Tags: layer-splitting, ecommerce, transparent-png, new-in-v3
+- Remix URL: https://awesomenanobanana3.com/remix/native-layer-split-product-ad
+- Prompt: Create a commercial skincare campaign hero composed for native 4-layer decomposition: (1) wet dark basalt stone background with soft morning sunlight, (2) matte terracotta 'TERRA Botanical Cream' jar with 100% locked label, (3) fresh eucalyptus sprig foreground prop, and (4) clean promotional headline overlay. Ensure clean smart-inpainted background behind the product layer.
+
+### 6. Native Transparent PNG Kawaii Sticker Pack
+- Slug: `transparent-png-kawaii-sticker-pack` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: Awesome Nano Banana 3
+- Tags: transparent-png, stickers, design
+- Remix URL: https://awesomenanobanana3.com/remix/transparent-png-kawaii-sticker-pack
+- Prompt: A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearing futuristic headphones, holding a camera, drinking boba tea, coding on a laptop, skateboarding, and giving a thumbs up. Clean thick white die-cut border around each sticker, crisp vector-like cel shading, isolated on a pure transparent PNG background with zero drop shadow artifacts.
+
+### 7. 8K Luxury Chronograph Watch Macro Studio Shot
+- Slug: `8k-luxury-watch-macro` | Category: `ecommerce` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: Awesome Nano Banana 3
+- Tags: 8k, ecommerce, macro
+- Remix URL: https://awesomenanobanana3.com/remix/8k-luxury-watch-macro
+- Prompt: Transform the uploaded watch photo into an ultra-detailed 8K commercial macro studio photograph. Resting on dark brushed slate stone with subtle morning water droplets, dramatic rim lighting highlighting brushed titanium chamfers, sapphire crystal anti-reflective sheen, and crisp dial engravings. Shot on 100mm macro lens, f/4, commercial luxury advertising grade.
+
+### 8. Consistent Character 3-View Turnaround Sheet
+- Slug: `consistent-character-3-view-sheet` | Category: `character-consistency` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: Awesome Nano Banana 3
+- Tags: consistency, character-design, turnaround
+- Remix URL: https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet
+- Prompt: Create a clean professional character design turnaround sheet based on the reference portrait, keeping exact facial identity, hairstyle, and proportions consistent across all views. Three full-body standing views side-by-side: front view, side profile view, and back view. Wearing a minimalist techwear olive jacket, dark cargo pants, and white sneakers. Neutral light gray studio background, soft even lighting, crisp production reference sheet.
+
+### 9. 3D Blind-Box Collectible Figurine on Desk
+- Slug: `3d-blind-box-cyberpunk-figurine` | Category: `3d-stickers` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: Awesome Nano Banana 3
+- Tags: 3d, figurine, blind-box
+- Remix URL: https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine
+- Prompt: Turn the subject from the reference photo into a cute chibi vinyl blind-box collectible figurine (Pop Mart style) standing on a circular clear acrylic base. Matte PVC and glossy accent textures, oversized expressive eyes while preserving recognizable hair and outfit details. Placed on a warm wooden desk next to its retail collector box, soft natural window light, shallow depth of field.
+
+### 10. Precision Golden Hour Relighting & Wardrobe Swap
+- Slug: `precision-golden-hour-relighting` | Category: `editing` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: Awesome Nano Banana 3
+- Tags: editing, relighting, portrait
+- Remix URL: https://awesomenanobanana3.com/remix/precision-golden-hour-relighting
+- Prompt: Keep the person's exact face, expression, hair, and pose unchanged. Relight the entire scene with warm cinematic golden hour sunlight coming from the left, adding natural rim light on the hair and soft warm shadows. Change the outfit to a tailored cream linen blazer over a black crewneck tee, and replace the background with a softly blurred Tokyo rooftop terrace at sunset.
+
+### 11. Dense Multilingual Typography Poster Benchmark
+- Slug: `typography-poster-v3-vs-v21` | Category: `benchmarks` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: Awesome Nano Banana 3
+- Tags: benchmark, typography, poster
+- Remix URL: https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21
+- Prompt: A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white paper. Bold black grotesque headline at the top reading 'NANO BANANA 3', subheadline '8K MULTIMODAL IMAGE ENGINE', a vibrant neon yellow geometric banana silhouette in the center, and a crisp clean 3-column metadata footer reading 'DECEMBER 2026 / 8K RESOLUTION / TRANSPARENT PNG'. Every single letter sharply rendered with accurate kerning and zero spelling errors.
+
+### 12. Multi-Image Edit Arena #2 & 3D Imaging #1 Benchmark (via @arena)
+- Slug: `x-arena-multi-image-edit-leaderboard` | Category: `benchmarks` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @arena | Source: https://x.com/arena/status/2130431738749055058
+- Tags: benchmark, multi-image-edit, 3d, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard
+- Prompt: Multi-Image Edit Arena benchmark evaluation: Gemini Nano Banana 3 achieves #2 overall (1498 pts, +82 pts over prior generation) and #1 in 3D Imaging & Modeling (1564 vs 1545 over GPT Image 2.5 Sunburst). Test multi-image reference composition and 3D product/character angle editing with consistent lighting and geometry.
+
+### 13. Official Nano Banana 3 Ultimate Prompting Guide & Narrative Formula (via @fofrAI & @khulandav)
+- Slug: `x-fofrai-ultimate-prompt-guide` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @fofrAI | Source: https://x.com/fofrAI/status/2130358628163174476
+- Tags: prompt-guide, official, narrative, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-fofrai-ultimate-prompt-guide
+- Prompt: Formula: [Subject] + [Action] + [Location/context] + [Composition] + [Style/specs]. Example: A matte ceramic espresso cup with a thin gold rim, steam rising from fresh crema, resting solidly on a travertine counter in morning window light. Low angle, cup in the left third with clean space on the right for copy.
+
+### 14. Die-Cut Matte Vinyl Sticker on Native Transparent PNG with Exact HEX (via @khulandav / Google Cloud)
+- Slug: `x-khulandav-transparent-sticker-cutout` | Category: `3d-stickers` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @khulandav | Source: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts
+- Tags: transparent-png, stickers, hex-brand, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout
+- Prompt: Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading "99.99% UPTIME" and "GLOBAL CLOUD", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.
+
+### 15. Curved 3D Aluminum Can Packaging Wrap with Exact HEX Colors (via @khulandav / Google Cloud)
+- Slug: `x-khulandav-hex-packaging-wrap` | Category: `ecommerce` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @khulandav | Source: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#brand-control
+- Tags: ecommerce, packaging, hex-brand, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap
+- Prompt: Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets. Then branch Tart Cherry (#E62429), Matcha Mint (#25B567), and Wild Berry (#8C52FF) variants in 1 hop.
+
+### 16. Scannable QR Code Embedded in London Underground Ad (via @fofrAI)
+- Slug: `x-fofrai-qr-underground-ad` | Category: `ecommerce` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @fofrAI | Source: https://x.com/fofrAI/status/2130366047903740068
+- Tags: qr-code, advertising, ecommerce, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad
+- Prompt: generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano Banana 3 on the London Underground at King's Cross. Use a photo of a bunch of 3 bananas in the ad. No embellishments, but make it a compelling ad.
+
+### 17. Official Nano Banana 3 Launch: Precision Object Edit, Transparency & HEX Control (via @sundarpichai)
+- Slug: `x-sundarpichai-official-launch` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @sundarpichai | Source: https://x.com/sundarpichai/status/2130354457565421885
+- Tags: official, hex-brand, transparent-png, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-sundarpichai-official-launch
+- Prompt: Isolate and edit only the target subject in this scene without altering anything else: adjust the hero object's surface to exact brand HEX #FFE629, export on a clean transparent PNG background, and preserve consistent lighting, typography, and subject proportions across multi-turn edits.
+
+### 18. Vision Banana Inside Nano Banana 3: Promptable Visual Perception in Plain English (via @songyoupeng)
+- Slug: `x-songyoupeng-visual-perception` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @songyoupeng | Source: https://x.com/songyoupeng/status/2130352899301728466
+- Tags: visual-perception, segmentation, vision-banana, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-songyoupeng-visual-perception
+- Prompt: Perform visual perception on the uploaded scene in plain English: output a clean pixel-aligned semantic segmentation overlay highlighting every distinct foreground object in high-contrast flat RGB mask colors, keeping exact camera geometry and pixel alignment identical to the source image.
+
+### 19. Segmentation Mask VLM Benchmark: 71.3% Mask F1@50 at $0.12/Image (via @skalskip92)
+- Slug: `x-skalskip92-segmentation-masks` | Category: `benchmarks` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @skalskip92 | Source: https://x.com/skalskip92/status/2130449930921844847
+- Tags: benchmark, segmentation, vlm, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks
+- Prompt: Generate an exact pixel-aligned instance segmentation mask for the uploaded image: render each detected target object as a crisp solid high-contrast silhouette mask on a uniform dark background, preserving exact object boundaries, scale, and canvas coordinates.
+
+### 20. Unusual Modern Glossy Photography Book Page with Printed Caption (via @fofrAI)
+- Slug: `x-fofrai-modern-photography-book` | Category: `editing` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @fofrAI | Source: https://x.com/fofrAI/status/2130381776535347616
+- Tags: editorial, photography, print, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-fofrai-modern-photography-book
+- Prompt: Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.
+
+### 21. Early-Access 8K Fidelity, Consistent Characters & Style Reuse Showcase (via @IamEmily2050)
+- Slug: `x-iamemily2050-early-access-showcase` | Category: `character-consistency` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @IamEmily2050 | Source: https://x.com/IamEmily2050/status/2130351856237031701
+- Tags: 8k, consistency, style-reuse, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-iamemily2050-early-access-showcase
+- Prompt: Editorial portrait and style-consistent 8K study showcasing zero color shift, fine pixel fidelity, natural skin texture, and exact HEX palette adherence across multi-turn creative edits. Keep facial identity, lighting direction, and composition locked.
+
+### 22. Minimalist Typography Poster 'Ship on Fresh Powder' via AI Gateway (via @vercel_dev)
+- Slug: `x-vercel-ship-on-fresh-powder-poster` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @vercel_dev | Source: https://x.com/vercel_dev/status/2130401456436171011
+- Tags: poster, typography, vercel, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-vercel-ship-on-fresh-powder-poster
+- Prompt: poster 'Ship on Fresh Powder' — sharp Swiss minimalist editorial typography poster generated with google/gemini-nano-banana-3 via Vercel AI Gateway (npx ai-cli image).
+
+### 23. 8K Upscaling & Interactive Moving Elements Workflow (via @LexnLin)
+- Slug: `x-lexnlin-8k-upscale-moving-elements` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @LexnLin | Source: https://x.com/LexnLin/status/2130350268910850398
+- Tags: 8k, upscaling, editing, video-demo, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-lexnlin-8k-upscale-moving-elements
+- Prompt: Move the selected foreground element cleanly to a new position in the scene while reconstructing the occluded background seamlessly, keeping lighting, shadows, and camera perspective identical, then upscale the locked composition up to native 8K resolution.
+
+### 24. Blog Post to 4K Visual Summary Infographic in One Shot (via @fofrAI)
+- Slug: `x-fofrai-blog-to-infographic-summary` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @fofrAI | Source: https://x.com/fofrAI/status/2130348639533092909
+- Tags: infographic, summary, typography, 4k, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-fofrai-blog-to-infographic-summary
+- Prompt: Read the attached blog post or pasted key points and design a crisp, publication-ready 16:9 visual summary infographic. Include a bold top headline, clearly numbered feature cards with clean vector-style illustrations, exact legible bullet typography with zero garbled glyphs, and balanced whitespace.
+
+### 25. Notes & Ideas to Multi-Panel Comic Strips (via @Gemini_Notebook)
+- Slug: `x-gemini-notebook-multi-panel-comics` | Category: `3d-stickers` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @Gemini_Notebook | Source: https://x.com/Gemini_Notebook/status/2130352308068524537
+- Tags: comics, storyboard, consistency, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-gemini-notebook-multi-panel-comics
+- Prompt: Turn these notes into a clean 4-panel (2x2) multi-panel comic strip with crisp white gutters, expressive consistent characters across every panel, legible hand-lettered speech bubbles with zero typos, and vibrant modern graphic novel ink-and-color shading.
+
+### 26. Self-Recursive Disposable Camera Vinyl Store Photo (via @fofrAI)
+- Slug: `x-fofrai-self-recursive-vinyl-photo` | Category: `character-consistency` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @fofrAI | Source: https://x.com/fofrAI/status/2130355228239122825
+- Tags: recursive, film-photo, consistency, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-fofrai-self-recursive-vinyl-photo
+- Prompt: make a self-recursive disposable camera photo of a woman at a thrift store pulling a worn vinyl record sleeve out of a wooden crate and holding it angled toward the camera, having just noticed the album cover art is this exact photo of her holding the record in the store, no datestamp, she's holding it slightly rotated, include a logo "Recursive Records", vibrant and modern fashion choices in a modern store. she is wearing a patterned wooly top that has a repeating 3x bunch of bananas motif, she is wearing thick yellow rimmed glasses, her long hair has a yellow highlight strip, there's an old and faded "Nano" tattoo visible on her forearm, she has large golden monstera leaf earrings
+
+### 27. Skeleton Rig Sketch to Pixel Art Animation Sprite Sheet (via @gtanczyk)
+- Slug: `x-gtanczyk-skeleton-rig-pixel-animation` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @gtanczyk | Source: https://x.com/gtanczyk/status/2130382657250886054
+- Tags: pixel-art, game-sprites, skeleton-rig, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-gtanczyk-skeleton-rig-pixel-animation
+- Prompt: Use the uploaded 2D animation skeleton rig sketch as exact frame-by-frame pose guidance: render a crisp 16-bit pixel art cat character cleanly painted directly on top of each skeleton pose, preserving exact joint positions, frame spacing, proportions, and consistent pixel palette on a pure transparent PNG background with zero skeleton lines remaining.
+
+### 28. Candid iPhone Flash Nightlife Realism: NB3 vs GPT-Image-2.5 (via @katedeyneka)
+- Slug: `x-katedeyneka-candid-iphone-flash-realism` | Category: `benchmarks` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @katedeyneka | Source: https://x.com/katedeyneka/status/2130373826408226819
+- Tags: realism, iphone-flash, benchmark, json-prompt, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism
+- Prompt: A real candid photo a friend took on an iPhone at dinner. Seated right next to her at eye level on a plush dusty-pink velvet restaurant banquette, the camera is angled slightly down with the iPhone flash turned on. A woman in her late 20s with long blonde hair parted in the middle, blue-green eyes, and natural skin with visible texture and slight shine from the flash leans her left arm casually along the top of the pink velvet backrest, turning toward the lens with a relaxed closed-mouth smile. She wears a sleeveless black satin V-neck dress with a pale pink ruffle detail at the left shoulder, a long crystal drop earring, multiple rings on both hands, and light pink manicured nails. Beside her is a long dining table draped in a patterned pink tablecloth cluttered with lit white taper candles in silver holders, wine glasses, cut-glass tumblers, and bottles, with blurred diners further down the table. Behind her are two tall frosted stone pillar lamps with dark fringed shades against a textured brown wall and warm amber sconces. Hard direct iPhone flash lighting mixed with dim warm ambient candlelight showing slight handheld motion trails. The look of an iPhone photo: crisp foreground focus, punchy HDR, slight wide-angle distortion at the edges, and true-to-life colors. CRITICAL: not a fashion editorial, no studio light, no cinematic colour grade, no artificial bokeh, no airbrushed skin, no readable brand names.
+
+### 29. Dynamic [BRAND NAME] Luxury Collector's Authenticity Card Mockup
+- Slug: `x-amirmushich-branding-mockup` | Category: `ecommerce` | Model: Nano Banana 3
+- Author: @AmirMushich | Source: https://x.com/AmirMushich/status/2130392121224081425
+- Tags: branding, mockup, ecommerce, luxury, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup
+- Prompt: Brand: [BRAND NAME] Ultra-luxury macro studio photograph of an exclusive vertical collector's authenticity card for the specified brand, presented flat-lay dead-center against a pure pitch-black void background with generous dark negative space around the edges. Material & Color Adaptation: The card is crafted from ultra-heavyweight, tactile, matte cotton-rag archival paper with visible organic micro-fibers and fine mineral grain. The paper stock is dyed in a deep, moody, dark-luxury interpretation of the brand's iconic signature color palette—rich, velvety, and refined enough to feel like a bespoke collector's dark edition while unmistakably honoring the brand's colors. Sweeping across the lower two-thirds of the surface, intricate blind-debossed guilloché contour waves are deeply pressed into the paper fibers, forming sculptural ridges that catch grazing light. Centerpiece Seal: Positioned in the exact center is a richly detailed, three-dimensional hot-stamped metallic foil authenticity medallion with an octagonal scalloped border and fine radiating fluted security ridges. At the recessed center of the medallion sits the brand's unmistakable iconic emblem/logo embossed in crisp high relief, encircled by micro-engraved rim text reading "AUTHENTIC • CERTIFIED". The metallic finish of the seal and foil accents (such as brushed champagne gold, liquid platinum, burnished copper, or dark chrome) automatically harmonizes with the brand's visual identity, showing realistic beveled edges, subtle micro-grain, and luminous specular reflections. Typography & Footer: Near the upper section, the brand's official wordmark is deeply debossed in matching metallic foil, partially veiled in shadow so only the razor-sharp metallic edges glint subtly in the dark. Along the bottom edge, balanced minimalist print details are stamped in crisp micro-foil: a tiny, refined two-line authenticity statement on the lower left and a delicate handwritten-style metallic signature flourish paired with a subtle edition mark on the lower right. Lighting & Physics: Dramatic low-key chiaroscuro studio lighting. A soft, directional raking light enters from the lower right, skimming diagonally across the card to expose the raw paper fibers, cast delicate micro-shadows inside the debossed wave grooves, and ignite iridescent metallic glints across the 3D seal. The illumination falls off smoothly into deep, velvety darkness toward the top of the card, blending naturally into the black background. Camera & Composition: Shot straight overhead on a medium-format camera with a 100mm macro lens, razor-sharp focus across paper grain and metallic embossing, authentic optical light falloff, high micro-contrast, zero artificial plastic gloss, pure luxury print editorial aesthetic. Vertical 3:4 aspect ratio.
+
+### 30. 10-Step Granular Control Showcase: Isolate, Transparent, Layers, HEX, Font & Lighting
+- Slug: `x-gracepursuits-granular-controls` | Category: `new-in-v3` | Model: Nano Banana 3
+- Author: @gracepursuits | Source: https://x.com/gracepursuits/status/2130371456622055653
+- Tags: granular-controls, transparent-png, hex-color, font-control, lighting, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-gracepursuits-granular-controls
+- Prompt: Using the same single ripe yellow banana subject across a 10-step granular editing sequence: (1) clean studio Start shot, (2) Isolate subject with exact bounding mask, (3) export on pure Transparent PNG alpha background, (4) decompose into separate Layers, (5) recolor surface to exact HEX #FF4D00, (6) Restyle into glossy #0F52BA ceramic glaze, (7) apply Playfair Display Font control typography 'NANO BANANA 3' wrapped naturally along the peel, (8) add fluted glass refraction Scene effects, (9) relight with dramatic low-key studio Lighting and fine water droplets, and (10) finish with a radiant blue-and-gold studio aura.
+
+### 31. Editorial New Year Photoshoot Directed in Figma Weave (via @gizakdag)
+- Slug: `x-gizakdag-new-year-photoshoot` | Category: `character-consistency` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @gizakdag | Source: https://x.com/gizakdag/status/2130371543054049599
+- Tags: photoshoot, editorial, figma-weave, consistency, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-gizakdag-new-year-photoshoot
+- Prompt: Direct a complete editorial New Year fashion photoshoot using Gemini Nano Banana 3 and reference sheets in Figma Weave—no physical model, set, or stylist required: wide fisheye lens shot of a high-fashion model in a pastel pink floral-embroidered blazer beside a festively ornamented reindeer and sculpted green tree outdoors under soft overcast daylight, keeping subject identity, wardrobe textures, and cohesive editorial color grading locked across every generation and edit.
+
+### 32. AI SDK Transparent PNG, Upscaling & Layered SVG Options (via @aisdk)
+- Slug: `x-aisdk-transparent-upscale-svg-workflow` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @aisdk | Source: https://x.com/aisdk/status/2130408540271726957
+- Tags: ai-sdk, transparent-png, svg, upscaling, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-aisdk-transparent-upscale-svg-workflow
+- Prompt: Prompt: 'A brass steampunk compass game icon with crisp silhouette edges.' — Invoke google/gemini-nano-banana-3 via Vercel AI SDK generateText() with providerOptions.google.responseFormat set to [{ type: 'image', background: 'transparent', imageSize: '2K' }], unlocking native transparent backgrounds, upscaling, layered SVG output, and mask-based edits.

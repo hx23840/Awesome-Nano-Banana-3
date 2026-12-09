@@ -6,10 +6,198 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'data', 'cases.json');
-const README_EN_PATH = path.join(ROOT, 'README.md');
-const README_ZH_PATH = path.join(ROOT, 'README_zh.md');
+const LLMS_TXT_PATH = path.join(ROOT, 'llms.txt');
 
 const isCheckMode = process.argv.includes('--check');
+
+const FLAGSHIP_SLUGS = [
+  'x-gracepursuits-granular-controls',
+  'x-amirmushich-branding-mockup',
+  'x-fofr-transparent-game-sprites',
+  'x-katedeyneka-candid-iphone-flash-realism',
+  'x-fofrai-qr-underground-ad',
+  'x-fofrai-blog-to-infographic-summary',
+];
+
+const LOCALES = [
+  {
+    code: 'en',
+    file: 'README.md',
+    label: 'English',
+    badgeLabel: 'English',
+    useZhTitle: false,
+    tagline:
+      'Post-Launch Verified **Nano Banana 3** (`gemini-nano-banana-3` / `GEMPIX 3`) Prompt Library — 100% real community outputs with X creator attribution, 3-way benchmarks, and 1-click online playground.',
+    showcaseTitle: '🖼️ Visual Showcase (Post-Launch Verified Real Outputs)',
+    showcaseDesc:
+      'Every showcase below is a **real post-launch output** from official `gemini-nano-banana-3` (not pre-launch speculative templates), with original X creator credit and 1-click online remix.',
+    capTitle: '⚡ 8 Core Nano Banana 3 Capabilities (`gemini-nano-banana-3` / `GEMPIX 3`)',
+    sceneTitle: '🎯 Browse by Commercial Production Scene',
+    quickStartTitle: '## 🚀 Quick Start (How to Use Nano Banana 3)',
+    benchTitle:
+      '## 🆚 Live 3-Way Same-Prompt Benchmarks (Nano Banana 2.1 vs. Nano Banana 3 vs. GPT Image 2.6)',
+    tocTitle: '## 📚 Table of Contents',
+    tocAnchor: '#table-of-contents',
+    tryOnline: '1-Click Remix →',
+    promptHeading: '**Prompt (Copy & Paste):**',
+    contributingTitle: '## 🤝 Contributing & Creator Rewards',
+    disclaimerTitle: '## ⚠️ Disclaimer',
+  },
+  {
+    code: 'zh',
+    file: 'README_zh.md',
+    label: '简体中文',
+    badgeLabel: '%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87',
+    useZhTitle: true,
+    tagline:
+      '发布后真实实测 **Nano Banana 3**（`gemini-nano-banana-3` / `GEMPIX 3`）精选提示词库 — 100% 真实社区出图与 X 原作者溯源、真机三方横评与一键在线工作台。',
+    showcaseTitle: '🖼️ 精选实测橱窗（发布后 100% 真实出图）',
+    showcaseDesc:
+      '以下全部为官方 `gemini-nano-banana-3` **发布后真实实测案例**（非发布前假想模板），完整保留 X 原作者署名并支持一键在线做同款。',
+    capTitle: '⚡ Nano Banana 3 八大原生核心能力（`gemini-nano-banana-3` / `GEMPIX 3`）',
+    sceneTitle: '🎯 按商业生产场景浏览',
+    quickStartTitle: '## 🚀 快速开始（如何使用 Nano Banana 3）',
+    benchTitle: '## 🆚 真机三方同 Prompt 横评（Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6）',
+    tocTitle: '## 📚 目录导航',
+    tocAnchor: '#目录导航',
+    tryOnline: '一键做同款 →',
+    promptHeading: '**Prompt（完整可复制）：**',
+    contributingTitle: '## 🤝 投稿与创作者奖励',
+    disclaimerTitle: '## ⚠️ 免责声明',
+  },
+  {
+    code: 'zh-TW',
+    file: 'README_zh-TW.md',
+    label: '繁體中文',
+    badgeLabel: '%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87',
+    useZhTitle: true,
+    tagline:
+      '發布後真實實測 **Nano Banana 3**（`gemini-nano-banana-3` / `GEMPIX 3`）精選提示詞庫 — 100% 真實社群出圖與 X 原作者溯源、實機三方橫評與一鍵線上工作台。',
+    showcaseTitle: '🖼️ 精選實測櫥窗（發布後 100% 真實出圖）',
+    showcaseDesc:
+      '以下全部為官方 `gemini-nano-banana-3` **發布後真實實測案例**，完整保留 X 原作者署名並支援一鍵線上做同款。',
+    capTitle: '⚡ Nano Banana 3 八大原生核心能力（`gemini-nano-banana-3` / `GEMPIX 3`）',
+    sceneTitle: '🎯 按商業生產場景瀏覽',
+    quickStartTitle: '## 🚀 快速開始（如何使用 Nano Banana 3）',
+    benchTitle: '## 🆚 實機三方同 Prompt 橫評（Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6）',
+    tocTitle: '## 📚 目錄導覽',
+    tocAnchor: '#目錄導覽',
+    tryOnline: '一鍵做同款 →',
+    promptHeading: '**Prompt（完整可複製）：**',
+    contributingTitle: '## 🤝 投稿與創作者獎勵',
+    disclaimerTitle: '## ⚠️ 免責聲明',
+  },
+  {
+    code: 'ja-JP',
+    file: 'README_ja-JP.md',
+    label: '日本語',
+    badgeLabel: '%E6%97%A5%E6%9C%AC%E8%AA%9E',
+    useZhTitle: false,
+    tagline:
+      '公式リリース後の実測済み **Nano Banana 3**（`gemini-nano-banana-3` / `GEMPIX 3`）プロンプト集 — X クリエイター実作・3モデル比較ベンチマーク・ワンクリックオンラインスタジオ対応。',
+    showcaseTitle: '🖼️ ビジュアルショーケース（リリース後実測出力）',
+    showcaseDesc:
+      '以下はすべて公式 `gemini-nano-banana-3` による**リリース後の実測作例**です。X 原作者クレジット付きでワンクリックリミックスが可能です。',
+    capTitle: '⚡ Nano Banana 3 の8大コア機能（`gemini-nano-banana-3` / `GEMPIX 3`）',
+    sceneTitle: '🎯 商用ワークフロー別に見る',
+    quickStartTitle: '## 🚀 クイックスタート（Nano Banana 3 の使い方）',
+    benchTitle: '## 🆚 3モデル同一プロンプト比較ベンチマーク（NB 2.1 vs NB 3 vs GPT Image 2.6）',
+    tocTitle: '## 📚 目次',
+    tocAnchor: '#目次',
+    tryOnline: 'ワンクリック実行 →',
+    promptHeading: '**Prompt (Copy & Paste):**',
+    contributingTitle: '## 🤝 コントリビューション',
+    disclaimerTitle: '## ⚠️ 免責事項',
+  },
+  {
+    code: 'ko-KR',
+    file: 'README_ko-KR.md',
+    label: '한국어',
+    badgeLabel: '%ED%95%9C%EA%B5%AD%EC%96%B4',
+    useZhTitle: false,
+    tagline:
+      '정식 출시 후 실측 검증된 **Nano Banana 3** (`gemini-nano-banana-3` / `GEMPIX 3`) 프롬프트 라이브러리 — 실제 X 크리에이터 결과물, 3종 모델 벤치마크, 원클릭 온라인 스튜디오.',
+    showcaseTitle: '🖼️ 비주얼 쇼케이스 (출시 후 실제 검증 결과물)',
+    showcaseDesc:
+      '아래 사례는 모두 공식 `gemini-nano-banana-3` 출시 이후 **실제로 생성된 검증 결과물**이며, X 원작자 출처와 원클릭 리믹스를 제공합니다.',
+    capTitle: '⚡ Nano Banana 3 8대 핵심 기능 (`gemini-nano-banana-3` / `GEMPIX 3`)',
+    sceneTitle: '🎯 상업 워크플로우별 탐색',
+    quickStartTitle: '## 🚀 빠른 시작 (Nano Banana 3 사용법)',
+    benchTitle: '## 🆚 3종 모델 동일 프롬프트 벤치마크 (NB 2.1 vs NB 3 vs GPT Image 2.6)',
+    tocTitle: '## 📚 목차',
+    tocAnchor: '#목차',
+    tryOnline: '원클릭 리믹스 →',
+    promptHeading: '**Prompt (Copy & Paste):**',
+    contributingTitle: '## 🤝 기여 및 크리에이터 리워드',
+    disclaimerTitle: '## ⚠️ 면책 조항',
+  },
+  {
+    code: 'es-ES',
+    file: 'README_es-ES.md',
+    label: 'Español',
+    badgeLabel: 'Espa%C3%B1ol',
+    useZhTitle: false,
+    tagline:
+      'Biblioteca verificada de prompts de **Nano Banana 3** (`gemini-nano-banana-3` / `GEMPIX 3`) — resultados reales tras el lanzamiento, atribución a creadores de X, benchmarks y estudio online en 1 clic.',
+    showcaseTitle: '🖼️ Galería Visual (Resultados Reales Verificados)',
+    showcaseDesc:
+      'Cada ejemplo es un **resultado real post-lanzamiento** de `gemini-nano-banana-3` con crédito al autor original en X y remix online en 1 clic.',
+    capTitle: '⚡ 8 Capacidades Clave de Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`)',
+    sceneTitle: '🎯 Explorar por Escena Comercial',
+    quickStartTitle: '## 🚀 Inicio Rápido (Cómo usar Nano Banana 3)',
+    benchTitle: '## 🆚 Benchmarks Comparativos (Nano Banana 2.1 vs. Nano Banana 3 vs. GPT Image 2.6)',
+    tocTitle: '## 📚 Tabla de Contenidos',
+    tocAnchor: '#tabla-de-contenidos',
+    tryOnline: 'Remix en 1 clic →',
+    promptHeading: '**Prompt (Copy & Paste):**',
+    contributingTitle: '## 🤝 Contribuir',
+    disclaimerTitle: '## ⚠️ Aviso Legal',
+  },
+  {
+    code: 'fr-FR',
+    file: 'README_fr-FR.md',
+    label: 'Français',
+    badgeLabel: 'Fran%C3%A7ais',
+    useZhTitle: false,
+    tagline:
+      'Bibliothèque vérifiée de prompts **Nano Banana 3** (`gemini-nano-banana-3` / `GEMPIX 3`) — rendus réels post-lancement, attribution X, benchmarks 3 modèles et studio en ligne en 1 clic.',
+    showcaseTitle: '🖼️ Vitrine Visuelle (Rendus Réels Vérifiés)',
+    showcaseDesc:
+      'Chaque exemple ci-dessous est un **rendu réel post-lancement** de `gemini-nano-banana-3` avec crédit X et remix en ligne en 1 clic.',
+    capTitle: '⚡ 8 Capacités Clés de Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`)',
+    sceneTitle: '🎯 Parcourir par Scène Commerciale',
+    quickStartTitle: '## 🚀 Démarrage Rapide (Utiliser Nano Banana 3)',
+    benchTitle: '## 🆚 Benchmarks Comparatifs (Nano Banana 2.1 vs. Nano Banana 3 vs. GPT Image 2.6)',
+    tocTitle: '## 📚 Table des Matières',
+    tocAnchor: '#table-des-matières',
+    tryOnline: 'Remix en 1 clic →',
+    promptHeading: '**Prompt (Copy & Paste):**',
+    contributingTitle: '## 🤝 Contribuer',
+    disclaimerTitle: '## ⚠️ Avertissement',
+  },
+  {
+    code: 'de-DE',
+    file: 'README_de-DE.md',
+    label: 'Deutsch',
+    badgeLabel: 'Deutsch',
+    useZhTitle: false,
+    tagline:
+      'Verifizierte **Nano Banana 3** (`gemini-nano-banana-3` / `GEMPIX 3`) Prompt-Bibliothek — echte Post-Launch-Ergebnisse mit X-Quellenangabe, 3-Wege-Benchmarks und 1-Klick-Online-Studio.',
+    showcaseTitle: '🖼️ Visuelle Galerie (Verifizierte Echte Ergebnisse)',
+    showcaseDesc:
+      'Jedes Beispiel ist ein **echtes Post-Launch-Ergebnis** von `gemini-nano-banana-3` mit X-Quellenangabe und 1-Klick-Online-Remix.',
+    capTitle: '⚡ 8 Kernfunktionen von Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`)',
+    sceneTitle: '🎯 Nach kommerziellem Anwendungsfall durchsuchen',
+    quickStartTitle: '## 🚀 Schnellstart (Nano Banana 3 nutzen)',
+    benchTitle: '## 🆚 3-Wege-Benchmarks (Nano Banana 2.1 vs. Nano Banana 3 vs. GPT Image 2.6)',
+    tocTitle: '## 📚 Inhaltsverzeichnis',
+    tocAnchor: '#inhaltsverzeichnis',
+    tryOnline: '1-Klick-Remix →',
+    promptHeading: '**Prompt (Copy & Paste):**',
+    contributingTitle: '## 🤝 Mitwirken',
+    disclaimerTitle: '## ⚠️ Haftungsausschluss',
+  },
+];
 
 function normalizeNewlines(str) {
   return str.replace(/\r\n/g, '\n');
@@ -88,8 +276,104 @@ function validateData(data) {
   }
 }
 
-function renderCaseCard(item, index, lang, baseUrl) {
-  const title = lang === 'zh' ? item.title_zh : item.title_en;
+function renderLangBar(activeCode) {
+  return LOCALES.map((loc) => {
+    const color = loc.code === activeCode ? 'F5D033' : '334155';
+    return `[![${loc.label}](https://img.shields.io/badge/${loc.badgeLabel}-${color}?style=flat-square)](${loc.file})`;
+  }).join(' ');
+}
+
+function renderVisualShowcase(cases, locale, baseUrl) {
+  const bySlug = new Map(cases.map((c) => [c.slug, c]));
+  const picked = [];
+  for (const slug of FLAGSHIP_SLUGS) {
+    if (bySlug.has(slug)) picked.push(bySlug.get(slug));
+  }
+  for (const item of cases) {
+    if (picked.length >= 6) break;
+    if (!picked.includes(item)) picked.push(item);
+  }
+
+  const rows = [];
+  for (let i = 0; i < picked.length; i += 2) {
+    const pair = picked.slice(i, i + 2);
+    const cells = pair.map((item) => {
+      const title = locale.useZhTitle ? item.title_zh : item.title_en;
+      const remixUrl = `${baseUrl}/remix/${item.slug}?ref=github&src=showcase`;
+      const authorTag = item.author?.handle ? `by <code>${escapeHtml(item.author.handle)}</code> · ` : '';
+      const primaryTag = (item.tags || [])[0] ? `<code>${escapeHtml(item.tags[0])}</code>` : '<code>NB3</code>';
+      return [
+        '    <td width="50%" valign="top">',
+        `      <a href="${remixUrl}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(item.outputImage)}" alt="${escapeHtml(title)}" width="100%" /></a><br />`,
+        `      <strong>${escapeHtml(title)}</strong><br />`,
+        `      ${primaryTag} · ${authorTag}<a href="${remixUrl}">${locale.tryOnline}</a>`,
+        '    </td>',
+      ].join('\n');
+    });
+    rows.push(`  <tr>\n${cells.join('\n')}\n  </tr>`);
+  }
+
+  return [
+    `## ${locale.showcaseTitle}`,
+    '',
+    locale.showcaseDesc,
+    '',
+    '<table>',
+    ...rows,
+    '</table>',
+  ].join('\n');
+}
+
+function renderCapabilitiesTable(locale, baseUrl) {
+  const isZh = locale.useZhTitle;
+  const header = isZh
+    ? '| # | 核心能力 | 关键指标 / 特性 | 在线体验 |'
+    : '| # | Core Capability | Benchmark / Spec | Live Tool |';
+  const rows = isZh
+    ? [
+        `| 01 | **原生 4 通道透明底 PNG** | 透明度评分 \`0.930\`（NB 2.1 为 \`0.429\`，提升 2.17×），零抠图直出游戏素材与贴纸 | [Transparent PNG](${baseUrl}/transparent-png?ref=github) |`,
+        `| 02 | **原生 3–6 层图层拆分** | DeepMind 图层拆解 \`1109 Elo\`（vs GPT-Image-2.5 \`997\`），自动智能补全被遮挡背景 | [AI Studio](${baseUrl}/generate?ref=github) |`,
+        `| 03 | **可编辑活文字分层 SVG** | 分层 SVG \`1093 Elo\`（vs \`994\`），自适应光影与 3D 贴合，文字节点可直接修改 | [Prompt Guide](${baseUrl}/prompt-guide?ref=github) |`,
+        `| 04 | **精确 HEX 配色与字体锁定** | 精确还原品牌 HEX 色值（如 \`#FFE629\`、\`#FF4D00\`）与指定字体排版 | [Prompt Library](${baseUrl}/prompts?ref=github) |`,
+        `| 05 | **原生 2K / 4K / 8K 超清** | 原生 8K 商业微距与无幻觉超分，保留真实皮肤毛孔、拉丝金属与印刷纸纹 | [8K Studio](${baseUrl}/8k?ref=github) |`,
+        `| 06 | **多轮局部蒙版与精细控制** | 多轮编辑 \`0.824\`，支持局部框选、材质重绘、长虹玻璃特效与影棚级重新布光 | [Image Editor](${baseUrl}/edit?ref=github) |`,
+        `| 07 | **2D 游戏精灵图与骨骼动画** | 3×3 / 4×1 透明底动作序列帧与骨骼草图转像素动画，直导 Godot / Unity | [Sprite Sheet](${baseUrl}/sprite-sheet?ref=github) |`,
+        `| 08 | **视觉感知、二维码广告与 4K 信息图** | 支持可扫码创意二维码广告、博客转 4K 信息图与多格一致性漫画 | [QR Ads](${baseUrl}/qr-code?ref=github) · [Infographic](${baseUrl}/infographic?ref=github) · [Comics](${baseUrl}/comic-generator?ref=github) |`,
+      ]
+    : [
+        `| 01 | **Native 4-Channel Transparent PNG** | \`0.930\` alpha accuracy (2.17× vs NB 2.1 \`0.429\`) — zero post-processing cutouts | [Transparent PNG](${baseUrl}/transparent-png?ref=github) |`,
+        `| 02 | **Native 3–6 Layer Decomposition** | \`1109 Elo\` (vs GPT-Image-2.5 \`997\`) with automatic smart background inpainting | [AI Studio](${baseUrl}/generate?ref=github) |`,
+        `| 03 | **Layered Editable SVG** | \`1093 Elo\` (vs \`994\`) with live editable text nodes, adaptive lighting & 3D wrapping | [Prompt Guide](${baseUrl}/prompt-guide?ref=github) |`,
+        `| 04 | **Exact HEX Color & Font Lock** | Pixel-accurate brand HEX matching (\`#FFE629\`, \`#FF4D00\`) and named font rendering | [Prompt Library](${baseUrl}/prompts?ref=github) |`,
+        `| 05 | **Native 2K / 4K / 8K Ultra-HD** | True 8K macro detail & lossless upscaling preserving skin pores, metal grain & paper fibers | [8K Studio](${baseUrl}/8k?ref=github) |`,
+        `| 06 | **Precision Mask & Multi-Turn Edits** | \`0.824\` multi-turn consistency for local isolation, restyling, glass refraction & relighting | [Image Editor](${baseUrl}/edit?ref=github) |`,
+        `| 07 | **2D Game Sprite Sheets & Pixel Rigs** | 3×3 / 4×1 transparent animation strips & skeleton-rig-to-pixel workflows for Godot / Unity | [Sprite Sheet](${baseUrl}/sprite-sheet?ref=github) |`,
+        `| 08 | **Visual Perception, QR Ads & 4K Infographics** | Scannable QR posters, blog-to-4K infographics, segmentation & multi-panel comics | [QR Ads](${baseUrl}/qr-code?ref=github) · [Infographic](${baseUrl}/infographic?ref=github) · [Comics](${baseUrl}/comic-generator?ref=github) |`,
+      ];
+
+  return [`## ${locale.capTitle}`, '', header, '| :---: | :--- | :--- | :--- |', ...rows].join('\n');
+}
+
+function renderScenesTable(categories, byCategory, locale, baseUrl) {
+  const isZh = locale.useZhTitle;
+  const header = isZh
+    ? '| 商业场景 | 案例数 | 适用工作流 | 快速直达 |'
+    : '| Commercial Scene | Verified Cases | Best For | Launch |';
+  const rows = categories.map((cat) => {
+    const count = byCategory.get(cat.id).length;
+    const name = isZh ? cat.name_zh : cat.name_en;
+    const desc = isZh ? cat.desc_zh : cat.desc_en;
+    const jumpLabel = isZh ? '查看案例' : 'Browse Cases';
+    const studioLabel = isZh ? '在线生成 →' : 'Open Studio →';
+    return `| ${cat.icon} [**${name}**](#${cat.id}) | **${count}** | ${desc} | [${jumpLabel}](#${cat.id}) · [${studioLabel}](${baseUrl}/generate?ref=github&cat=${cat.id}) |`;
+  });
+
+  return [`## ${locale.sceneTitle}`, '', header, '| :--- | :---: | :--- | :--- |', ...rows].join('\n');
+}
+
+function renderCaseCard(item, index, locale, baseUrl) {
+  const isZh = locale.useZhTitle;
+  const title = isZh ? item.title_zh : item.title_en;
   const remixUrl = `${baseUrl}/remix/${item.slug}?ref=github&case=${item.slug}`;
   const hdUrl = `${baseUrl}/remix/${item.slug}?ref=github&case=${item.slug}&action=hd`;
   const tagsLine = (item.tags || []).map((t) => `\`${t}\``).join(' ');
@@ -98,20 +382,19 @@ function renderCaseCard(item, index, lang, baseUrl) {
     : item.author?.name || 'Community';
   const authorHtml = item.author?.url ? `[${authorLabel}](${item.author.url})` : authorLabel;
   const sourcePart = item.sourceUrl
-    ? lang === 'zh'
+    ? isZh
       ? ` ｜ **原帖**：[查看原帖](${item.sourceUrl})`
       : ` | **Source**: [Original Post](${item.sourceUrl})`
     : '';
 
-  const metaLine =
-    lang === 'zh'
-      ? `> **模型**：${item.model || 'Nano Banana 3'} ｜ **标签**：${tagsLine} ｜ **作者**：${authorHtml}${sourcePart}`
-      : `> **Model**: ${item.model || 'Nano Banana 3'} | **Tags**: ${tagsLine} | **Author**: ${authorHtml}${sourcePart}`;
+  const metaLine = isZh
+    ? `> **模型**：${item.model || 'Nano Banana 3'} ｜ **标签**：${tagsLine} ｜ **作者**：${authorHtml}${sourcePart}`
+    : `> **Model**: ${item.model || 'Nano Banana 3'} | **Tags**: ${tagsLine} | **Author**: ${authorHtml}${sourcePart}`;
 
   let mediaTable;
   if (item.inputImage) {
-    const inputHeader = lang === 'zh' ? '输入参考图 (Input)' : 'Input / Reference';
-    const outputHeader = lang === 'zh' ? '生成效果预览 (Output)' : 'Output Preview';
+    const inputHeader = isZh ? '输入参考图 (Input)' : 'Input / Reference';
+    const outputHeader = isZh ? '生成效果预览 (Output)' : 'Output Preview';
     mediaTable = [
       '<table>',
       '  <tr>',
@@ -125,7 +408,7 @@ function renderCaseCard(item, index, lang, baseUrl) {
       '</table>',
     ].join('\n');
   } else {
-    const outputHeader = lang === 'zh' ? '生成效果预览 (Output)' : 'Output Preview';
+    const outputHeader = isZh ? '生成效果预览 (Output)' : 'Output Preview';
     mediaTable = [
       '<table>',
       '  <tr>',
@@ -138,11 +421,9 @@ function renderCaseCard(item, index, lang, baseUrl) {
     ].join('\n');
   }
 
-  const promptHeading = lang === 'zh' ? '**Prompt（完整可复制）：**' : '**Prompt (Copy & Paste):**';
-  const ctaLine =
-    lang === 'zh'
-      ? `⚡ [一键在线做同款 (Remix)](${remixUrl}) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](${hdUrl})`
-      : `⚡ [1-Click Remix this prompt online](${remixUrl}) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](${hdUrl})`;
+  const ctaLine = isZh
+    ? `⚡ [一键在线做同款 (Remix)](${remixUrl}) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](${hdUrl})`
+    : `⚡ [1-Click Remix this prompt online](${remixUrl}) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](${hdUrl})`;
 
   return [
     `### ${index}. ${title}`,
@@ -151,7 +432,7 @@ function renderCaseCard(item, index, lang, baseUrl) {
     '',
     mediaTable,
     '',
-    promptHeading,
+    locale.promptHeading,
     '',
     renderCodeBlock(item.prompt),
     '',
@@ -160,75 +441,68 @@ function renderCaseCard(item, index, lang, baseUrl) {
   ].join('\n');
 }
 
-function buildReadme(data, lang) {
+function buildReadme(data, locale) {
   const { site, categories, cases } = data;
   const baseUrl = site.baseUrl.replace(/\/$/, '');
   const totalCases = cases.length;
+  const isZh = locale.useZhTitle;
 
   const byCategory = new Map();
   for (const cat of categories) byCategory.set(cat.id, []);
   for (const item of cases) byCategory.get(item.category).push(item);
 
-  const isZh = lang === 'zh';
-
-  const hero = isZh
-    ? [
-        '<div align="center">',
-        '',
-        '# 🍌 Awesome Nano Banana 3',
-        '',
-        '**精选 Nano Banana 3 提示词、8K 超清与透明底 PNG 案例、人物一致性工作流 & 一键在线试玩**',
-        '',
-        '[English](README.md) · **简体中文**',
-        '',
-        `[![Cases](https://img.shields.io/badge/Cases-${totalCases}-facc15?style=for-the-badge&labelColor=111827)](#目录导航)`,
-        `[![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](${baseUrl}/?ref=github&src=badge)`,
-        `[![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](${baseUrl}/8k?ref=github&src=badge)`,
-        `[![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)`,
-        '',
-        '</div>',
-      ].join('\n')
-    : [
-        '<div align="center">',
-        '',
-        '# 🍌 Awesome Nano Banana 3',
-        '',
-        '**Curated Nano Banana 3 prompts, 8K & transparent PNG showcases, character consistency workflows, and 1-click online playground.**',
-        '',
-        '**English** · [简体中文](README_zh.md)',
-        '',
-        `[![Cases](https://img.shields.io/badge/Cases-${totalCases}-facc15?style=for-the-badge&labelColor=111827)](#table-of-contents)`,
-        `[![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](${baseUrl}/?ref=github&src=badge)`,
-        `[![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](${baseUrl}/8k?ref=github&src=badge)`,
-        `[![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)`,
-        '',
-        '</div>',
-      ].join('\n');
+  const hero = [
+    '<div align="center">',
+    '',
+    `<a href="${baseUrl}/?ref=github&src=cover" target="_blank" rel="noopener noreferrer"><img src="assets/og-cover.webp" alt="Awesome Nano Banana 3 Prompts — 8K AI Image Studio & Open Prompt Hub" width="100%" /></a>`,
+    '',
+    '# 🍌 Awesome Nano Banana 3 Prompts',
+    '',
+    locale.tagline,
+    '',
+    `[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-${totalCases}-facc15?style=flat&labelColor=111827)](${locale.tocAnchor}) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](${baseUrl}/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)`,
+    '',
+    renderLangBar(locale.code),
+    '',
+    isZh
+      ? `**[🌐 在线浏览全部提示词](${baseUrl}/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ 打开 NB3 在线工作台](${baseUrl}/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D 精灵图生成器](${baseUrl}/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 官方提示词指南](${baseUrl}/prompt-guide?ref=github)**`
+      : `**[🌐 Browse Prompt Library](${baseUrl}/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ Open NB3 Online Studio](${baseUrl}/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D Sprite Sheet Generator](${baseUrl}/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 Prompt Guide](${baseUrl}/prompt-guide?ref=github)**`,
+    '',
+    isZh
+      ? `**${totalCases}** 个发布后真实实测案例（100% 附 X 原帖溯源） · **8** 大原生能力 · **8** 种语言 · 同步提供 [\`llms.txt\`](llms.txt) · 更新于 \`${site.lastUpdated}\``
+      : `**${totalCases}** Post-Launch Verified Real Cases (100% Source-Attributed) · **8** Core Capabilities · **8** Languages · AI-Ready [\`llms.txt\`](llms.txt) · Updated \`${site.lastUpdated}\``,
+    '',
+    '</div>',
+  ].join('\n');
 
   const tracker = isZh
     ? [
-        `> **🚀 Nano Banana 3 正式发布！（更新于 ${site.lastUpdated} · 官方模型 ID：\`gemini-nano-banana-3\`）**`,
+        `> **🚀 Nano Banana 3 正式发布！（更新于 ${site.lastUpdated} · 官方模型 ID：\`gemini-nano-banana-3\` / \`GEMPIX 3\`）**`,
         '> - **官方发布页**：[Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) ｜ [Google AI Studio 直达](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)',
-        '> - **六大核心升级**：**原生 3–6 层图层拆分**（智能背景补全）、**可编辑活文字分层 SVG**（自适应光影/阴影/3D贴合，零加价）、**原生透明底 PNG**（0.930 分，2.17× NB 2.1）、**2K/4K/8K 超清**（$0.0336–$0.3402）、**多轮涂抹/蒙版精准编辑**（0.824）、**HEX 色值与字体品牌控制**。',
+        '> - **六大核心升级**：**原生 3–6 层图层拆分**（智能背景补全）、**可编辑活文字分层 SVG**（自适应光影/阴影/3D贴合，零加价）、**原生透明底 PNG**（`0.930` 分，2.17× NB 2.1）、**2K/4K/8K 超清**（`$0.0336`–`$0.3402`）、**多轮涂抹/蒙版精准编辑**（`0.824`）、**HEX 色值与字体品牌控制**。',
         '> - **DeepMind 官方跑分**：图层拆分 `1109 Elo`（vs GPT-Image-2.5 `997`）｜分层 SVG `1093 Elo`（vs `994`）｜透明通道 `0.930`（vs NB2.1 `0.429`）｜智能体思考 `0.601`（3× NB2.1）｜角色/商品一致性 `1053 Elo`。',
       ].join('\n')
     : [
-        `> **🚀 Nano Banana 3 Officially Released! (Updated ${site.lastUpdated} · Official Model ID: \`gemini-nano-banana-3\`)**`,
+        `> **🚀 Nano Banana 3 Officially Released! (Updated ${site.lastUpdated} · Official Model ID: \`gemini-nano-banana-3\` / \`GEMPIX 3\`)**`,
         '> - **Official Release**: [Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) | [Try in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)',
         '> - **6 Headline Upgrades**: **Native 3–6 Layer Splitting** (smart background inpainting), **Layered SVG with Live Editable Text** (adaptive lighting, shadows & 3D wrapping, zero surcharge), **Native Transparent PNG** (`0.930` vs `0.429` NB 2.1), **2K/4K/8K Resolution** (`$0.0336`–`$0.3402`), **Multi-Turn Sketch/Mask Edits** (`0.824`), and **HEX Color & Font Brand Control**.',
         '> - **Official DeepMind Evaluations**: Layer Decomposition `1109 Elo` (vs GPT-Image-2.5 `997`) | Layered SVG `1093 Elo` (vs `994`) | Transparency `0.930` (2.17× NB 2.1) | Agentic Thinking `0.601` (3× NB 2.1) | Character & Product Lock `1053 Elo`.',
       ].join('\n');
 
+  const visualShowcase = renderVisualShowcase(cases, locale, baseUrl);
+  const capabilitiesTable = renderCapabilitiesTable(locale, baseUrl);
+  const scenesTable = renderScenesTable(categories, byCategory, locale, baseUrl);
+
   const quickStart = isZh
     ? [
-        '## 🚀 快速开始（如何使用 Nano Banana 3）',
+        locale.quickStartTitle,
         '',
         '| 方式 | 适合人群 | 特点 | 入口 |',
         '| :--- | :--- | :--- | :--- |',
         '| **Google AI Studio / Vertex AI（官方）** | 开发者 / 已有 GCP 账号 | 官方原生 API 与控制台，需自行配置 Key 与配额 | [aistudio.google.com](https://aistudio.google.com/) |',
         `| **Awesome Nano Banana 3 在线工作台** | 设计师 / 创作者 / 免配置尝鲜 | 免配 API Key，内置本仓库全部 Prompt 模板一键运行，支持 8K 与透明底 PNG 导出 | [在线生图](${baseUrl}/generate?ref=github) · [在线修图](${baseUrl}/edit?ref=github) · [8K 专区](${baseUrl}/8k?ref=github) · [透明 PNG](${baseUrl}/transparent-png?ref=github) |`,
         '',
-        '## 🆚 真机三方同 Prompt 横评（Nano Banana 2.1 vs Nano Banana 3 vs GPT Image 2.6）',
+        locale.benchTitle,
         '',
         '> 全部 10 组原始实测图与 Prompt 均开源存放在 [`benchmarks/`](benchmarks/) 目录。',
         '',
@@ -241,14 +515,14 @@ function buildReadme(data, lang) {
         '![TEST 04 E-Commerce Logo Lock](assets/benchmarks/compare-04-ecommerce-logo-lock.jpg)',
       ].join('\n')
     : [
-        '## 🚀 Quick Start (How to Use Nano Banana 3)',
+        locale.quickStartTitle,
         '',
         '| Option | Best For | Highlights | Links |',
         '| :--- | :--- | :--- | :--- |',
         '| **Google AI Studio / Vertex AI (Official)** | Developers with GCP accounts | Official API & developer console; requires API key & quota setup | [aistudio.google.com](https://aistudio.google.com/) |',
         `| **Awesome Nano Banana 3 Playground** | Designers & creators (zero setup) | No API key needed, 1-click remix for every case in this repo, 8K & transparent PNG workflows | [Generate](${baseUrl}/generate?ref=github) · [Edit](${baseUrl}/edit?ref=github) · [8K Studio](${baseUrl}/8k?ref=github) · [Transparent PNG](${baseUrl}/transparent-png?ref=github) |`,
         '',
-        '## 🆚 Live 3-Way Same-Prompt Benchmarks (Nano Banana 2.1 vs. Nano Banana 3 vs. GPT Image 2.6)',
+        locale.benchTitle,
         '',
         '> All 10 raw benchmark outputs and reproducible scripts are open-sourced in [`benchmarks/`](benchmarks/).',
         '',
@@ -261,7 +535,6 @@ function buildReadme(data, lang) {
         '![TEST 04 E-Commerce Logo Lock](assets/benchmarks/compare-04-ecommerce-logo-lock.jpg)',
       ].join('\n');
 
-  const tocTitle = isZh ? '## 📚 目录导航' : '## 📚 Table of Contents';
   const tocLines = categories.map((cat) => {
     const count = byCategory.get(cat.id).length;
     const name = isZh ? cat.name_zh : cat.name_en;
@@ -276,40 +549,40 @@ function buildReadme(data, lang) {
     const desc = isZh ? cat.desc_zh : cat.desc_en;
     sections.push(`<a id="${cat.id}"></a>\n## ${cat.icon} ${name}\n\n${desc}\n`);
     for (const item of items) {
-      sections.push(renderCaseCard(item, runningIdx++, lang, baseUrl));
+      sections.push(renderCaseCard(item, runningIdx++, locale, baseUrl));
     }
   }
 
   const contributing = isZh
     ? [
-        '## 🤝 投稿与创作者奖励',
+        locale.contributingTitle,
         '',
         '欢迎提交你的 Nano Banana 3 优质 Prompt 与实测案例！',
         '',
         '1. **一键提交 Issue**：点击 [Submit a New Case](../../issues/new?template=submit_case.yml) 上传作品与 Prompt。',
-        '2. **直接提 PR**：编辑 `data/cases.json`，压缩预览图（`< 250KB` WebP）放入 `assets/previews/`，运行 `npm run build:readme` 自动更新双语 README，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。',
+        '2. **直接提 PR**：编辑 `data/cases.json`，压缩预览图（`< 250KB` WebP）放入 `assets/previews/`，运行 `npm run build:readme` 自动更新 8 国语言 README 与 `llms.txt`，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。',
         `3. **创作者权益**：入选案例将永久署名并挂出你的 GitHub / X 主页，同时赠送 **[awesomenanobanana3.com](${baseUrl}/?ref=github&src=creator)** 免费创作者积分。`,
         '',
         '---',
         '',
-        '## ⚠️ 免责声明',
+        locale.disclaimerTitle,
         '',
         `本项目与配套网站 [awesomenanobanana3.com](${baseUrl}/?ref=github) 均为独立社区开源项目，与 Google 或 Google DeepMind 无官方隶属关系。所有 Prompt 均按 MIT 协议开放共享。`,
         '',
         '**署名与下架政策**：收录自 X (Twitter) 或社区的案例均保留原作者署名与原帖直链。如您是原作者并希望修改署名或移除案例，请随时提交 Issue，我们将在 **24 小时内** 处理。',
       ].join('\n')
     : [
-        '## 🤝 Contributing & Creator Rewards',
+        locale.contributingTitle,
         '',
         'We welcome high-craft Nano Banana 3 prompts, showcases, and benchmarks!',
         '',
         '1. **Submit via Issue**: Open a [New Case Submission](../../issues/new?template=submit_case.yml) with your prompt and preview images.',
-        '2. **Open a Pull Request**: Add an entry to `data/cases.json`, place compressed WebP previews (`< 250KB`) in `assets/previews/`, and run `npm run build:readme`. See [CONTRIBUTING.md](CONTRIBUTING.md).',
+        '2. **Open a Pull Request**: Add an entry to `data/cases.json`, place compressed WebP previews (`< 250KB`) in `assets/previews/`, and run `npm run build:readme` to auto-generate all 8 localized READMEs and `llms.txt`. See [CONTRIBUTING.md](CONTRIBUTING.md).',
         `3. **Creator Perks**: Featured contributors receive permanent credit linking to their GitHub/X profile plus free creator credits on **[awesomenanobanana3.com](${baseUrl}/?ref=github&src=creator)**.`,
         '',
         '---',
         '',
-        '## ⚠️ Disclaimer',
+        locale.disclaimerTitle,
         '',
         `This repository and its companion playground [awesomenanobanana3.com](${baseUrl}/?ref=github) are independent community projects and are not affiliated with, endorsed by, or sponsored by Google or Google DeepMind.`,
         '',
@@ -324,9 +597,15 @@ function buildReadme(data, lang) {
       '',
       tracker,
       '',
+      visualShowcase,
+      '',
+      capabilitiesTable,
+      '',
+      scenesTable,
+      '',
       quickStart,
       '',
-      tocTitle,
+      locale.tocTitle,
       '',
       tocLines.join('\n'),
       '',
@@ -341,19 +620,84 @@ function buildReadme(data, lang) {
   );
 }
 
+function buildLlmsTxt(data) {
+  const { site, categories, cases } = data;
+  const baseUrl = site.baseUrl.replace(/\/$/, '');
+  const repoBase = 'https://github.com/hx23840/Awesome-Nano-Banana-3';
+
+  const lines = [
+    '# Awesome Nano Banana 3',
+    '',
+    `> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (\`gemini-nano-banana-3\` / \`GEMPIX 3\`). Contains ${cases.length} verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at ${baseUrl}. Updated ${site.lastUpdated}.`,
+    '',
+    '## Key Facts & DeepMind Benchmarks',
+    '- Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)',
+    '- Native Transparent PNG: 0.930 alpha accuracy (2.17x vs Nano Banana 2.1 0.429)',
+    '- Native 3-6 Layer Splitting: 1109 Elo (vs GPT-Image-2.5 997) with smart background inpainting',
+    '- Layered Editable SVG: 1093 Elo (vs 994) with live editable text nodes',
+    '- Multi-Turn Sketch & Mask Editing: 0.824 consistency',
+    '- Character & Product Lock: 1053 Elo',
+    '- Native Resolutions: 2K, 4K, and 8K ($0.0336-$0.3402)',
+    '',
+    '## Live Online Tools (awesomenanobanana3.com)',
+    `- [AI Image Studio](${baseUrl}/generate): Run Nano Banana 3, NB 2.1, Flash, Pro & GPT Image 2.6 online`,
+    `- [Image Editor](${baseUrl}/edit): Multi-turn mask & brand-lock photo editing`,
+    `- [8K Studio](${baseUrl}/8k): Native 8K macro & commercial product generation`,
+    `- [Transparent PNG Generator](${baseUrl}/transparent-png): Native 4-channel RGBA cutouts`,
+    `- [2D Sprite Sheet Generator](${baseUrl}/sprite-sheet): Transparent 3x3 & 4x1 game animation strips`,
+    `- [Prompt Guide](${baseUrl}/prompt-guide): Official Nano Banana 3 prompting best practices`,
+    `- [QR Code Ad Generator](${baseUrl}/qr-code): Scannable artistic QR code posters`,
+    `- [Visual Perception Lab](${baseUrl}/visual-perception): Segmentation masks & visual reasoning`,
+    `- [4K Infographic Maker](${baseUrl}/infographic): Blog & notes to 4K editorial infographics`,
+    `- [Comic Strip Generator](${baseUrl}/comic-generator): Multi-panel character-consistent comics`,
+    `- [Curated Prompt Library](${baseUrl}/prompts): Browse and 1-click remix all verified prompts`,
+    '',
+    '## Repository Files & Translations',
+    `- [Structured JSON Dataset](${repoBase}/blob/main/data/cases.json): Machine-readable source of truth (${cases.length} cases)`,
+    `- [3-Way Benchmarks](${repoBase}/tree/main/benchmarks): Raw outputs & reproducible comparison scripts`,
+    ...LOCALES.map((loc) => `- [${loc.label} README](${repoBase}/blob/main/${loc.file})`),
+    '',
+    '## Categories',
+    ...categories.map((cat) => {
+      const count = cases.filter((c) => c.category === cat.id).length;
+      return `- ${cat.name_en} (\`${cat.id}\`, ${count} cases): ${cat.desc_en}`;
+    }),
+    '',
+    `## All Verified Cases (${cases.length})`,
+    '',
+  ];
+
+  for (const [idx, item] of cases.entries()) {
+    const remixUrl = `${baseUrl}/remix/${item.slug}`;
+    const author = item.author?.handle || item.author?.name || 'Community';
+    const tags = (item.tags || []).join(', ');
+    const compactPrompt = item.prompt.replace(/\s+/g, ' ').trim();
+    lines.push(
+      `### ${idx + 1}. ${item.title_en}`,
+      `- Slug: \`${item.slug}\` | Category: \`${item.category}\` | Model: ${item.model || 'Nano Banana 3'}`,
+      `- Author: ${author}${item.sourceUrl ? ` | Source: ${item.sourceUrl}` : ''}`,
+      `- Tags: ${tags}`,
+      `- Remix URL: ${remixUrl}`,
+      `- Prompt: ${compactPrompt}`,
+      ''
+    );
+  }
+
+  return normalizeNewlines(lines.join('\n'));
+}
+
 const raw = fs.readFileSync(DATA_PATH, 'utf8');
 const data = JSON.parse(raw);
 validateData(data);
 
-const enContent = buildReadme(data, 'en');
-const zhContent = buildReadme(data, 'zh');
+const outputs = [
+  ...LOCALES.map((loc) => [path.join(ROOT, loc.file), buildReadme(data, loc)]),
+  [LLMS_TXT_PATH, buildLlmsTxt(data)],
+];
 
 if (isCheckMode) {
   const diffs = [];
-  for (const [filePath, expected] of [
-    [README_EN_PATH, enContent],
-    [README_ZH_PATH, zhContent],
-  ]) {
+  for (const [filePath, expected] of outputs) {
     if (!fs.existsSync(filePath)) {
       diffs.push(`${path.basename(filePath)} is missing`);
     } else {
@@ -364,13 +708,18 @@ if (isCheckMode) {
     }
   }
   if (diffs.length > 0) {
-    console.error('README check failed:\n- ' + diffs.join('\n- '));
+    console.error('README / llms.txt check failed:\n- ' + diffs.join('\n- '));
     console.error('Run `npm run build:readme` to regenerate.');
     process.exit(1);
   }
-  console.log(`OK: data/cases.json (${data.cases.length} cases) and both README files are valid and up to date.`);
+  console.log(
+    `OK: data/cases.json (${data.cases.length} cases), ${LOCALES.length} localized READMEs, and llms.txt are valid and up to date.`
+  );
 } else {
-  fs.writeFileSync(README_EN_PATH, enContent, 'utf8');
-  fs.writeFileSync(README_ZH_PATH, zhContent, 'utf8');
-  console.log(`Generated README.md and README_zh.md from data/cases.json (${data.cases.length} cases).`);
+  for (const [filePath, content] of outputs) {
+    fs.writeFileSync(filePath, content, 'utf8');
+  }
+  console.log(
+    `Generated ${LOCALES.length} localized READMEs and llms.txt from data/cases.json (${data.cases.length} cases).`
+  );
 }

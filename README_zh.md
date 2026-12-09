@@ -2,23 +2,93 @@
 
 <div align="center">
 
-# 🍌 Awesome Nano Banana 3
+<a href="https://awesomenanobanana3.com/?ref=github&src=cover" target="_blank" rel="noopener noreferrer"><img src="assets/og-cover.webp" alt="Awesome Nano Banana 3 Prompts — 8K AI Image Studio & Open Prompt Hub" width="100%" /></a>
 
-**精选 Nano Banana 3 提示词、8K 超清与透明底 PNG 案例、人物一致性工作流 & 一键在线试玩**
+# 🍌 Awesome Nano Banana 3 Prompts
 
-[English](README.md) · **简体中文**
+发布后真实实测 **Nano Banana 3**（`gemini-nano-banana-3` / `GEMPIX 3`）精选提示词库 — 100% 真实社区出图与 X 原作者溯源、真机三方横评与一键在线工作台。
 
-[![Cases](https://img.shields.io/badge/Cases-32-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
-[![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
-[![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
-[![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-32-facc15?style=flat&labelColor=111827)](#目录导航) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
+
+[![English](https://img.shields.io/badge/English-334155?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-F5D033?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-334155?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
+
+**[🌐 在线浏览全部提示词](https://awesomenanobanana3.com/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ 打开 NB3 在线工作台](https://awesomenanobanana3.com/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D 精灵图生成器](https://awesomenanobanana3.com/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 官方提示词指南](https://awesomenanobanana3.com/prompt-guide?ref=github)**
+
+**32** 个发布后真实实测案例（100% 附 X 原帖溯源） · **8** 大原生能力 · **8** 种语言 · 同步提供 [`llms.txt`](llms.txt) · 更新于 `2026-12-09`
 
 </div>
 
-> **🚀 Nano Banana 3 正式发布！（更新于 2026-12-09 · 官方模型 ID：`gemini-nano-banana-3`）**
+> **🚀 Nano Banana 3 正式发布！（更新于 2026-12-09 · 官方模型 ID：`gemini-nano-banana-3` / `GEMPIX 3`）**
 > - **官方发布页**：[Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) ｜ [Google AI Studio 直达](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)
-> - **六大核心升级**：**原生 3–6 层图层拆分**（智能背景补全）、**可编辑活文字分层 SVG**（自适应光影/阴影/3D贴合，零加价）、**原生透明底 PNG**（0.930 分，2.17× NB 2.1）、**2K/4K/8K 超清**（$0.0336–$0.3402）、**多轮涂抹/蒙版精准编辑**（0.824）、**HEX 色值与字体品牌控制**。
+> - **六大核心升级**：**原生 3–6 层图层拆分**（智能背景补全）、**可编辑活文字分层 SVG**（自适应光影/阴影/3D贴合，零加价）、**原生透明底 PNG**（`0.930` 分，2.17× NB 2.1）、**2K/4K/8K 超清**（`$0.0336`–`$0.3402`）、**多轮涂抹/蒙版精准编辑**（`0.824`）、**HEX 色值与字体品牌控制**。
 > - **DeepMind 官方跑分**：图层拆分 `1109 Elo`（vs GPT-Image-2.5 `997`）｜分层 SVG `1093 Elo`（vs `994`）｜透明通道 `0.930`（vs NB2.1 `0.429`）｜智能体思考 `0.601`（3× NB2.1）｜角色/商品一致性 `1053 Elo`。
+
+## 🖼️ 精选实测橱窗（发布后 100% 真实出图）
+
+以下全部为官方 `gemini-nano-banana-3` **发布后真实实测案例**（非发布前假想模板），完整保留 X 原作者署名并支持一键在线做同款。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-gracepursuits-granular-controls?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-gracepursuits-granular-controls.webp" alt="10 步精细控制全景实测：抠图、透明底、分层、HEX 配色、字体与布光" width="100%" /></a><br />
+      <strong>10 步精细控制全景实测：抠图、透明底、分层、HEX 配色、字体与布光</strong><br />
+      <code>granular-controls</code> · by <code>@gracepursuits</code> · <a href="https://awesomenanobanana3.com/remix/x-gracepursuits-granular-controls?ref=github&src=showcase">一键做同款 →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-amirmushich-branding-mockup.webp" alt="动态 [BRAND NAME] 奢华品牌收藏级认证卡 Mockup" width="100%" /></a><br />
+      <strong>动态 [BRAND NAME] 奢华品牌收藏级认证卡 Mockup</strong><br />
+      <code>branding</code> · by <code>@AmirMushich</code> · <a href="https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&src=showcase">一键做同款 →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-fofr-transparent-game-sprites?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-fofr-sprites.webp" alt="原生 4 通道透明底 2D 游戏精灵动画帧（源自 @fofrAI 爆款玩法）" width="100%" /></a><br />
+      <strong>原生 4 通道透明底 2D 游戏精灵动画帧（源自 @fofrAI 爆款玩法）</strong><br />
+      <code>transparent-png</code> · by <code>@fofrAI</code> · <a href="https://awesomenanobanana3.com/remix/x-fofr-transparent-game-sprites?ref=github&src=showcase">一键做同款 →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-katedeyneka-nb3-iphone-flash.webp" alt="夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览）" width="100%" /></a><br />
+      <strong>夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览）</strong><br />
+      <code>realism</code> · by <code>@katedeyneka</code> · <a href="https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&src=showcase">一键做同款 →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-fofrai-qr-underground-ad.webp" alt="原生生成可扫描二维码并嵌入伦敦地铁广告牌（源自 @fofrAI）" width="100%" /></a><br />
+      <strong>原生生成可扫描二维码并嵌入伦敦地铁广告牌（源自 @fofrAI）</strong><br />
+      <code>qr-code</code> · by <code>@fofrAI</code> · <a href="https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&src=showcase">一键做同款 →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-fofrai-blog-to-infographic-summary?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-fofrai-blog-to-infographic-summary.webp" alt="一篇长文一键生成 4K 可视化总结信息图（源自 @fofrAI）" width="100%" /></a><br />
+      <strong>一篇长文一键生成 4K 可视化总结信息图（源自 @fofrAI）</strong><br />
+      <code>infographic</code> · by <code>@fofrAI</code> · <a href="https://awesomenanobanana3.com/remix/x-fofrai-blog-to-infographic-summary?ref=github&src=showcase">一键做同款 →</a>
+    </td>
+  </tr>
+</table>
+
+## ⚡ Nano Banana 3 八大原生核心能力（`gemini-nano-banana-3` / `GEMPIX 3`）
+
+| # | 核心能力 | 关键指标 / 特性 | 在线体验 |
+| :---: | :--- | :--- | :--- |
+| 01 | **原生 4 通道透明底 PNG** | 透明度评分 `0.930`（NB 2.1 为 `0.429`，提升 2.17×），零抠图直出游戏素材与贴纸 | [Transparent PNG](https://awesomenanobanana3.com/transparent-png?ref=github) |
+| 02 | **原生 3–6 层图层拆分** | DeepMind 图层拆解 `1109 Elo`（vs GPT-Image-2.5 `997`），自动智能补全被遮挡背景 | [AI Studio](https://awesomenanobanana3.com/generate?ref=github) |
+| 03 | **可编辑活文字分层 SVG** | 分层 SVG `1093 Elo`（vs `994`），自适应光影与 3D 贴合，文字节点可直接修改 | [Prompt Guide](https://awesomenanobanana3.com/prompt-guide?ref=github) |
+| 04 | **精确 HEX 配色与字体锁定** | 精确还原品牌 HEX 色值（如 `#FFE629`、`#FF4D00`）与指定字体排版 | [Prompt Library](https://awesomenanobanana3.com/prompts?ref=github) |
+| 05 | **原生 2K / 4K / 8K 超清** | 原生 8K 商业微距与无幻觉超分，保留真实皮肤毛孔、拉丝金属与印刷纸纹 | [8K Studio](https://awesomenanobanana3.com/8k?ref=github) |
+| 06 | **多轮局部蒙版与精细控制** | 多轮编辑 `0.824`，支持局部框选、材质重绘、长虹玻璃特效与影棚级重新布光 | [Image Editor](https://awesomenanobanana3.com/edit?ref=github) |
+| 07 | **2D 游戏精灵图与骨骼动画** | 3×3 / 4×1 透明底动作序列帧与骨骼草图转像素动画，直导 Godot / Unity | [Sprite Sheet](https://awesomenanobanana3.com/sprite-sheet?ref=github) |
+| 08 | **视觉感知、二维码广告与 4K 信息图** | 支持可扫码创意二维码广告、博客转 4K 信息图与多格一致性漫画 | [QR Ads](https://awesomenanobanana3.com/qr-code?ref=github) · [Infographic](https://awesomenanobanana3.com/infographic?ref=github) · [Comics](https://awesomenanobanana3.com/comic-generator?ref=github) |
+
+## 🎯 按商业生产场景浏览
+
+| 商业场景 | 案例数 | 适用工作流 | 快速直达 |
+| :--- | :---: | :--- | :--- |
+| 🔥 [**Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）**](#new-in-v3) | **14** | 聚焦 Nano Banana 3（gemini-nano-banana-3）正式版核心新能力：8K 超清、原生透明底 PNG、3–6 层原生图层拆分与可编辑分层 SVG。 | [查看案例](#new-in-v3) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=new-in-v3) |
+| 🛍️ [**电商视觉与商业产品设计**](#ecommerce) | **4** | 商业棚拍产品图、微距质感、包装样机与高转化电商场景图。 | [查看案例](#ecommerce) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=ecommerce) |
+| 👤 [**人物与 IP 一致性**](#character-consistency) | **4** | 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。 | [查看案例](#character-consistency) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=character-consistency) |
+| 🎨 [**3D 盲盒手办、微缩景观与贴纸**](#3d-stickers) | **3** | 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。 | [查看案例](#3d-stickers) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=3d-stickers) |
+| ✏️ [**自然语言精准修图与重打光**](#editing) | **3** | 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。 | [查看案例](#editing) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=editing) |
+| 🆚 [**模型横评对比（v3 vs v2.1）**](#benchmarks) | **4** | 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。 | [查看案例](#benchmarks) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
 
 ## 🚀 快速开始（如何使用 Nano Banana 3）
 
@@ -781,7 +851,7 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 欢迎提交你的 Nano Banana 3 优质 Prompt 与实测案例！
 
 1. **一键提交 Issue**：点击 [Submit a New Case](../../issues/new?template=submit_case.yml) 上传作品与 Prompt。
-2. **直接提 PR**：编辑 `data/cases.json`，压缩预览图（`< 250KB` WebP）放入 `assets/previews/`，运行 `npm run build:readme` 自动更新双语 README，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+2. **直接提 PR**：编辑 `data/cases.json`，压缩预览图（`< 250KB` WebP）放入 `assets/previews/`，运行 `npm run build:readme` 自动更新 8 国语言 README 与 `llms.txt`，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 3. **创作者权益**：入选案例将永久署名并挂出你的 GitHub / X 主页，同时赠送 **[awesomenanobanana3.com](https://awesomenanobanana3.com/?ref=github&src=creator)** 免费创作者积分。
 
 ---

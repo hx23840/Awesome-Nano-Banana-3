@@ -2,23 +2,93 @@
 
 <div align="center">
 
-# 🍌 Awesome Nano Banana 3
+<a href="https://awesomenanobanana3.com/?ref=github&src=cover" target="_blank" rel="noopener noreferrer"><img src="assets/og-cover.webp" alt="Awesome Nano Banana 3 Prompts — 8K AI Image Studio & Open Prompt Hub" width="100%" /></a>
 
-**Curated Nano Banana 3 prompts, 8K & transparent PNG showcases, character consistency workflows, and 1-click online playground.**
+# 🍌 Awesome Nano Banana 3 Prompts
 
-**English** · [简体中文](README_zh.md)
+Post-Launch Verified **Nano Banana 3** (`gemini-nano-banana-3` / `GEMPIX 3`) Prompt Library — 100% real community outputs with X creator attribution, 3-way benchmarks, and 1-click online playground.
 
-[![Cases](https://img.shields.io/badge/Cases-32-facc15?style=for-the-badge&labelColor=111827)](#table-of-contents)
-[![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
-[![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
-[![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-32-facc15?style=flat&labelColor=111827)](#table-of-contents) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
+
+[![English](https://img.shields.io/badge/English-F5D033?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-334155?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
+
+**[🌐 Browse Prompt Library](https://awesomenanobanana3.com/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ Open NB3 Online Studio](https://awesomenanobanana3.com/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D Sprite Sheet Generator](https://awesomenanobanana3.com/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 Prompt Guide](https://awesomenanobanana3.com/prompt-guide?ref=github)**
+
+**32** Post-Launch Verified Real Cases (100% Source-Attributed) · **8** Core Capabilities · **8** Languages · AI-Ready [`llms.txt`](llms.txt) · Updated `2026-12-09`
 
 </div>
 
-> **🚀 Nano Banana 3 Officially Released! (Updated 2026-12-09 · Official Model ID: `gemini-nano-banana-3`)**
+> **🚀 Nano Banana 3 Officially Released! (Updated 2026-12-09 · Official Model ID: `gemini-nano-banana-3` / `GEMPIX 3`)**
 > - **Official Release**: [Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) | [Try in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)
 > - **6 Headline Upgrades**: **Native 3–6 Layer Splitting** (smart background inpainting), **Layered SVG with Live Editable Text** (adaptive lighting, shadows & 3D wrapping, zero surcharge), **Native Transparent PNG** (`0.930` vs `0.429` NB 2.1), **2K/4K/8K Resolution** (`$0.0336`–`$0.3402`), **Multi-Turn Sketch/Mask Edits** (`0.824`), and **HEX Color & Font Brand Control**.
 > - **Official DeepMind Evaluations**: Layer Decomposition `1109 Elo` (vs GPT-Image-2.5 `997`) | Layered SVG `1093 Elo` (vs `994`) | Transparency `0.930` (2.17× NB 2.1) | Agentic Thinking `0.601` (3× NB 2.1) | Character & Product Lock `1053 Elo`.
+
+## 🖼️ Visual Showcase (Post-Launch Verified Real Outputs)
+
+Every showcase below is a **real post-launch output** from official `gemini-nano-banana-3` (not pre-launch speculative templates), with original X creator credit and 1-click online remix.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-gracepursuits-granular-controls?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-gracepursuits-granular-controls.webp" alt="10-Step Granular Control Showcase: Isolate, Transparent, Layers, HEX, Font &amp; Lighting" width="100%" /></a><br />
+      <strong>10-Step Granular Control Showcase: Isolate, Transparent, Layers, HEX, Font &amp; Lighting</strong><br />
+      <code>granular-controls</code> · by <code>@gracepursuits</code> · <a href="https://awesomenanobanana3.com/remix/x-gracepursuits-granular-controls?ref=github&src=showcase">1-Click Remix →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-amirmushich-branding-mockup.webp" alt="Dynamic [BRAND NAME] Luxury Collector's Authenticity Card Mockup" width="100%" /></a><br />
+      <strong>Dynamic [BRAND NAME] Luxury Collector's Authenticity Card Mockup</strong><br />
+      <code>branding</code> · by <code>@AmirMushich</code> · <a href="https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&src=showcase">1-Click Remix →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-fofr-transparent-game-sprites?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-fofr-sprites.webp" alt="2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)" width="100%" /></a><br />
+      <strong>2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)</strong><br />
+      <code>transparent-png</code> · by <code>@fofrAI</code> · <a href="https://awesomenanobanana3.com/remix/x-fofr-transparent-game-sprites?ref=github&src=showcase">1-Click Remix →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-katedeyneka-nb3-iphone-flash.webp" alt="Candid iPhone Flash Nightlife Realism: NB3 vs GPT-Image-2.5 (via @katedeyneka)" width="100%" /></a><br />
+      <strong>Candid iPhone Flash Nightlife Realism: NB3 vs GPT-Image-2.5 (via @katedeyneka)</strong><br />
+      <code>realism</code> · by <code>@katedeyneka</code> · <a href="https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&src=showcase">1-Click Remix →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-fofrai-qr-underground-ad.webp" alt="Scannable QR Code Embedded in London Underground Ad (via @fofrAI)" width="100%" /></a><br />
+      <strong>Scannable QR Code Embedded in London Underground Ad (via @fofrAI)</strong><br />
+      <code>qr-code</code> · by <code>@fofrAI</code> · <a href="https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&src=showcase">1-Click Remix →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://awesomenanobanana3.com/remix/x-fofrai-blog-to-infographic-summary?ref=github&src=showcase" target="_blank" rel="noopener noreferrer"><img src="assets/previews/x-fofrai-blog-to-infographic-summary.webp" alt="Blog Post to 4K Visual Summary Infographic in One Shot (via @fofrAI)" width="100%" /></a><br />
+      <strong>Blog Post to 4K Visual Summary Infographic in One Shot (via @fofrAI)</strong><br />
+      <code>infographic</code> · by <code>@fofrAI</code> · <a href="https://awesomenanobanana3.com/remix/x-fofrai-blog-to-infographic-summary?ref=github&src=showcase">1-Click Remix →</a>
+    </td>
+  </tr>
+</table>
+
+## ⚡ 8 Core Nano Banana 3 Capabilities (`gemini-nano-banana-3` / `GEMPIX 3`)
+
+| # | Core Capability | Benchmark / Spec | Live Tool |
+| :---: | :--- | :--- | :--- |
+| 01 | **Native 4-Channel Transparent PNG** | `0.930` alpha accuracy (2.17× vs NB 2.1 `0.429`) — zero post-processing cutouts | [Transparent PNG](https://awesomenanobanana3.com/transparent-png?ref=github) |
+| 02 | **Native 3–6 Layer Decomposition** | `1109 Elo` (vs GPT-Image-2.5 `997`) with automatic smart background inpainting | [AI Studio](https://awesomenanobanana3.com/generate?ref=github) |
+| 03 | **Layered Editable SVG** | `1093 Elo` (vs `994`) with live editable text nodes, adaptive lighting & 3D wrapping | [Prompt Guide](https://awesomenanobanana3.com/prompt-guide?ref=github) |
+| 04 | **Exact HEX Color & Font Lock** | Pixel-accurate brand HEX matching (`#FFE629`, `#FF4D00`) and named font rendering | [Prompt Library](https://awesomenanobanana3.com/prompts?ref=github) |
+| 05 | **Native 2K / 4K / 8K Ultra-HD** | True 8K macro detail & lossless upscaling preserving skin pores, metal grain & paper fibers | [8K Studio](https://awesomenanobanana3.com/8k?ref=github) |
+| 06 | **Precision Mask & Multi-Turn Edits** | `0.824` multi-turn consistency for local isolation, restyling, glass refraction & relighting | [Image Editor](https://awesomenanobanana3.com/edit?ref=github) |
+| 07 | **2D Game Sprite Sheets & Pixel Rigs** | 3×3 / 4×1 transparent animation strips & skeleton-rig-to-pixel workflows for Godot / Unity | [Sprite Sheet](https://awesomenanobanana3.com/sprite-sheet?ref=github) |
+| 08 | **Visual Perception, QR Ads & 4K Infographics** | Scannable QR posters, blog-to-4K infographics, segmentation & multi-panel comics | [QR Ads](https://awesomenanobanana3.com/qr-code?ref=github) · [Infographic](https://awesomenanobanana3.com/infographic?ref=github) · [Comics](https://awesomenanobanana3.com/comic-generator?ref=github) |
+
+## 🎯 Browse by Commercial Production Scene
+
+| Commercial Scene | Verified Cases | Best For | Launch |
+| :--- | :---: | :--- | :--- |
+| 🔥 [**New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)**](#new-in-v3) | **14** | Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG. | [Browse Cases](#new-in-v3) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=new-in-v3) |
+| 🛍️ [**E-commerce & Product Design**](#ecommerce) | **4** | Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes. | [Browse Cases](#ecommerce) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=ecommerce) |
+| 👤 [**Character & Identity Consistency**](#character-consistency) | **4** | Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers. | [Browse Cases](#character-consistency) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=character-consistency) |
+| 🎨 [**3D Figurines, Isometric & Stickers**](#3d-stickers) | **3** | Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing. | [Browse Cases](#3d-stickers) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=3d-stickers) |
+| ✏️ [**Precision Image Editing**](#editing) | **3** | Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity. | [Browse Cases](#editing) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=editing) |
+| 🆚 [**Model Benchmarks (v3 vs v2.1)**](#benchmarks) | **4** | Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity. | [Browse Cases](#benchmarks) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
 
 ## 🚀 Quick Start (How to Use Nano Banana 3)
 
@@ -781,7 +851,7 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 We welcome high-craft Nano Banana 3 prompts, showcases, and benchmarks!
 
 1. **Submit via Issue**: Open a [New Case Submission](../../issues/new?template=submit_case.yml) with your prompt and preview images.
-2. **Open a Pull Request**: Add an entry to `data/cases.json`, place compressed WebP previews (`< 250KB`) in `assets/previews/`, and run `npm run build:readme`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+2. **Open a Pull Request**: Add an entry to `data/cases.json`, place compressed WebP previews (`< 250KB`) in `assets/previews/`, and run `npm run build:readme` to auto-generate all 8 localized READMEs and `llms.txt`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 3. **Creator Perks**: Featured contributors receive permanent credit linking to their GitHub/X profile plus free creator credits on **[awesomenanobanana3.com](https://awesomenanobanana3.com/?ref=github&src=creator)**.
 
 ---
