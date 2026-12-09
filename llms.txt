@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3
 
-> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 34 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-09.
+> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 41 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-09.
 
 ## Key Facts & DeepMind Benchmarks
 - Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)
@@ -25,7 +25,7 @@
 - [Curated Prompt Library](https://awesomenanobanana3.com/prompts): Browse and 1-click remix all verified prompts
 
 ## Repository Files & Translations
-- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (34 cases)
+- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (41 cases)
 - [3-Way Benchmarks](https://github.com/hx23840/Awesome-Nano-Banana-3/tree/main/benchmarks): Raw outputs & reproducible comparison scripts
 - [English README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README.md)
 - [简体中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh.md)
@@ -38,13 +38,13 @@
 
 ## Categories
 - New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 15 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
-- E-commerce & Product Design (`ecommerce`, 4 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
-- Character & Identity Consistency (`character-consistency`, 4 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
-- 3D Figurines, Isometric & Stickers (`3d-stickers`, 3 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
-- Precision Image Editing (`editing`, 3 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
-- Model Benchmarks (v3 vs v2.1) (`benchmarks`, 5 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
+- E-commerce & Product Design (`ecommerce`, 6 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
+- Character & Identity Consistency (`character-consistency`, 5 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
+- 3D Figurines, Isometric & Stickers (`3d-stickers`, 4 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
+- Precision Image Editing (`editing`, 4 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
+- Model Benchmarks (v3 vs v2.1) (`benchmarks`, 7 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-## All Verified Cases (34)
+## All Verified Cases (41)
 
 ### 1. 2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)
 - Slug: `x-fofr-transparent-game-sprites` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
@@ -283,3 +283,52 @@
 - Tags: sprite-sheet, pixel-art, spectrogram, audio, transparent-png, game-assets
 - Remix URL: https://awesomenanobanana3.com/remix/sprite-sheet-audio-spectrogram
 - Prompt: Isolated on a transparent background with a true transparent alpha channel. Create a single 3:4 vertical composite image containing two tightly synchronized zones: TOP 75% (EXACT 1:1 SQUARE SPRITE SHEET): A vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest perched on a mossy pixel woodland twig, arranged in 9 sequential 16-bit SNES/GBA pixel art animation frames in a strict 3x3 grid (Frames 1-9: perched quietly, puffing chest, 3 whistled bird-call notes on Frames 3/5/7, resting pose). BOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM): Seamless #000000 black scientific STFT audio spectrogram (250 Hz to 9600 Hz, Inferno/Magma heat palette) synchronized strictly to Frames 1-9 with three arched melodic whistled bird-call fundamental ribbons plus 2nd and 3rd harmonic overtones aligned to Frames 3, 5, and 7, with zero axes, labels, or divider lines.
+
+### 35. 47-Part Pixel-Aligned Live2D Character Rig Decomposition
+- Slug: `live2d-47-part-rig-decomposition` | Category: `character-consistency` | Model: Nano Banana 3
+- Author: @misakagogogo | Source: https://x.com/misakagogogo/status/2130546112713179347
+- Tags: live2d, layer-splitting, vtuber, transparent-png, character-consistency
+- Remix URL: https://awesomenanobanana3.com/remix/live2d-47-part-rig-decomposition
+- Prompt: Nano Banana 3 just changed Live2D creation forever. 🍌✨From a single character sheet, we used Nano Banana 3 to decompose a full 47-part rig—pixel-aligned bangs, 7-layer jelly eyes, 5-layer AIUEO mouth, clothing & hair layers—and brought her to life in a zero-SDK WebGL2 Live2D Studio with Physics3 + real-time ARKit 52 face tracking (desktop & mobile).Huge props to @GoogleDeepMind @GeminiApp @antigravity @OfficialLoganK — the consistency and precision of Nano Banana 3 is unreal.Try it live 👉 https://langcore-live2d-studio.togetherconsider.workers.dev/ #NanoBanana3 #Live2D #WebGL #AI
+
+### 36. Editable Multi-Layer Brand Mockup Workflow
+- Slug: `editable-layered-brand-mockups` | Category: `ecommerce` | Model: Nano Banana 3
+- Author: @rahulbhadoriiya | Source: https://x.com/rahulbhadoriiya/status/2130613896532693250
+- Tags: mockup, branding, ecommerce, layer-splitting, psd
+- Remix URL: https://awesomenanobanana3.com/remix/editable-layered-brand-mockups
+- Prompt: NanoBanana 3 can create Mockups with Layers you can edit. But not one shot, Here's what I made from it to help my Brand process 1. I started with a real photo, just for the pose and light. 2. I measured the camera and rendered my own 3D phone at the same angle. 3. I gave Seedream 5.5 the photo and my render. It changed the hands, nothing else. 4. It nudged the phone a little, so I matched my phone back to its image. 5. I used Nano Banana 3 to lift the hands onto their own layer. 6. I painted the generated phone out. Backdrop, live 3D phone, hands on top. Now any screenshot drops in. Reference by @wannathis3d They have amazing mokcup
+
+### 37. 4-View Character Turnaround to Tripo 3.5 3D Model
+- Slug: `four-view-turnaround-tripo-3d` | Category: `3d-stickers` | Model: Nano Banana 3
+- Author: @OdinLovis | Source: https://x.com/OdinLovis/status/2130424945025106326
+- Tags: 3d, turnaround, character-consistency, tripo, multiview
+- Remix URL: https://awesomenanobanana3.com/remix/four-view-turnaround-tripo-3d
+- Prompt: The best way to make 3D objects today: combine Nano Banana 3 with Tripo 3.5. And you can do that with one api key on @fal Nano Banana 3 generates the character and its 4 views (front, left, back, right), then Tripo 3.5 multiview turns them into a super detailed 3D model. Perfect object at the end, all on fal. Nano Banana 3: https://fal.ai/models/google/nano-banana-3/edit Tripo 3.5 multiview: https://fal.ai/models/tripo3d/h3.5/multiview-to-3d
+
+### 38. Artificial Analysis Text-to-Image Leaderboard Debut (#4)
+- Slug: `artificial-analysis-t2i-leaderboard` | Category: `benchmarks` | Model: Nano Banana 3
+- Author: @ArtificialAnlys | Source: https://x.com/ArtificialAnlys/status/2130782301030424605
+- Tags: benchmark, leaderboard, artificial-analysis, evaluation
+- Remix URL: https://awesomenanobanana3.com/remix/artificial-analysis-t2i-leaderboard
+- Prompt: Google’s Nano Banana 3 launches at #4 in Text to Image on the Artificial Analysis leaderboards, behind only OpenAI’s models and a clear improvement over its Nano Banana 2.1 model Google has released Nano Banana 3, its latest image model, and the successor to Nano Banana 2.1. Notably, Nano Banana 3 introduces the ability to split a flat image into layers, and enabling more granular editing of each layer after the initial image is created. In our testing, reasoning was a strength on both leaderboards, with Nano Banana 3 improving over Nano Banana 2.1 in two areas: ➤ Image Editing: Nano Banana 3 ranks #1 for edits that require the model to reason about what to render, up from #9 for Nano Banana 2.1. It also moves from #18 to #5 for Composition & Framing, which covers changes to the camera angle, crop or layout. ➤ Text to Image: Nano Banana 3 ranks #2 for prompts that require reasoning to generate the requested image, up from #13 for Nano Banana 2.1. Google charges the same image output prices as Nano Banana 2.1 at each resolution. At our standard 1K x 1K resolution, nano Banana 3 costs $33.60 per 1k images. Congratulations to @GoogleDeepMind on the release! See below for our analysis and example outputs from Nano Banana 3 in the Artificial Analysis Image Arena 🧵
+
+### 39. Nano Banana 3 vs GPT Image 2.6 Same-Prompt Style Split
+- Slug: `lumina-nb3-vs-gpt-2-6-style-compare` | Category: `benchmarks` | Model: Nano Banana 3
+- Author: @LuminaBench | Source: https://x.com/LuminaBench/status/2130346171570814993
+- Tags: benchmark, gpt-image-2.6, comparison, style
+- Remix URL: https://awesomenanobanana3.com/remix/lumina-nb3-vs-gpt-2-6-style-compare
+- Prompt: Nano Banana 3 (left) vs GPT image 2.6 (right) Same prompt but they both chose different styles 😂 I prefer Nano Banana 3
+
+### 40. Cylindrical Can Curvature & Label Wrapping Precision
+- Slug: `cylindrical-can-curvature-editing` | Category: `ecommerce` | Model: Nano Banana 3
+- Author: @Intelligence_ai | Source: https://x.com/Intelligence_ai/status/2130405887844164092
+- Tags: ecommerce, packaging, curvature, editing, precision
+- Remix URL: https://awesomenanobanana3.com/remix/cylindrical-can-curvature-editing
+- Prompt: Nano Banana 3 by @GoogleDeepMind is now on Intelligence! Nano Banana 3 is Google’s newest precise image model meant for step-by-step editing. In this example, Nano Banana 3 had a better understanding of the can’s curvature in relation to how the label should look. Nano Banana 3 also gave real transparent PNGs, with three separate layers and exact hex colors. Nano Banana 2.1 created a similar can model, but painted a fake transparent background checkerboard, drew its “layers” in one image and turned most of the can's label red when asked to only change an “accent color.” Congrats to the @GoogleDeepMind team on the launch!
+
+### 41. Design-File Precision Editing: Snow Background & Crimson Outfit Swap
+- Slug: `design-file-precision-christmas-edit` | Category: `editing` | Model: Nano Banana 3
+- Author: @szounft | Source: https://x.com/szounft/status/2130598577382871413
+- Tags: editing, background-swap, outfit-recolor, 8k, character-consistency
+- Remix URL: https://awesomenanobanana3.com/remix/design-file-precision-christmas-edit
+- Prompt: ナノバナナ3、マジで「デザインファイル」だったッス🍌 同じ1枚から ・背景だけ雪のクリスマスに ・服の色だけクリムゾン×ホワイトに キャラはそのまま、変えたいとこだけピンポイントで変わるッス。 ネイティブ1K/2K、最大8Kまでアップスケール。 しかも今なら12/31まで50%オフでコスパえぐいッス…！ 動画の画像は全部SousakuAIのNano Banana 3で作ったッス👇 https://sousaku.ai/create/image/nano-banana-3 まだの人はここから始めてほしいッス✨ https://sousaku.ai/signin?share_code=QPDYDA #SousakuAI #NanoBanana3 @sousakuai

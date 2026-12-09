@@ -876,6 +876,179 @@
         "handle": "@fofrAI",
         "url": "https://x.com/fofrAI"
       }
+    },
+    {
+      "slug": "live2d-47-part-rig-decomposition",
+      "category": "character-consistency",
+      "title_en": "47-Part Pixel-Aligned Live2D Character Rig Decomposition",
+      "title_zh": "单张设定图拆解 47 个像素对齐 Live2D 部件",
+      "model": "Nano Banana 3",
+      "tags": [
+        "live2d",
+        "layer-splitting",
+        "vtuber",
+        "transparent-png",
+        "character-consistency"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/live2d-47-part-rig-decomposition.webp",
+      "prompt": "Nano Banana 3 just changed Live2D creation forever. 🍌✨From a single character sheet, we used Nano Banana 3 to decompose a full 47-part rig—pixel-aligned bangs, 7-layer jelly eyes, 5-layer AIUEO mouth, clothing & hair layers—and brought her to life in a zero-SDK WebGL2 Live2D Studio with Physics3 + real-time ARKit 52 face tracking (desktop & mobile).Huge props to @GoogleDeepMind @GeminiApp @antigravity @OfficialLoganK — the consistency and precision of Nano Banana 3 is unreal.Try it live 👉 https://langcore-live2d-studio.togetherconsider.workers.dev/ #NanoBanana3 #Live2D #WebGL #AI",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/misakagogogo/status/2130546112713179347",
+      "author": {
+        "name": "misakagogogo",
+        "handle": "@misakagogogo",
+        "url": "https://x.com/misakagogogo"
+      }
+    },
+    {
+      "slug": "editable-layered-brand-mockups",
+      "category": "ecommerce",
+      "title_en": "Editable Multi-Layer Brand Mockup Workflow",
+      "title_zh": "可编辑多图层品牌 Mockup 样机工作流",
+      "model": "Nano Banana 3",
+      "tags": [
+        "mockup",
+        "branding",
+        "ecommerce",
+        "layer-splitting",
+        "psd"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/editable-layered-brand-mockups.webp",
+      "prompt": "NanoBanana 3 can create Mockups with Layers you can edit. \n\nBut not one shot, Here's what I made from it to help my Brand process\n\n1. I started with a real photo, just for the pose and light.\n2. I measured the camera and rendered my own 3D phone at the same angle.\n3. I gave Seedream 5.5 the photo and my render. It changed the hands, nothing else.\n4. It nudged the phone a little, so I matched my phone back to its image.\n5. I used Nano Banana 3 to lift the hands onto their own layer.\n6. I painted the generated phone out.\nBackdrop, live 3D phone, hands on top. Now any screenshot drops in.\n\nReference by @wannathis3d They have amazing mokcup",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/rahulbhadoriiya/status/2130613896532693250",
+      "author": {
+        "name": "Rahul Singh Bhadoriya",
+        "handle": "@rahulbhadoriiya",
+        "url": "https://x.com/rahulbhadoriiya"
+      }
+    },
+    {
+      "slug": "four-view-turnaround-tripo-3d",
+      "category": "3d-stickers",
+      "title_en": "4-View Character Turnaround to Tripo 3.5 3D Model",
+      "title_zh": "角色四视图（前/左/后/右）联动 Tripo 3.5 一键转 3D",
+      "model": "Nano Banana 3",
+      "tags": [
+        "3d",
+        "turnaround",
+        "character-consistency",
+        "tripo",
+        "multiview"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/four-view-turnaround-tripo-3d.webp",
+      "prompt": "The best way to make 3D objects today: combine Nano Banana 3 with Tripo 3.5. And you can do that with one api key on @fal \n\nNano Banana 3 generates the character and its 4 views (front, left, back, right), then Tripo 3.5 multiview turns them into a super detailed 3D model. Perfect object at the end, all on fal.\n\nNano Banana 3: https://fal.ai/models/google/nano-banana-3/edit\nTripo 3.5 multiview: https://fal.ai/models/tripo3d/h3.5/multiview-to-3d",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/OdinLovis/status/2130424945025106326",
+      "author": {
+        "name": "Lovis Odin",
+        "handle": "@OdinLovis",
+        "url": "https://x.com/OdinLovis"
+      }
+    },
+    {
+      "slug": "artificial-analysis-t2i-leaderboard",
+      "category": "benchmarks",
+      "title_en": "Artificial Analysis Text-to-Image Leaderboard Debut (#4)",
+      "title_zh": "Artificial Analysis 权威文生图榜单评测发布（跻身第 4）",
+      "model": "Nano Banana 3",
+      "tags": [
+        "benchmark",
+        "leaderboard",
+        "artificial-analysis",
+        "evaluation"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/artificial-analysis-t2i-leaderboard.webp",
+      "prompt": "Google’s Nano Banana 3 launches at #4 in Text to Image on the Artificial Analysis leaderboards, behind only OpenAI’s models and a clear improvement over its Nano Banana 2.1 model\n\nGoogle has released Nano Banana 3, its latest image model, and the successor to Nano Banana 2.1. Notably, Nano Banana 3 introduces the ability to split a flat image into layers, and enabling more granular editing of each layer after the initial image is created.\n\nIn our testing, reasoning was a strength on both leaderboards, with Nano Banana 3 improving over Nano Banana 2.1 in two areas:\n➤ Image Editing: Nano Banana 3 ranks #1 for edits that require the model to reason about what to render, up from #9 for Nano Banana 2.1. It also moves from #18 to #5 for Composition & Framing, which covers changes to the camera angle, crop or layout.\n➤ Text to Image: Nano Banana 3 ranks #2 for prompts that require reasoning to generate the requested image, up from #13 for Nano Banana 2.1.\n\nGoogle charges the same image output prices as Nano Banana 2.1 at each resolution. At our standard 1K x 1K resolution, nano Banana 3 costs $33.60 per 1k images.\n\nCongratulations to @GoogleDeepMind on the release!\n\nSee below for our analysis and example outputs from Nano Banana 3 in the Artificial Analysis Image Arena 🧵",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/ArtificialAnlys/status/2130782301030424605",
+      "author": {
+        "name": "Artificial Analysis",
+        "handle": "@ArtificialAnlys",
+        "url": "https://x.com/ArtificialAnlys"
+      }
+    },
+    {
+      "slug": "lumina-nb3-vs-gpt-2-6-style-compare",
+      "category": "benchmarks",
+      "title_en": "Nano Banana 3 vs GPT Image 2.6 Same-Prompt Style Split",
+      "title_zh": "Nano Banana 3 vs GPT Image 2.6 同提示词直出画风对比",
+      "model": "Nano Banana 3",
+      "tags": [
+        "benchmark",
+        "gpt-image-2.6",
+        "comparison",
+        "style"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/lumina-nb3-vs-gpt-2-6-style-compare.webp",
+      "prompt": "Nano Banana 3 (left) vs GPT image 2.6 (right)\n\nSame prompt but they both chose different styles 😂\n\nI prefer Nano Banana 3",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/LuminaBench/status/2130346171570814993",
+      "author": {
+        "name": "Lumina",
+        "handle": "@LuminaBench",
+        "url": "https://x.com/LuminaBench"
+      }
+    },
+    {
+      "slug": "cylindrical-can-curvature-editing",
+      "category": "ecommerce",
+      "title_en": "Cylindrical Can Curvature & Label Wrapping Precision",
+      "title_zh": "易拉罐曲面透视与包装贴图精准编辑实测",
+      "model": "Nano Banana 3",
+      "tags": [
+        "ecommerce",
+        "packaging",
+        "curvature",
+        "editing",
+        "precision"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/cylindrical-can-curvature-editing.webp",
+      "prompt": "Nano Banana 3 by @GoogleDeepMind is now on Intelligence!\n\nNano Banana 3 is Google’s newest precise image model meant for step-by-step editing.\n\nIn this example, Nano Banana 3 had a better understanding of the can’s curvature in relation to how the label should look. Nano Banana 3 also gave real transparent PNGs, with three separate layers and exact hex colors. \n\nNano Banana 2.1 created a similar can model, but painted a fake transparent background checkerboard, drew its “layers” in one image and turned most of the can's label red when asked to only change an “accent color.”\n\nCongrats to the @GoogleDeepMind team on the launch!",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/Intelligence_ai/status/2130405887844164092",
+      "author": {
+        "name": "Intelligence (DesignArena)",
+        "handle": "@Intelligence_ai",
+        "url": "https://x.com/Intelligence_ai"
+      }
+    },
+    {
+      "slug": "design-file-precision-christmas-edit",
+      "category": "editing",
+      "title_en": "Design-File Precision Editing: Snow Background & Crimson Outfit Swap",
+      "title_zh": "像设计源文件一样精准改图：锁角色换雪景背景与红白配色",
+      "model": "Nano Banana 3",
+      "tags": [
+        "editing",
+        "background-swap",
+        "outfit-recolor",
+        "8k",
+        "character-consistency"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/design-file-precision-christmas-edit.webp",
+      "prompt": "ナノバナナ3、マジで「デザインファイル」だったッス🍌\n\n同じ1枚から\n・背景だけ雪のクリスマスに\n・服の色だけクリムゾン×ホワイトに\nキャラはそのまま、変えたいとこだけピンポイントで変わるッス。\n\nネイティブ1K/2K、最大8Kまでアップスケール。\nしかも今なら12/31まで50%オフでコスパえぐいッス…！\n\n動画の画像は全部SousakuAIのNano Banana 3で作ったッス👇\nhttps://sousaku.ai/create/image/nano-banana-3\n\nまだの人はここから始めてほしいッス✨\nhttps://sousaku.ai/signin?share_code=QPDYDA\n\n#SousakuAI #NanoBanana3\n@sousakuai",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/szounft/status/2130598577382871413",
+      "author": {
+        "name": "SZOU☆チャンネル | ISC | TRONglobalfriends",
+        "handle": "@szounft",
+        "url": "https://x.com/szounft"
+      }
     }
   ]
 }

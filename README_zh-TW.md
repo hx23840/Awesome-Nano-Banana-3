@@ -8,13 +8,13 @@
 
 發布後真實實測 **Nano Banana 3**（`gemini-nano-banana-3` / `GEMPIX 3`）精選提示詞庫 — 100% 真實社群出圖與 X 原作者溯源、實機三方橫評與一鍵線上工作台。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-34-facc15?style=flat&labelColor=111827)](#目錄導覽) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-41-facc15?style=flat&labelColor=111827)](#目錄導覽) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
 
 [![English](https://img.shields.io/badge/English-334155?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-F5D033?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-334155?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
 
 **[🌐 在线浏览全部提示词](https://awesomenanobanana3.com/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ 打开 NB3 在线工作台](https://awesomenanobanana3.com/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D 精灵图生成器](https://awesomenanobanana3.com/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 官方提示词指南](https://awesomenanobanana3.com/prompt-guide?ref=github)**
 
-**34** 个发布后真实实测案例（100% 附 X 原帖溯源） · **8** 大原生能力 · **8** 种语言 · 同步提供 [`llms.txt`](llms.txt) · 更新于 `2026-12-09`
+**41** 个发布后真实实测案例（100% 附 X 原帖溯源） · **8** 大原生能力 · **8** 种语言 · 同步提供 [`llms.txt`](llms.txt) · 更新于 `2026-12-09`
 
 </div>
 
@@ -84,11 +84,11 @@
 | 商业场景 | 案例数 | 适用工作流 | 快速直达 |
 | :--- | :---: | :--- | :--- |
 | 🔥 [**Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）**](#new-in-v3) | **15** | 聚焦 Nano Banana 3（gemini-nano-banana-3）正式版核心新能力：8K 超清、原生透明底 PNG、3–6 层原生图层拆分与可编辑分层 SVG。 | [查看案例](#new-in-v3) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=new-in-v3) |
-| 🛍️ [**电商视觉与商业产品设计**](#ecommerce) | **4** | 商业棚拍产品图、微距质感、包装样机与高转化电商场景图。 | [查看案例](#ecommerce) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=ecommerce) |
-| 👤 [**人物与 IP 一致性**](#character-consistency) | **4** | 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。 | [查看案例](#character-consistency) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=character-consistency) |
-| 🎨 [**3D 盲盒手办、微缩景观与贴纸**](#3d-stickers) | **3** | 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。 | [查看案例](#3d-stickers) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=3d-stickers) |
-| ✏️ [**自然语言精准修图与重打光**](#editing) | **3** | 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。 | [查看案例](#editing) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=editing) |
-| 🆚 [**模型横评对比（v3 vs v2.1）**](#benchmarks) | **5** | 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。 | [查看案例](#benchmarks) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
+| 🛍️ [**电商视觉与商业产品设计**](#ecommerce) | **6** | 商业棚拍产品图、微距质感、包装样机与高转化电商场景图。 | [查看案例](#ecommerce) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=ecommerce) |
+| 👤 [**人物与 IP 一致性**](#character-consistency) | **5** | 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。 | [查看案例](#character-consistency) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=character-consistency) |
+| 🎨 [**3D 盲盒手办、微缩景观与贴纸**](#3d-stickers) | **4** | 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。 | [查看案例](#3d-stickers) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=3d-stickers) |
+| ✏️ [**自然语言精准修图与重打光**](#editing) | **4** | 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。 | [查看案例](#editing) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=editing) |
+| 🆚 [**模型横评对比（v3 vs v2.1）**](#benchmarks) | **7** | 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。 | [查看案例](#benchmarks) · [在线生成 →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
 
 ## 🚀 快速開始（如何使用 Nano Banana 3）
 
@@ -112,11 +112,11 @@
 ## 📚 目錄導覽
 
 - 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (15)
-- 🛍️ [电商视觉与商业产品设计](#ecommerce) (4)
-- 👤 [人物与 IP 一致性](#character-consistency) (4)
-- 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (3)
-- ✏️ [自然语言精准修图与重打光](#editing) (3)
-- 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (5)
+- 🛍️ [电商视觉与商业产品设计](#ecommerce) (6)
+- 👤 [人物与 IP 一致性](#character-consistency) (5)
+- 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (4)
+- ✏️ [自然语言精准修图与重打光](#editing) (4)
+- 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (7)
 
 ---
 
@@ -543,12 +543,74 @@ Camera & Composition: Shot straight overhead on a medium-format camera with a 10
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&case=x-amirmushich-branding-mockup) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&case=x-amirmushich-branding-mockup&action=hd)
 
+### 20. 可编辑多图层品牌 Mockup 样机工作流
+
+> **模型**：Nano Banana 3 ｜ **标签**：`mockup` `branding` `ecommerce` `layer-splitting` `psd` ｜ **作者**：[Rahul Singh Bhadoriya (@rahulbhadoriiya)](https://x.com/rahulbhadoriiya) ｜ **原帖**：[查看原帖](https://x.com/rahulbhadoriiya/status/2130613896532693250)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/editable-layered-brand-mockups.webp" alt="可编辑多图层品牌 Mockup 样机工作流 output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可複製）：**
+
+```text
+NanoBanana 3 can create Mockups with Layers you can edit. 
+
+But not one shot, Here's what I made from it to help my Brand process
+
+1. I started with a real photo, just for the pose and light.
+2. I measured the camera and rendered my own 3D phone at the same angle.
+3. I gave Seedream 5.5 the photo and my render. It changed the hands, nothing else.
+4. It nudged the phone a little, so I matched my phone back to its image.
+5. I used Nano Banana 3 to lift the hands onto their own layer.
+6. I painted the generated phone out.
+Backdrop, live 3D phone, hands on top. Now any screenshot drops in.
+
+Reference by @wannathis3d They have amazing mokcup
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/editable-layered-brand-mockups?ref=github&case=editable-layered-brand-mockups) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/editable-layered-brand-mockups?ref=github&case=editable-layered-brand-mockups&action=hd)
+
+### 21. 易拉罐曲面透视与包装贴图精准编辑实测
+
+> **模型**：Nano Banana 3 ｜ **标签**：`ecommerce` `packaging` `curvature` `editing` `precision` ｜ **作者**：[Intelligence (DesignArena) (@Intelligence_ai)](https://x.com/Intelligence_ai) ｜ **原帖**：[查看原帖](https://x.com/Intelligence_ai/status/2130405887844164092)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/cylindrical-can-curvature-editing.webp" alt="易拉罐曲面透视与包装贴图精准编辑实测 output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可複製）：**
+
+```text
+Nano Banana 3 by @GoogleDeepMind is now on Intelligence!
+
+Nano Banana 3 is Google’s newest precise image model meant for step-by-step editing.
+
+In this example, Nano Banana 3 had a better understanding of the can’s curvature in relation to how the label should look. Nano Banana 3 also gave real transparent PNGs, with three separate layers and exact hex colors. 
+
+Nano Banana 2.1 created a similar can model, but painted a fake transparent background checkerboard, drew its “layers” in one image and turned most of the can's label red when asked to only change an “accent color.”
+
+Congrats to the @GoogleDeepMind team on the launch!
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/cylindrical-can-curvature-editing?ref=github&case=cylindrical-can-curvature-editing) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/cylindrical-can-curvature-editing?ref=github&case=cylindrical-can-curvature-editing&action=hd)
+
 <a id="character-consistency"></a>
 ## 👤 人物与 IP 一致性
 
 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。
 
-### 20. 高一致性人物三视图设定表
+### 22. 高一致性人物三视图设定表
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -571,7 +633,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet?ref=github&case=consistent-character-3-view-sheet) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet?ref=github&case=consistent-character-3-view-sheet&action=hd)
 
-### 21. 抢先体验实测：8K 像素保真、角色一致性与多轮零偏色修图（源自 @IamEmily2050）
+### 23. 抢先体验实测：8K 像素保真、角色一致性与多轮零偏色修图（源自 @IamEmily2050）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`8k` `consistency` `style-reuse` `x-curated` ｜ **作者**：[Emily (@IamEmily2050)](https://x.com/IamEmily2050) ｜ **原帖**：[查看原帖](https://x.com/IamEmily2050/status/2130351856237031701)
 
@@ -592,7 +654,7 @@ Editorial portrait and style-consistent 8K study showcasing zero color shift, fi
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-iamemily2050-early-access-showcase?ref=github&case=x-iamemily2050-early-access-showcase) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-iamemily2050-early-access-showcase?ref=github&case=x-iamemily2050-early-access-showcase&action=hd)
 
-### 22. 一次性胶片机画中画自递归黑胶唱片店实拍（源自 @fofrAI 爆款 Prompt）
+### 24. 一次性胶片机画中画自递归黑胶唱片店实拍（源自 @fofrAI 爆款 Prompt）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`recursive` `film-photo` `consistency` `x-curated` ｜ **作者**：[fofr (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130355228239122825)
 
@@ -613,7 +675,7 @@ make a self-recursive disposable camera photo of a woman at a thrift store pulli
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-fofrai-self-recursive-vinyl-photo?ref=github&case=x-fofrai-self-recursive-vinyl-photo) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-fofrai-self-recursive-vinyl-photo?ref=github&case=x-fofrai-self-recursive-vinyl-photo&action=hd)
 
-### 23. Figma Weave 联动零实景新年时尚大片拍摄工作流（源自 @gizakdag）
+### 25. Figma Weave 联动零实景新年时尚大片拍摄工作流（源自 @gizakdag）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`photoshoot` `editorial` `figma-weave` `consistency` `x-curated` ｜ **作者**：[Gizem Akdag (@gizakdag)](https://x.com/gizakdag) ｜ **原帖**：[查看原帖](https://x.com/gizakdag/status/2130371543054049599)
 
@@ -634,12 +696,33 @@ Direct a complete editorial New Year fashion photoshoot using Gemini Nano Banana
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-gizakdag-new-year-photoshoot?ref=github&case=x-gizakdag-new-year-photoshoot) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-gizakdag-new-year-photoshoot?ref=github&case=x-gizakdag-new-year-photoshoot&action=hd)
 
+### 26. 单张设定图拆解 47 个像素对齐 Live2D 部件
+
+> **模型**：Nano Banana 3 ｜ **标签**：`live2d` `layer-splitting` `vtuber` `transparent-png` `character-consistency` ｜ **作者**：[misakagogogo (@misakagogogo)](https://x.com/misakagogogo) ｜ **原帖**：[查看原帖](https://x.com/misakagogogo/status/2130546112713179347)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/live2d-47-part-rig-decomposition.webp" alt="单张设定图拆解 47 个像素对齐 Live2D 部件 output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可複製）：**
+
+```text
+Nano Banana 3 just changed Live2D creation forever. 🍌✨From a single character sheet, we used Nano Banana 3 to decompose a full 47-part rig—pixel-aligned bangs, 7-layer jelly eyes, 5-layer AIUEO mouth, clothing & hair layers—and brought her to life in a zero-SDK WebGL2 Live2D Studio with Physics3 + real-time ARKit 52 face tracking (desktop & mobile).Huge props to @GoogleDeepMind @GeminiApp @antigravity @OfficialLoganK — the consistency and precision of Nano Banana 3 is unreal.Try it live 👉 https://langcore-live2d-studio.togetherconsider.workers.dev/ #NanoBanana3 #Live2D #WebGL #AI
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/live2d-47-part-rig-decomposition?ref=github&case=live2d-47-part-rig-decomposition) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/live2d-47-part-rig-decomposition?ref=github&case=live2d-47-part-rig-decomposition&action=hd)
+
 <a id="3d-stickers"></a>
 ## 🎨 3D 盲盒手办、微缩景观与贴纸
 
 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。
 
-### 24. 3D 盲盒潮玩手办桌面实拍感
+### 27. 3D 盲盒潮玩手办桌面实拍感
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -662,7 +745,7 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine&action=hd)
 
-### 25. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
+### 28. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`transparent-png` `stickers` `hex-brand` `x-curated` ｜ **作者**：[Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) ｜ **原帖**：[查看原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts)
 
@@ -683,7 +766,7 @@ Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in e
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout&action=hd)
 
-### 26. 笔记与创意一键转多格连环漫画（源自 @Gemini_Notebook，42万浏览）
+### 29. 笔记与创意一键转多格连环漫画（源自 @Gemini_Notebook，42万浏览）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`comics` `storyboard` `consistency` `x-curated` ｜ **作者**：[Gemini Notebook (@Gemini_Notebook)](https://x.com/Gemini_Notebook) ｜ **原帖**：[查看原帖](https://x.com/Gemini_Notebook/status/2130352308068524537)
 
@@ -704,12 +787,38 @@ Turn these notes into a clean 4-panel (2x2) multi-panel comic strip with crisp w
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-gemini-notebook-multi-panel-comics?ref=github&case=x-gemini-notebook-multi-panel-comics) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-gemini-notebook-multi-panel-comics?ref=github&case=x-gemini-notebook-multi-panel-comics&action=hd)
 
+### 30. 角色四视图（前/左/后/右）联动 Tripo 3.5 一键转 3D
+
+> **模型**：Nano Banana 3 ｜ **标签**：`3d` `turnaround` `character-consistency` `tripo` `multiview` ｜ **作者**：[Lovis Odin (@OdinLovis)](https://x.com/OdinLovis) ｜ **原帖**：[查看原帖](https://x.com/OdinLovis/status/2130424945025106326)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/four-view-turnaround-tripo-3d.webp" alt="角色四视图（前/左/后/右）联动 Tripo 3.5 一键转 3D output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可複製）：**
+
+```text
+The best way to make 3D objects today: combine Nano Banana 3 with Tripo 3.5. And you can do that with one api key on @fal 
+
+Nano Banana 3 generates the character and its 4 views (front, left, back, right), then Tripo 3.5 multiview turns them into a super detailed 3D model. Perfect object at the end, all on fal.
+
+Nano Banana 3: https://fal.ai/models/google/nano-banana-3/edit
+Tripo 3.5 multiview: https://fal.ai/models/tripo3d/h3.5/multiview-to-3d
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/four-view-turnaround-tripo-3d?ref=github&case=four-view-turnaround-tripo-3d) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/four-view-turnaround-tripo-3d?ref=github&case=four-view-turnaround-tripo-3d&action=hd)
+
 <a id="editing"></a>
 ## ✏️ 自然语言精准修图与重打光
 
 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。
 
-### 27. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
+### 31. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`layer-splitting` `poster` `workflow` `x-curated` ｜ **作者**：[Rohit Ghumare (@ghumare64)](https://x.com/ghumare64) ｜ **原帖**：[查看原帖](https://x.com/ghumare64/status/2130379021024116909)
 
@@ -730,7 +839,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition&action=hd)
 
-### 28. 自然语言精准重打光与换装
+### 32. 自然语言精准重打光与换装
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -753,7 +862,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/precision-golden-hour-relighting?ref=github&case=precision-golden-hour-relighting) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/precision-golden-hour-relighting?ref=github&case=precision-golden-hour-relighting&action=hd)
 
-### 29. 前卫现代摄影画册铜版纸实拍内页与印刷图注（源自 @fofrAI 爆款 Prompt）
+### 33. 前卫现代摄影画册铜版纸实拍内页与印刷图注（源自 @fofrAI 爆款 Prompt）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editorial` `photography` `print` `x-curated` ｜ **作者**：[fofr (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130381776535347616)
 
@@ -774,12 +883,50 @@ Consider the most unusual modern photography books, show me a photo page from on
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-fofrai-modern-photography-book?ref=github&case=x-fofrai-modern-photography-book) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-fofrai-modern-photography-book?ref=github&case=x-fofrai-modern-photography-book&action=hd)
 
+### 34. 像设计源文件一样精准改图：锁角色换雪景背景与红白配色
+
+> **模型**：Nano Banana 3 ｜ **标签**：`editing` `background-swap` `outfit-recolor` `8k` `character-consistency` ｜ **作者**：[SZOU☆チャンネル | ISC | TRONglobalfriends (@szounft)](https://x.com/szounft) ｜ **原帖**：[查看原帖](https://x.com/szounft/status/2130598577382871413)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/design-file-precision-christmas-edit.webp" alt="像设计源文件一样精准改图：锁角色换雪景背景与红白配色 output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可複製）：**
+
+```text
+ナノバナナ3、マジで「デザインファイル」だったッス🍌
+
+同じ1枚から
+・背景だけ雪のクリスマスに
+・服の色だけクリムゾン×ホワイトに
+キャラはそのまま、変えたいとこだけピンポイントで変わるッス。
+
+ネイティブ1K/2K、最大8Kまでアップスケール。
+しかも今なら12/31まで50%オフでコスパえぐいッス…！
+
+動画の画像は全部SousakuAIのNano Banana 3で作ったッス👇
+https://sousaku.ai/create/image/nano-banana-3
+
+まだの人はここから始めてほしいッス✨
+https://sousaku.ai/signin?share_code=QPDYDA
+
+#SousakuAI #NanoBanana3
+@sousakuai
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/design-file-precision-christmas-edit?ref=github&case=design-file-precision-christmas-edit) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/design-file-precision-christmas-edit?ref=github&case=design-file-precision-christmas-edit&action=hd)
+
 <a id="benchmarks"></a>
 ## 🆚 模型横评对比（v3 vs v2.1）
 
 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。
 
-### 30. 高密度多语言文字海报排版基准测试
+### 35. 高密度多语言文字海报排版基准测试
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -800,7 +947,7 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
 
-### 31. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
+### 36. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `multi-image-edit` `3d` `x-curated` ｜ **作者**：[Arena.ai (@arena)](https://x.com/arena) ｜ **原帖**：[查看原帖](https://x.com/arena/status/2130431738749055058)
 
@@ -821,7 +968,7 @@ Multi-Image Edit Arena benchmark evaluation: Gemini Nano Banana 3 achieves #2 ov
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard&action=hd)
 
-### 32. VLM 图像分割掩码基准实测：71.3% Mask F1@50，更快更便宜（源自 @skalskip92）
+### 37. VLM 图像分割掩码基准实测：71.3% Mask F1@50，更快更便宜（源自 @skalskip92）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `segmentation` `vlm` `x-curated` ｜ **作者**：[Piotr Skalski (SkalskiP) (@skalskip92)](https://x.com/skalskip92) ｜ **原帖**：[查看原帖](https://x.com/skalskip92/status/2130449930921844847)
 
@@ -842,7 +989,7 @@ Generate an exact pixel-aligned instance segmentation mask for the uploaded imag
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks&action=hd)
 
-### 33. 夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览）
+### 38. 夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`realism` `iphone-flash` `benchmark` `json-prompt` `x-curated` ｜ **作者**：[Kate Deyneka (@katedeyneka)](https://x.com/katedeyneka) ｜ **原帖**：[查看原帖](https://x.com/katedeyneka/status/2130373826408226819)
 
@@ -865,7 +1012,7 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism&action=hd)
 
-### 34. 9 组高难场景横评：Nano Banana 3 vs GPT Image 2.6（Thinking High）
+### 39. 9 组高难场景横评：Nano Banana 3 vs GPT Image 2.6（Thinking High）
 
 > **模型**：Nano Banana 3 vs GPT Image 2.6 ｜ **标签**：`benchmark` `gpt-image-2.6` `photorealism` `physics` `portraits` ｜ **作者**：[Zondark (@ZondarkAI)](https://x.com/ZondarkAI) ｜ **原帖**：[查看原帖](https://x.com/ZondarkAI/status/2130381504899666001)
 
@@ -885,6 +1032,64 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 ```
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark&action=hd)
+
+### 40. Artificial Analysis 权威文生图榜单评测发布（跻身第 4）
+
+> **模型**：Nano Banana 3 ｜ **标签**：`benchmark` `leaderboard` `artificial-analysis` `evaluation` ｜ **作者**：[Artificial Analysis (@ArtificialAnlys)](https://x.com/ArtificialAnlys) ｜ **原帖**：[查看原帖](https://x.com/ArtificialAnlys/status/2130782301030424605)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/artificial-analysis-t2i-leaderboard.webp" alt="Artificial Analysis 权威文生图榜单评测发布（跻身第 4） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可複製）：**
+
+```text
+Google’s Nano Banana 3 launches at #4 in Text to Image on the Artificial Analysis leaderboards, behind only OpenAI’s models and a clear improvement over its Nano Banana 2.1 model
+
+Google has released Nano Banana 3, its latest image model, and the successor to Nano Banana 2.1. Notably, Nano Banana 3 introduces the ability to split a flat image into layers, and enabling more granular editing of each layer after the initial image is created.
+
+In our testing, reasoning was a strength on both leaderboards, with Nano Banana 3 improving over Nano Banana 2.1 in two areas:
+➤ Image Editing: Nano Banana 3 ranks #1 for edits that require the model to reason about what to render, up from #9 for Nano Banana 2.1. It also moves from #18 to #5 for Composition & Framing, which covers changes to the camera angle, crop or layout.
+➤ Text to Image: Nano Banana 3 ranks #2 for prompts that require reasoning to generate the requested image, up from #13 for Nano Banana 2.1.
+
+Google charges the same image output prices as Nano Banana 2.1 at each resolution. At our standard 1K x 1K resolution, nano Banana 3 costs $33.60 per 1k images.
+
+Congratulations to @GoogleDeepMind on the release!
+
+See below for our analysis and example outputs from Nano Banana 3 in the Artificial Analysis Image Arena 🧵
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/artificial-analysis-t2i-leaderboard?ref=github&case=artificial-analysis-t2i-leaderboard) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/artificial-analysis-t2i-leaderboard?ref=github&case=artificial-analysis-t2i-leaderboard&action=hd)
+
+### 41. Nano Banana 3 vs GPT Image 2.6 同提示词直出画风对比
+
+> **模型**：Nano Banana 3 ｜ **标签**：`benchmark` `gpt-image-2.6` `comparison` `style` ｜ **作者**：[Lumina (@LuminaBench)](https://x.com/LuminaBench) ｜ **原帖**：[查看原帖](https://x.com/LuminaBench/status/2130346171570814993)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/lumina-nb3-vs-gpt-2-6-style-compare.webp" alt="Nano Banana 3 vs GPT Image 2.6 同提示词直出画风对比 output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可複製）：**
+
+```text
+Nano Banana 3 (left) vs GPT image 2.6 (right)
+
+Same prompt but they both chose different styles 😂
+
+I prefer Nano Banana 3
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/lumina-nb3-vs-gpt-2-6-style-compare?ref=github&case=lumina-nb3-vs-gpt-2-6-style-compare) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/lumina-nb3-vs-gpt-2-6-style-compare?ref=github&case=lumina-nb3-vs-gpt-2-6-style-compare&action=hd)
 
 ---
 
