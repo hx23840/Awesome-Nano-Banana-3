@@ -749,6 +749,32 @@
         "handle": "@AmirMushich",
         "url": "https://x.com/AmirMushich"
       }
+    },
+    {
+      "slug": "x-gracepursuits-granular-controls",
+      "category": "new-in-v3",
+      "title_en": "10-Step Granular Control Showcase: Isolate, Transparent, Layers, HEX, Font & Lighting",
+      "title_zh": "10 步精细控制全景实测：抠图、透明底、分层、HEX 配色、字体与布光",
+      "model": "Nano Banana 3",
+      "tags": [
+        "granular-controls",
+        "transparent-png",
+        "hex-color",
+        "font-control",
+        "lighting",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-gracepursuits-granular-controls.webp",
+      "prompt": "Using the same single ripe yellow banana subject across a 10-step granular editing sequence: (1) clean studio Start shot, (2) Isolate subject with exact bounding mask, (3) export on pure Transparent PNG alpha background, (4) decompose into separate Layers, (5) recolor surface to exact HEX #FF4D00, (6) Restyle into glossy #0F52BA ceramic glaze, (7) apply Playfair Display Font control typography 'NANO BANANA 3' wrapped naturally along the peel, (8) add fluted glass refraction Scene effects, (9) relight with dramatic low-key studio Lighting and fine water droplets, and (10) finish with a radiant blue-and-gold studio aura.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/gracepursuits/status/2130371456622055653",
+      "author": {
+        "name": "Grace Myers",
+        "handle": "@gracepursuits",
+        "url": "https://x.com/gracepursuits"
+      }
     }
   ]
 }
