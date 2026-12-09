@@ -8,7 +8,7 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/Cases-11-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
+[![Cases](https://img.shields.io/badge/Cases-12-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
@@ -46,7 +46,7 @@
 - 👤 [人物与 IP 一致性](#character-consistency) (1)
 - 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (1)
 - ✏️ [自然语言精准修图与重打光](#editing) (2)
-- 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (1)
+- 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (2)
 
 ---
 
@@ -318,6 +318,27 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 ```
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
+
+### 12. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `multi-image-edit` `3d` `x-curated` ｜ **作者**：[Arena.ai (@arena)](https://x.com/arena) ｜ **原帖**：[查看原帖](https://x.com/arena/status/2130431738749055058)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-arena-multi-image-edit-leaderboard.webp" alt="Multi-Image Edit 榜单第 2 &amp; 3D 建模编辑第 1 实测跑分（源自 @arena） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Multi-Image Edit Arena benchmark evaluation: Gemini Nano Banana 3 achieves #2 overall (1498 pts, +82 pts over prior generation) and #1 in 3D Imaging & Modeling (1564 vs 1545 over GPT Image 2.5 Sunburst). Test multi-image reference composition and 3D product/character angle editing with consistent lighting and geometry.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard&action=hd)
 
 ---
 

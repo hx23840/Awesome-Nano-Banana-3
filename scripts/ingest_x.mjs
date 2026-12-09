@@ -10,6 +10,27 @@ const DATA_PATH = path.join(ROOT, 'data', 'cases.json');
 const INBOX_PATH = path.join(ROOT, 'data', 'x_inbox.json');
 const BUILD_SCRIPT = path.join(ROOT, 'scripts', 'build_readme.mjs');
 
+function loadLocalEnv() {
+  for (const name of ['.env.local', '.env']) {
+    const filePath = path.join(ROOT, name);
+    if (!fs.existsSync(filePath)) continue;
+    const raw = fs.readFileSync(filePath, 'utf8');
+    for (const line of raw.split('\n')) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      const eq = trimmed.indexOf('=');
+      if (eq <= 0) continue;
+      const key = trimmed.slice(0, eq).trim();
+      const value = trimmed.slice(eq + 1).trim().replace(/^['"]|['"]$/g, '');
+      if (key && value && !process.env[key]) {
+        process.env[key] = value;
+      }
+    }
+  }
+}
+
+loadLocalEnv();
+
 function printHelp() {
   console.log(`
 Awesome Nano Banana 3 — X (Twitter) Curation CLI
@@ -136,11 +157,14 @@ async function runSearch(args) {
     process.exit(1);
   }
 
-  const query = args.query || '("Nano Banana 3" OR "nanobanana3") has:images -is:retweet';
-  const maxResults = Math.min(Math.max(Number(args.max || 20), 10), 100);
+  const query = args.query || '("Nano Banana 3" OR "nanobanana3" OR "gemini-nano-banana-3") has:images -is:retweet';
+  const maxResults = Math.min(Math.max(Number(args.max || 50), 10), 100);
+  const minLikes = Math.max(Number(args['min-likes'] || 0), 0);
+  const sortOrder = args.sort === 'recency' ? 'recency' : 'relevancy';
   const url =
     `https://api.x.com/2/tweets/search/recent?query=${encodeURIComponent(query)}` +
     `&max_results=${maxResults}` +
+    `&sort_order=${sortOrder}` +
     `&tweet.fields=created_at,public_metrics,text` +
     `&expansions=author_id,attachments.media_keys` +
     `&user.fields=name,username` +
@@ -182,12 +206,15 @@ async function runSearch(args) {
         createdAt: t.created_at,
         likes: t.public_metrics?.like_count || 0,
         retweets: t.public_metrics?.retweet_count || 0,
+        replies: t.public_metrics?.reply_count || 0,
+        bookmarks: t.public_metrics?.bookmark_count || 0,
+        views: t.public_metrics?.impression_count || 0,
         text: t.text,
         mediaUrls,
       };
     })
-    .filter((c) => !c.alreadyImported)
-    .sort((a, b) => b.likes - a.likes);
+    .filter((c) => !c.alreadyImported && c.likes >= minLikes)
+    .sort((a, b) => (b.likes - a.likes) || (b.views - a.views) || (b.retweets - a.retweets));
 
   const payload = {
     fetchedAt: new Date().toISOString(),
@@ -303,7 +330,7 @@ async function runImport(args) {
   fs.writeFileSync(DATA_PATH, JSON.stringify(data, null, 2) + '\n', 'utf8');
   console.log(`Added "${entry.slug}" from ${parsed.canonicalUrl} to data/cases.json.`);
 
-  execFileSync('node', [BUILD_SCRIPT], { stdio: 'inherit' });
+  execFileSync(process.execPath, [BUILD_SCRIPT], { stdio: 'inherit' });
 }
 
 const args = parseArgs(process.argv.slice(2));

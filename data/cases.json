@@ -62,7 +62,12 @@
       "title_en": "2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)",
       "title_zh": "原生 4 通道透明底 2D 游戏精灵动画帧（源自 @fofrAI 爆款玩法）",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["transparent-png", "game-sprites", "consistency", "x-curated"],
+      "tags": [
+        "transparent-png",
+        "game-sprites",
+        "consistency",
+        "x-curated"
+      ],
       "featured": true,
       "inputImage": null,
       "outputImage": "assets/previews/x-fofr-sprites.webp",
@@ -81,7 +86,12 @@
       "title_en": "One-Shot Parallax Scroll Website Foreground Layer (via @genevieve__h)",
       "title_zh": "透明图层一键生成视差滚动（Parallax）网站前景层（源自 @genevieve__h）",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["transparent-png", "parallax", "web-design", "x-curated"],
+      "tags": [
+        "transparent-png",
+        "parallax",
+        "web-design",
+        "x-curated"
+      ],
       "featured": true,
       "inputImage": null,
       "outputImage": "assets/previews/x-genevieve-parallax.webp",
@@ -100,7 +110,12 @@
       "title_en": "4-Layer Poster Decomposition & Multi-Layer Stack Workflow (via @ghumare64)",
       "title_zh": "4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["layer-splitting", "poster", "workflow", "x-curated"],
+      "tags": [
+        "layer-splitting",
+        "poster",
+        "workflow",
+        "x-curated"
+      ],
       "featured": true,
       "inputImage": null,
       "outputImage": "assets/previews/x-ghumare-layers.webp",
@@ -119,7 +134,12 @@
       "title_en": "Layered SVG Campaign Poster with Live Editable Text",
       "title_zh": "可编辑活文字分层 SVG 品牌海报（支持一键本地化改字）",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["svg", "editable-text", "hex-brand", "new-in-v3"],
+      "tags": [
+        "svg",
+        "editable-text",
+        "hex-brand",
+        "new-in-v3"
+      ],
       "featured": true,
       "inputImage": null,
       "outputImage": "assets/previews/case-editable-svg.webp",
@@ -138,7 +158,12 @@
       "title_en": "Native 3–6 Layer Split E-Commerce Ad with Smart Inpainting",
       "title_zh": "原生 3–6 层图层拆分电商海报（自动智能背景补全）",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["layer-splitting", "ecommerce", "transparent-png", "new-in-v3"],
+      "tags": [
+        "layer-splitting",
+        "ecommerce",
+        "transparent-png",
+        "new-in-v3"
+      ],
       "featured": true,
       "inputImage": "assets/previews/input-skincare-jar.webp",
       "outputImage": "assets/previews/case-layer-split.webp",
@@ -157,7 +182,11 @@
       "title_en": "Native Transparent PNG Kawaii Sticker Pack",
       "title_zh": "原生透明底 PNG 可爱风贴纸套组",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["transparent-png", "stickers", "design"],
+      "tags": [
+        "transparent-png",
+        "stickers",
+        "design"
+      ],
       "featured": true,
       "inputImage": null,
       "outputImage": "assets/previews/nb3-stickers.webp",
@@ -176,7 +205,11 @@
       "title_en": "8K Luxury Chronograph Watch Macro Studio Shot",
       "title_zh": "8K 奢华机械表微距棚拍电商主图",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["8k", "ecommerce", "macro"],
+      "tags": [
+        "8k",
+        "ecommerce",
+        "macro"
+      ],
       "featured": true,
       "inputImage": null,
       "outputImage": "assets/previews/nb3-watch-macro.webp",
@@ -195,7 +228,11 @@
       "title_en": "Consistent Character 3-View Turnaround Sheet",
       "title_zh": "高一致性人物三视图设定表",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["consistency", "character-design", "turnaround"],
+      "tags": [
+        "consistency",
+        "character-design",
+        "turnaround"
+      ],
       "featured": true,
       "inputImage": "assets/previews/input-portrait.webp",
       "outputImage": "assets/previews/nb3-character-3view.webp",
@@ -214,7 +251,11 @@
       "title_en": "3D Blind-Box Collectible Figurine on Desk",
       "title_zh": "3D 盲盒潮玩手办桌面实拍感",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["3d", "figurine", "blind-box"],
+      "tags": [
+        "3d",
+        "figurine",
+        "blind-box"
+      ],
       "featured": true,
       "inputImage": "assets/previews/input-portrait.webp",
       "outputImage": "assets/previews/nb3-3d-figurine.webp",
@@ -233,7 +274,11 @@
       "title_en": "Precision Golden Hour Relighting & Wardrobe Swap",
       "title_zh": "自然语言精准重打光与换装",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["editing", "relighting", "portrait"],
+      "tags": [
+        "editing",
+        "relighting",
+        "portrait"
+      ],
       "featured": true,
       "inputImage": "assets/previews/input-portrait.webp",
       "outputImage": "assets/previews/nb3-lighting-edit.webp",
@@ -252,7 +297,11 @@
       "title_en": "Dense Multilingual Typography Poster Benchmark",
       "title_zh": "高密度多语言文字海报排版基准测试",
       "model": "Nano Banana 3 (gemini-nano-banana-3)",
-      "tags": ["benchmark", "typography", "poster"],
+      "tags": [
+        "benchmark",
+        "typography",
+        "poster"
+      ],
       "featured": true,
       "inputImage": null,
       "outputImage": "assets/previews/nb3-poster.webp",
@@ -263,6 +312,30 @@
         "name": "Awesome Nano Banana 3",
         "handle": null,
         "url": "https://awesomenanobanana3.com"
+      }
+    },
+    {
+      "slug": "x-arena-multi-image-edit-leaderboard",
+      "category": "benchmarks",
+      "title_en": "Multi-Image Edit Arena #2 & 3D Imaging #1 Benchmark (via @arena)",
+      "title_zh": "Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "benchmark",
+        "multi-image-edit",
+        "3d",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-arena-multi-image-edit-leaderboard.webp",
+      "prompt": "Multi-Image Edit Arena benchmark evaluation: Gemini Nano Banana 3 achieves #2 overall (1498 pts, +82 pts over prior generation) and #1 in 3D Imaging & Modeling (1564 vs 1545 over GPT Image 2.5 Sunburst). Test multi-image reference composition and 3D product/character angle editing with consistent lighting and geometry.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/arena/status/2130431738749055058",
+      "author": {
+        "name": "Arena.ai",
+        "handle": "@arena",
+        "url": "https://x.com/arena"
       }
     }
   ]
