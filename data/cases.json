@@ -577,6 +577,31 @@
         "handle": "@vercel_dev",
         "url": "https://x.com/vercel_dev"
       }
+    },
+    {
+      "slug": "x-lexnlin-8k-upscale-moving-elements",
+      "category": "new-in-v3",
+      "title_en": "8K Upscaling & Interactive Moving Elements Workflow (via @LexnLin)",
+      "title_zh": "Nano Banana 3 实测：8K 超清放大与画面元素自由移动（源自 @LexnLin，18万浏览）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "8k",
+        "upscaling",
+        "editing",
+        "video-demo",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-lexnlin-8k-upscale-moving-elements.webp",
+      "prompt": "Move the selected foreground element cleanly to a new position in the scene while reconstructing the occluded background seamlessly, keeping lighting, shadows, and camera perspective identical, then upscale the locked composition up to native 8K resolution.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/LexnLin/status/2130350268910850398",
+      "author": {
+        "name": "Leon Lin",
+        "handle": "@LexnLin",
+        "url": "https://x.com/LexnLin"
+      }
     }
   ]
 }

@@ -157,7 +157,7 @@ async function runSearch(args) {
     process.exit(1);
   }
 
-  const query = args.query || '("Nano Banana 3" OR "nanobanana3" OR "gemini-nano-banana-3") has:images -is:retweet';
+  const query = args.query || '("Nano Banana 3" OR "nanobanana3" OR "gemini-nano-banana-3") has:media -is:retweet';
   const maxResults = Math.min(Math.max(Number(args.max || 50), 10), 100);
   const minLikes = Math.max(Number(args['min-likes'] || 0), 0);
   const sortOrder = args.sort === 'recency' ? 'recency' : 'relevancy';
@@ -192,6 +192,9 @@ async function runSearch(args) {
       const username = user?.username || 'unknown';
       const sourceUrl = `https://x.com/${username}/status/${t.id}`;
       const mediaKeys = t.attachments?.media_keys || [];
+      const mediaTypes = mediaKeys
+        .map((k) => mediaByKey.get(k)?.type)
+        .filter(Boolean);
       const mediaUrls = mediaKeys
         .map((k) => mediaByKey.get(k))
         .filter(Boolean)
@@ -210,6 +213,7 @@ async function runSearch(args) {
         bookmarks: t.public_metrics?.bookmark_count || 0,
         views: t.public_metrics?.impression_count || 0,
         text: t.text,
+        mediaTypes,
         mediaUrls,
       };
     })

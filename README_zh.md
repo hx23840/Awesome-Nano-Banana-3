@@ -8,7 +8,7 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/Cases-22-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
+[![Cases](https://img.shields.io/badge/Cases-23-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
@@ -41,7 +41,7 @@
 
 ## 📚 目录导航
 
-- 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (9)
+- 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (10)
 - 🛍️ [电商视觉与商业产品设计](#ecommerce) (3)
 - 👤 [人物与 IP 一致性](#character-consistency) (2)
 - 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (2)
@@ -246,12 +246,33 @@ poster 'Ship on Fresh Powder' — sharp Swiss minimalist editorial typography po
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-vercel-ship-on-fresh-powder-poster?ref=github&case=x-vercel-ship-on-fresh-powder-poster) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-vercel-ship-on-fresh-powder-poster?ref=github&case=x-vercel-ship-on-fresh-powder-poster&action=hd)
 
+### 10. Nano Banana 3 实测：8K 超清放大与画面元素自由移动（源自 @LexnLin，18万浏览）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`8k` `upscaling` `editing` `video-demo` `x-curated` ｜ **作者**：[Leon Lin (@LexnLin)](https://x.com/LexnLin) ｜ **原帖**：[查看原帖](https://x.com/LexnLin/status/2130350268910850398)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-lexnlin-8k-upscale-moving-elements.webp" alt="Nano Banana 3 实测：8K 超清放大与画面元素自由移动（源自 @LexnLin，18万浏览） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Move the selected foreground element cleanly to a new position in the scene while reconstructing the occluded background seamlessly, keeping lighting, shadows, and camera perspective identical, then upscale the locked composition up to native 8K resolution.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-lexnlin-8k-upscale-moving-elements?ref=github&case=x-lexnlin-8k-upscale-moving-elements) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-lexnlin-8k-upscale-moving-elements?ref=github&case=x-lexnlin-8k-upscale-moving-elements&action=hd)
+
 <a id="ecommerce"></a>
 ## 🛍️ 电商视觉与商业产品设计
 
 商业棚拍产品图、微距质感、包装样机与高转化电商场景图。
 
-### 10. 8K 奢华机械表微距棚拍电商主图
+### 11. 8K 奢华机械表微距棚拍电商主图
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`8k` `ecommerce` `macro` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -272,7 +293,7 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/8k-luxury-watch-macro?ref=github&case=8k-luxury-watch-macro) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/8k-luxury-watch-macro?ref=github&case=8k-luxury-watch-macro&action=hd)
 
-### 11. 3D 易拉罐曲面包装贴合与精准 HEX 配色官方公式（源自 @khulandav / Google Cloud）
+### 12. 3D 易拉罐曲面包装贴合与精准 HEX 配色官方公式（源自 @khulandav / Google Cloud）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`ecommerce` `packaging` `hex-brand` `x-curated` ｜ **作者**：[Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) ｜ **原帖**：[查看原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#brand-control)
 
@@ -293,7 +314,7 @@ Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap&action=hd)
 
-### 12. 原生生成可扫描二维码并嵌入伦敦地铁广告牌（源自 @fofrAI）
+### 13. 原生生成可扫描二维码并嵌入伦敦地铁广告牌（源自 @fofrAI）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`qr-code` `advertising` `ecommerce` `x-curated` ｜ **作者**：[fofr (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130366047903740068)
 
@@ -319,7 +340,7 @@ generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano B
 
 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。
 
-### 13. 高一致性人物三视图设定表
+### 14. 高一致性人物三视图设定表
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -342,7 +363,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet?ref=github&case=consistent-character-3-view-sheet) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet?ref=github&case=consistent-character-3-view-sheet&action=hd)
 
-### 14. 抢先体验实测：8K 像素保真、角色一致性与多轮零偏色修图（源自 @IamEmily2050）
+### 15. 抢先体验实测：8K 像素保真、角色一致性与多轮零偏色修图（源自 @IamEmily2050）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`8k` `consistency` `style-reuse` `x-curated` ｜ **作者**：[Emily (@IamEmily2050)](https://x.com/IamEmily2050) ｜ **原帖**：[查看原帖](https://x.com/IamEmily2050/status/2130351856237031701)
 
@@ -368,7 +389,7 @@ Editorial portrait and style-consistent 8K study showcasing zero color shift, fi
 
 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。
 
-### 15. 3D 盲盒潮玩手办桌面实拍感
+### 16. 3D 盲盒潮玩手办桌面实拍感
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -391,7 +412,7 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine&action=hd)
 
-### 16. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
+### 17. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`transparent-png` `stickers` `hex-brand` `x-curated` ｜ **作者**：[Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) ｜ **原帖**：[查看原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts)
 
@@ -417,7 +438,7 @@ Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in e
 
 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。
 
-### 17. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
+### 18. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`layer-splitting` `poster` `workflow` `x-curated` ｜ **作者**：[Rohit Ghumare (@ghumare64)](https://x.com/ghumare64) ｜ **原帖**：[查看原帖](https://x.com/ghumare64/status/2130379021024116909)
 
@@ -438,7 +459,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition&action=hd)
 
-### 18. 自然语言精准重打光与换装
+### 19. 自然语言精准重打光与换装
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -461,7 +482,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/precision-golden-hour-relighting?ref=github&case=precision-golden-hour-relighting) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/precision-golden-hour-relighting?ref=github&case=precision-golden-hour-relighting&action=hd)
 
-### 19. 前卫现代摄影画册铜版纸实拍内页与印刷图注（源自 @fofrAI 爆款 Prompt）
+### 20. 前卫现代摄影画册铜版纸实拍内页与印刷图注（源自 @fofrAI 爆款 Prompt）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editorial` `photography` `print` `x-curated` ｜ **作者**：[fofr (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130381776535347616)
 
@@ -487,7 +508,7 @@ Consider the most unusual modern photography books, show me a photo page from on
 
 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。
 
-### 20. 高密度多语言文字海报排版基准测试
+### 21. 高密度多语言文字海报排版基准测试
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -508,7 +529,7 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
 
-### 21. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
+### 22. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `multi-image-edit` `3d` `x-curated` ｜ **作者**：[Arena.ai (@arena)](https://x.com/arena) ｜ **原帖**：[查看原帖](https://x.com/arena/status/2130431738749055058)
 
@@ -529,7 +550,7 @@ Multi-Image Edit Arena benchmark evaluation: Gemini Nano Banana 3 achieves #2 ov
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard&action=hd)
 
-### 22. VLM 图像分割掩码基准实测：71.3% Mask F1@50，更快更便宜（源自 @skalskip92）
+### 23. VLM 图像分割掩码基准实测：71.3% Mask F1@50，更快更便宜（源自 @skalskip92）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `segmentation` `vlm` `x-curated` ｜ **作者**：[Piotr Skalski (SkalskiP) (@skalskip92)](https://x.com/skalskip92) ｜ **原帖**：[查看原帖](https://x.com/skalskip92/status/2130449930921844847)
 
