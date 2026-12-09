@@ -8,7 +8,7 @@
 
 **English** · [简体中文](README_zh.md)
 
-[![Cases](https://img.shields.io/badge/Cases-12-facc15?style=for-the-badge&labelColor=111827)](#table-of-contents)
+[![Cases](https://img.shields.io/badge/Cases-15-facc15?style=for-the-badge&labelColor=111827)](#table-of-contents)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
@@ -41,10 +41,10 @@
 
 ## 📚 Table of Contents
 
-- 🔥 [New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)](#new-in-v3) (5)
-- 🛍️ [E-commerce & Product Design](#ecommerce) (1)
+- 🔥 [New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)](#new-in-v3) (6)
+- 🛍️ [E-commerce & Product Design](#ecommerce) (2)
 - 👤 [Character & Identity Consistency](#character-consistency) (1)
-- 🎨 [3D Figurines, Isometric & Stickers](#3d-stickers) (1)
+- 🎨 [3D Figurines, Isometric & Stickers](#3d-stickers) (2)
 - ✏️ [Precision Image Editing](#editing) (2)
 - 🆚 [Model Benchmarks (v3 vs v2.1)](#benchmarks) (2)
 
@@ -162,12 +162,33 @@ A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearin
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/transparent-png-kawaii-sticker-pack?ref=github&case=transparent-png-kawaii-sticker-pack) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/transparent-png-kawaii-sticker-pack?ref=github&case=transparent-png-kawaii-sticker-pack&action=hd)
 
+### 6. Official Nano Banana 3 Ultimate Prompting Guide & Narrative Formula (via @fofrAI & @khulandav)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `prompt-guide` `official` `narrative` `x-curated` | **Author**: [fofr & Khulan Davaajav (Google Cloud) (@fofrAI)](https://x.com/fofrAI) | **Source**: [Original Post](https://x.com/fofrAI/status/2130358628163174476)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-fofrai-ultimate-prompt-guide.webp" alt="Official Nano Banana 3 Ultimate Prompting Guide &amp; Narrative Formula (via @fofrAI &amp; @khulandav) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Formula: [Subject] + [Action] + [Location/context] + [Composition] + [Style/specs]. Example: A matte ceramic espresso cup with a thin gold rim, steam rising from fresh crema, resting solidly on a travertine counter in morning window light. Low angle, cup in the left third with clean space on the right for copy.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-fofrai-ultimate-prompt-guide?ref=github&case=x-fofrai-ultimate-prompt-guide) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-fofrai-ultimate-prompt-guide?ref=github&case=x-fofrai-ultimate-prompt-guide&action=hd)
+
 <a id="ecommerce"></a>
 ## 🛍️ E-commerce & Product Design
 
 Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 
-### 6. 8K Luxury Chronograph Watch Macro Studio Shot
+### 7. 8K Luxury Chronograph Watch Macro Studio Shot
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `8k` `ecommerce` `macro` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -188,12 +209,33 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/8k-luxury-watch-macro?ref=github&case=8k-luxury-watch-macro) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/8k-luxury-watch-macro?ref=github&case=8k-luxury-watch-macro&action=hd)
 
+### 8. Curved 3D Aluminum Can Packaging Wrap with Exact HEX Colors (via @khulandav / Google Cloud)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `ecommerce` `packaging` `hex-brand` `x-curated` | **Author**: [Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) | **Source**: [Original Post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#brand-control)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-khulandav-hex-packaging-wrap.webp" alt="Curved 3D Aluminum Can Packaging Wrap with Exact HEX Colors (via @khulandav / Google Cloud) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets. Then branch Tart Cherry (#E62429), Matcha Mint (#25B567), and Wild Berry (#8C52FF) variants in 1 hop.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap&action=hd)
+
 <a id="character-consistency"></a>
 ## 👤 Character & Identity Consistency
 
 Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 
-### 7. Consistent Character 3-View Turnaround Sheet
+### 9. Consistent Character 3-View Turnaround Sheet
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `consistency` `character-design` `turnaround` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -221,7 +263,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
 
-### 8. 3D Blind-Box Collectible Figurine on Desk
+### 10. 3D Blind-Box Collectible Figurine on Desk
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `3d` `figurine` `blind-box` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -244,12 +286,33 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine&action=hd)
 
+### 11. Die-Cut Matte Vinyl Sticker on Native Transparent PNG with Exact HEX (via @khulandav / Google Cloud)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `transparent-png` `stickers` `hex-brand` `x-curated` | **Author**: [Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) | **Source**: [Original Post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-khulandav-transparent-sticker-cutout.webp" alt="Die-Cut Matte Vinyl Sticker on Native Transparent PNG with Exact HEX (via @khulandav / Google Cloud) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading "99.99% UPTIME" and "GLOBAL CLOUD", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout&action=hd)
+
 <a id="editing"></a>
 ## ✏️ Precision Image Editing
 
 Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
 
-### 9. 4-Layer Poster Decomposition & Multi-Layer Stack Workflow (via @ghumare64)
+### 12. 4-Layer Poster Decomposition & Multi-Layer Stack Workflow (via @ghumare64)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `layer-splitting` `poster` `workflow` `x-curated` | **Author**: [Rohit Ghumare (@ghumare64)](https://x.com/ghumare64) | **Source**: [Original Post](https://x.com/ghumare64/status/2130379021024116909)
 
@@ -270,7 +333,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition&action=hd)
 
-### 10. Precision Golden Hour Relighting & Wardrobe Swap
+### 13. Precision Golden Hour Relighting & Wardrobe Swap
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `editing` `relighting` `portrait` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -298,7 +361,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-### 11. Dense Multilingual Typography Poster Benchmark
+### 14. Dense Multilingual Typography Poster Benchmark
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `typography` `poster` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -319,7 +382,7 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
 
-### 12. Multi-Image Edit Arena #2 & 3D Imaging #1 Benchmark (via @arena)
+### 15. Multi-Image Edit Arena #2 & 3D Imaging #1 Benchmark (via @arena)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `multi-image-edit` `3d` `x-curated` | **Author**: [Arena.ai (@arena)](https://x.com/arena) | **Source**: [Original Post](https://x.com/arena/status/2130431738749055058)
 

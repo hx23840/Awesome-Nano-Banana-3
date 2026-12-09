@@ -8,7 +8,7 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/Cases-12-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
+[![Cases](https://img.shields.io/badge/Cases-15-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
@@ -41,10 +41,10 @@
 
 ## 📚 目录导航
 
-- 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (5)
-- 🛍️ [电商视觉与商业产品设计](#ecommerce) (1)
+- 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (6)
+- 🛍️ [电商视觉与商业产品设计](#ecommerce) (2)
 - 👤 [人物与 IP 一致性](#character-consistency) (1)
-- 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (1)
+- 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (2)
 - ✏️ [自然语言精准修图与重打光](#editing) (2)
 - 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (2)
 
@@ -162,12 +162,33 @@ A set of 6 kawaii die-cut vinyl stickers of a cheerful neon banana mascot wearin
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/transparent-png-kawaii-sticker-pack?ref=github&case=transparent-png-kawaii-sticker-pack) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/transparent-png-kawaii-sticker-pack?ref=github&case=transparent-png-kawaii-sticker-pack&action=hd)
 
+### 6. Google 官方 Nano Banana 3 终极提示词指南与叙事公式（源自 @fofrAI & @khulandav）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`prompt-guide` `official` `narrative` `x-curated` ｜ **作者**：[fofr & Khulan Davaajav (Google Cloud) (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130358628163174476)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-fofrai-ultimate-prompt-guide.webp" alt="Google 官方 Nano Banana 3 终极提示词指南与叙事公式（源自 @fofrAI &amp; @khulandav） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Formula: [Subject] + [Action] + [Location/context] + [Composition] + [Style/specs]. Example: A matte ceramic espresso cup with a thin gold rim, steam rising from fresh crema, resting solidly on a travertine counter in morning window light. Low angle, cup in the left third with clean space on the right for copy.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-fofrai-ultimate-prompt-guide?ref=github&case=x-fofrai-ultimate-prompt-guide) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-fofrai-ultimate-prompt-guide?ref=github&case=x-fofrai-ultimate-prompt-guide&action=hd)
+
 <a id="ecommerce"></a>
 ## 🛍️ 电商视觉与商业产品设计
 
 商业棚拍产品图、微距质感、包装样机与高转化电商场景图。
 
-### 6. 8K 奢华机械表微距棚拍电商主图
+### 7. 8K 奢华机械表微距棚拍电商主图
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`8k` `ecommerce` `macro` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -188,12 +209,33 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/8k-luxury-watch-macro?ref=github&case=8k-luxury-watch-macro) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/8k-luxury-watch-macro?ref=github&case=8k-luxury-watch-macro&action=hd)
 
+### 8. 3D 易拉罐曲面包装贴合与精准 HEX 配色官方公式（源自 @khulandav / Google Cloud）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`ecommerce` `packaging` `hex-brand` `x-curated` ｜ **作者**：[Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) ｜ **原帖**：[查看原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#brand-control)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-khulandav-hex-packaging-wrap.webp" alt="3D 易拉罐曲面包装贴合与精准 HEX 配色官方公式（源自 @khulandav / Google Cloud） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets. Then branch Tart Cherry (#E62429), Matcha Mint (#25B567), and Wild Berry (#8C52FF) variants in 1 hop.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap&action=hd)
+
 <a id="character-consistency"></a>
 ## 👤 人物与 IP 一致性
 
 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。
 
-### 7. 高一致性人物三视图设定表
+### 9. 高一致性人物三视图设定表
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -221,7 +263,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。
 
-### 8. 3D 盲盒潮玩手办桌面实拍感
+### 10. 3D 盲盒潮玩手办桌面实拍感
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -244,12 +286,33 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine&action=hd)
 
+### 11. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`transparent-png` `stickers` `hex-brand` `x-curated` ｜ **作者**：[Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) ｜ **原帖**：[查看原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-khulandav-transparent-sticker-cutout.webp" alt="原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading "99.99% UPTIME" and "GLOBAL CLOUD", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout&action=hd)
+
 <a id="editing"></a>
 ## ✏️ 自然语言精准修图与重打光
 
 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。
 
-### 9. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
+### 12. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`layer-splitting` `poster` `workflow` `x-curated` ｜ **作者**：[Rohit Ghumare (@ghumare64)](https://x.com/ghumare64) ｜ **原帖**：[查看原帖](https://x.com/ghumare64/status/2130379021024116909)
 
@@ -270,7 +333,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition&action=hd)
 
-### 10. 自然语言精准重打光与换装
+### 13. 自然语言精准重打光与换装
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -298,7 +361,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。
 
-### 11. 高密度多语言文字海报排版基准测试
+### 14. 高密度多语言文字海报排版基准测试
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -319,7 +382,7 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
 
-### 12. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
+### 15. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `multi-image-edit` `3d` `x-curated` ｜ **作者**：[Arena.ai (@arena)](https://x.com/arena) ｜ **原帖**：[查看原帖](https://x.com/arena/status/2130431738749055058)
 

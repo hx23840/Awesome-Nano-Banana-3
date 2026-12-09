@@ -337,6 +337,78 @@
         "handle": "@arena",
         "url": "https://x.com/arena"
       }
+    },
+    {
+      "slug": "x-fofrai-ultimate-prompt-guide",
+      "category": "new-in-v3",
+      "title_en": "Official Nano Banana 3 Ultimate Prompting Guide & Narrative Formula (via @fofrAI & @khulandav)",
+      "title_zh": "Google 官方 Nano Banana 3 终极提示词指南与叙事公式（源自 @fofrAI & @khulandav）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "prompt-guide",
+        "official",
+        "narrative",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-fofrai-ultimate-prompt-guide.webp",
+      "prompt": "Formula: [Subject] + [Action] + [Location/context] + [Composition] + [Style/specs]. Example: A matte ceramic espresso cup with a thin gold rim, steam rising from fresh crema, resting solidly on a travertine counter in morning window light. Low angle, cup in the left third with clean space on the right for copy.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/fofrAI/status/2130358628163174476",
+      "author": {
+        "name": "fofr & Khulan Davaajav (Google Cloud)",
+        "handle": "@fofrAI",
+        "url": "https://x.com/fofrAI"
+      }
+    },
+    {
+      "slug": "x-khulandav-transparent-sticker-cutout",
+      "category": "3d-stickers",
+      "title_en": "Die-Cut Matte Vinyl Sticker on Native Transparent PNG with Exact HEX (via @khulandav / Google Cloud)",
+      "title_zh": "原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "transparent-png",
+        "stickers",
+        "hex-brand",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-khulandav-transparent-sticker-cutout.webp",
+      "prompt": "Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading \"99.99% UPTIME\" and \"GLOBAL CLOUD\", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts",
+      "author": {
+        "name": "Khulan Davaajav (Google Cloud, via @fofrAI)",
+        "handle": "@khulandav",
+        "url": "https://x.com/khulandav"
+      }
+    },
+    {
+      "slug": "x-khulandav-hex-packaging-wrap",
+      "category": "ecommerce",
+      "title_en": "Curved 3D Aluminum Can Packaging Wrap with Exact HEX Colors (via @khulandav / Google Cloud)",
+      "title_zh": "3D 易拉罐曲面包装贴合与精准 HEX 配色官方公式（源自 @khulandav / Google Cloud）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "ecommerce",
+        "packaging",
+        "hex-brand",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-khulandav-hex-packaging-wrap.webp",
+      "prompt": "Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets. Then branch Tart Cherry (#E62429), Matcha Mint (#25B567), and Wild Berry (#8C52FF) variants in 1 hop.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#brand-control",
+      "author": {
+        "name": "Khulan Davaajav (Google Cloud, via @fofrAI)",
+        "handle": "@khulandav",
+        "url": "https://x.com/khulandav"
+      }
     }
   ]
 }
