@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3
 
-> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 33 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-09.
+> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 34 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-09.
 
 ## Key Facts & DeepMind Benchmarks
 - Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)
@@ -25,7 +25,7 @@
 - [Curated Prompt Library](https://awesomenanobanana3.com/prompts): Browse and 1-click remix all verified prompts
 
 ## Repository Files & Translations
-- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (33 cases)
+- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (34 cases)
 - [3-Way Benchmarks](https://github.com/hx23840/Awesome-Nano-Banana-3/tree/main/benchmarks): Raw outputs & reproducible comparison scripts
 - [English README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README.md)
 - [简体中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh.md)
@@ -37,14 +37,14 @@
 - [Deutsch README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_de-DE.md)
 
 ## Categories
-- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 14 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
+- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 15 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
 - E-commerce & Product Design (`ecommerce`, 4 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 - Character & Identity Consistency (`character-consistency`, 4 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 - 3D Figurines, Isometric & Stickers (`3d-stickers`, 3 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
 - Precision Image Editing (`editing`, 3 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
 - Model Benchmarks (v3 vs v2.1) (`benchmarks`, 5 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-## All Verified Cases (33)
+## All Verified Cases (34)
 
 ### 1. 2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)
 - Slug: `x-fofr-transparent-game-sprites` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
@@ -276,3 +276,10 @@
 - Tags: benchmark, gpt-image-2.6, photorealism, physics, portraits
 - Remix URL: https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark
 - Prompt: 9-scene controlled comparison (Thinking: High; Top/Left = Nano Banana 3, Bottom/Right = GPT Image 2.6) across epic spectacles, high-speed physics, backlit water, multi-person dinner, and close-up portraits. Key finding: Nano Banana 3 wins on photorealism, restrained natural color/lighting, facial likeness, and hand reliability; GPT Image 2.6 wins on dramatic camera framing and immediate cinematic atmosphere.
+
+### 34. Single-Shot 3×3 Pixel Sprite Sheet + Time-Synced STFT Audio Spectrogram
+- Slug: `sprite-sheet-audio-spectrogram` | Category: `new-in-v3` | Model: Nano Banana 3
+- Author: @fofrAI | Source: https://x.com/fofrAI/status/2130742061485711704
+- Tags: sprite-sheet, pixel-art, spectrogram, audio, transparent-png, game-assets
+- Remix URL: https://awesomenanobanana3.com/remix/sprite-sheet-audio-spectrogram
+- Prompt: Isolated on a transparent background with a true transparent alpha channel. Create a single 3:4 vertical composite image containing two tightly synchronized zones: TOP 75% (EXACT 1:1 SQUARE SPRITE SHEET): A vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest perched on a mossy pixel woodland twig, arranged in 9 sequential 16-bit SNES/GBA pixel art animation frames in a strict 3x3 grid (Frames 1-9: perched quietly, puffing chest, 3 whistled bird-call notes on Frames 3/5/7, resting pose). BOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM): Seamless #000000 black scientific STFT audio spectrogram (250 Hz to 9600 Hz, Inferno/Magma heat palette) synchronized strictly to Frames 1-9 with three arched melodic whistled bird-call fundamental ribbons plus 2nd and 3rd harmonic overtones aligned to Frames 3, 5, and 7, with zero axes, labels, or divider lines.

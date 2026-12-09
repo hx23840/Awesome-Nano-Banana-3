@@ -850,6 +850,32 @@
         "handle": "@ZondarkAI",
         "url": "https://x.com/ZondarkAI"
       }
+    },
+    {
+      "slug": "sprite-sheet-audio-spectrogram",
+      "category": "new-in-v3",
+      "title_en": "Single-Shot 3×3 Pixel Sprite Sheet + Time-Synced STFT Audio Spectrogram",
+      "title_zh": "单图同时生成 3×3 像素动画精灵表 + 时间同步 STFT 音频频谱图",
+      "model": "Nano Banana 3",
+      "tags": [
+        "sprite-sheet",
+        "pixel-art",
+        "spectrogram",
+        "audio",
+        "transparent-png",
+        "game-assets"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/sprite-sheet-audio-spectrogram.webp",
+      "prompt": "Isolated on a transparent background with a true transparent alpha channel. Create a single 3:4 vertical composite image containing two tightly synchronized zones: TOP 75% (EXACT 1:1 SQUARE SPRITE SHEET): A vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest perched on a mossy pixel woodland twig, arranged in 9 sequential 16-bit SNES/GBA pixel art animation frames in a strict 3x3 grid (Frames 1-9: perched quietly, puffing chest, 3 whistled bird-call notes on Frames 3/5/7, resting pose). BOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM): Seamless #000000 black scientific STFT audio spectrogram (250 Hz to 9600 Hz, Inferno/Magma heat palette) synchronized strictly to Frames 1-9 with three arched melodic whistled bird-call fundamental ribbons plus 2nd and 3rd harmonic overtones aligned to Frames 3, 5, and 7, with zero axes, labels, or divider lines.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/fofrAI/status/2130742061485711704",
+      "author": {
+        "name": "fofr",
+        "handle": "@fofrAI",
+        "url": "https://x.com/fofrAI"
+      }
     }
   ]
 }
