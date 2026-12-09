@@ -8,7 +8,7 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/Cases-15-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
+[![Cases](https://img.shields.io/badge/Cases-16-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
@@ -42,7 +42,7 @@
 ## 📚 目录导航
 
 - 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (6)
-- 🛍️ [电商视觉与商业产品设计](#ecommerce) (2)
+- 🛍️ [电商视觉与商业产品设计](#ecommerce) (3)
 - 👤 [人物与 IP 一致性](#character-consistency) (1)
 - 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (2)
 - ✏️ [自然语言精准修图与重打光](#editing) (2)
@@ -230,12 +230,33 @@ Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap&action=hd)
 
+### 9. 原生生成可扫描二维码并嵌入伦敦地铁广告牌（源自 @fofrAI）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`qr-code` `advertising` `ecommerce` `x-curated` ｜ **作者**：[fofr (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130366047903740068)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-fofrai-qr-underground-ad.webp" alt="原生生成可扫描二维码并嵌入伦敦地铁广告牌（源自 @fofrAI） output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano Banana 3 on the London Underground at King's Cross. Use a photo of a bunch of 3 bananas in the ad. No embellishments, but make it a compelling ad.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&case=x-fofrai-qr-underground-ad) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&case=x-fofrai-qr-underground-ad&action=hd)
+
 <a id="character-consistency"></a>
 ## 👤 人物与 IP 一致性
 
 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。
 
-### 9. 高一致性人物三视图设定表
+### 10. 高一致性人物三视图设定表
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -263,7 +284,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。
 
-### 10. 3D 盲盒潮玩手办桌面实拍感
+### 11. 3D 盲盒潮玩手办桌面实拍感
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -286,7 +307,7 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine&action=hd)
 
-### 11. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
+### 12. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`transparent-png` `stickers` `hex-brand` `x-curated` ｜ **作者**：[Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) ｜ **原帖**：[查看原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts)
 
@@ -312,7 +333,7 @@ Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in e
 
 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。
 
-### 12. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
+### 13. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`layer-splitting` `poster` `workflow` `x-curated` ｜ **作者**：[Rohit Ghumare (@ghumare64)](https://x.com/ghumare64) ｜ **原帖**：[查看原帖](https://x.com/ghumare64/status/2130379021024116909)
 
@@ -333,7 +354,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition&action=hd)
 
-### 13. 自然语言精准重打光与换装
+### 14. 自然语言精准重打光与换装
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -361,7 +382,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。
 
-### 14. 高密度多语言文字海报排版基准测试
+### 15. 高密度多语言文字海报排版基准测试
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -382,7 +403,7 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
 
-### 15. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
+### 16. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `multi-image-edit` `3d` `x-curated` ｜ **作者**：[Arena.ai (@arena)](https://x.com/arena) ｜ **原帖**：[查看原帖](https://x.com/arena/status/2130431738749055058)
 
