@@ -775,6 +775,56 @@
         "handle": "@gracepursuits",
         "url": "https://x.com/gracepursuits"
       }
+    },
+    {
+      "slug": "x-gizakdag-new-year-photoshoot",
+      "category": "character-consistency",
+      "title_en": "Editorial New Year Photoshoot Directed in Figma Weave (via @gizakdag)",
+      "title_zh": "Figma Weave 联动零实景新年时尚大片拍摄工作流（源自 @gizakdag）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "photoshoot",
+        "editorial",
+        "figma-weave",
+        "consistency",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-gizakdag-new-year-photoshoot.webp",
+      "prompt": "Direct a complete editorial New Year fashion photoshoot using Gemini Nano Banana 3 and reference sheets in Figma Weave—no physical model, set, or stylist required: wide fisheye lens shot of a high-fashion model in a pastel pink floral-embroidered blazer beside a festively ornamented reindeer and sculpted green tree outdoors under soft overcast daylight, keeping subject identity, wardrobe textures, and cohesive editorial color grading locked across every generation and edit.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/gizakdag/status/2130371543054049599",
+      "author": {
+        "name": "Gizem Akdag",
+        "handle": "@gizakdag",
+        "url": "https://x.com/gizakdag"
+      }
+    },
+    {
+      "slug": "x-aisdk-transparent-upscale-svg-workflow",
+      "category": "new-in-v3",
+      "title_en": "AI SDK Transparent PNG, Upscaling & Layered SVG Options (via @aisdk)",
+      "title_zh": "Vercel AI SDK 接入透明底 PNG、超清放大与分层 SVG 参数实战（源自 @aisdk）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "ai-sdk",
+        "transparent-png",
+        "svg",
+        "upscaling",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-aisdk-transparent-upscale-svg-workflow.webp",
+      "prompt": "Prompt: 'A brass steampunk compass game icon with crisp silhouette edges.' — Invoke google/gemini-nano-banana-3 via Vercel AI SDK generateText() with providerOptions.google.responseFormat set to [{ type: 'image', background: 'transparent', imageSize: '2K' }], unlocking native transparent backgrounds, upscaling, layered SVG output, and mask-based edits.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/aisdk/status/2130408540271726957",
+      "author": {
+        "name": "AI SDK",
+        "handle": "@aisdk",
+        "url": "https://x.com/aisdk"
+      }
     }
   ]
 }
