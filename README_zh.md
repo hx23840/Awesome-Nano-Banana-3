@@ -8,7 +8,7 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/Cases-28-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
+[![Cases](https://img.shields.io/badge/Cases-29-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
@@ -42,7 +42,7 @@
 ## 📚 目录导航
 
 - 🔥 [Nano Banana 3 新特性专区（8K、图层拆分、可编辑 SVG 与透明底 PNG）](#new-in-v3) (12)
-- 🛍️ [电商视觉与商业产品设计](#ecommerce) (3)
+- 🛍️ [电商视觉与商业产品设计](#ecommerce) (4)
 - 👤 [人物与 IP 一致性](#character-consistency) (3)
 - 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (3)
 - ✏️ [自然语言精准修图与重打光](#editing) (3)
@@ -377,12 +377,45 @@ generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano B
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&case=x-fofrai-qr-underground-ad) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&case=x-fofrai-qr-underground-ad&action=hd)
 
+### 16. 动态 [BRAND NAME] 奢华品牌收藏级认证卡 Mockup
+
+> **模型**：Nano Banana 3 ｜ **标签**：`branding` `mockup` `ecommerce` `luxury` `x-curated` ｜ **作者**：[AmirMušić (@AmirMushich)](https://x.com/AmirMushich) ｜ **原帖**：[查看原帖](https://x.com/AmirMushich/status/2130392121224081425)
+
+<table>
+  <tr>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-amirmushich-branding-mockup.webp" alt="动态 [BRAND NAME] 奢华品牌收藏级认证卡 Mockup output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+Brand: [BRAND NAME]
+
+Ultra-luxury macro studio photograph of an exclusive vertical collector's authenticity card for the specified brand, presented flat-lay dead-center against a pure pitch-black void background with generous dark negative space around the edges.
+
+Material & Color Adaptation: The card is crafted from ultra-heavyweight, tactile, matte cotton-rag archival paper with visible organic micro-fibers and fine mineral grain. The paper stock is dyed in a deep, moody, dark-luxury interpretation of the brand's iconic signature color palette—rich, velvety, and refined enough to feel like a bespoke collector's dark edition while unmistakably honoring the brand's colors. Sweeping across the lower two-thirds of the surface, intricate blind-debossed guilloché contour waves are deeply pressed into the paper fibers, forming sculptural ridges that catch grazing light.
+
+Centerpiece Seal: Positioned in the exact center is a richly detailed, three-dimensional hot-stamped metallic foil authenticity medallion with an octagonal scalloped border and fine radiating fluted security ridges. At the recessed center of the medallion sits the brand's unmistakable iconic emblem/logo embossed in crisp high relief, encircled by micro-engraved rim text reading "AUTHENTIC • CERTIFIED". The metallic finish of the seal and foil accents (such as brushed champagne gold, liquid platinum, burnished copper, or dark chrome) automatically harmonizes with the brand's visual identity, showing realistic beveled edges, subtle micro-grain, and luminous specular reflections.
+
+Typography & Footer: Near the upper section, the brand's official wordmark is deeply debossed in matching metallic foil, partially veiled in shadow so only the razor-sharp metallic edges glint subtly in the dark. Along the bottom edge, balanced minimalist print details are stamped in crisp micro-foil: a tiny, refined two-line authenticity statement on the lower left and a delicate handwritten-style metallic signature flourish paired with a subtle edition mark on the lower right.
+
+Lighting & Physics: Dramatic low-key chiaroscuro studio lighting. A soft, directional raking light enters from the lower right, skimming diagonally across the card to expose the raw paper fibers, cast delicate micro-shadows inside the debossed wave grooves, and ignite iridescent metallic glints across the 3D seal. The illumination falls off smoothly into deep, velvety darkness toward the top of the card, blending naturally into the black background.
+
+Camera & Composition: Shot straight overhead on a medium-format camera with a 100mm macro lens, razor-sharp focus across paper grain and metallic embossing, authentic optical light falloff, high micro-contrast, zero artificial plastic gloss, pure luxury print editorial aesthetic. Vertical 3:4 aspect ratio.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&case=x-amirmushich-branding-mockup) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&case=x-amirmushich-branding-mockup&action=hd)
+
 <a id="character-consistency"></a>
 ## 👤 人物与 IP 一致性
 
 多角度角色三视图、换装与保持人脸/IP 特征一致的场景迁移。
 
-### 16. 高一致性人物三视图设定表
+### 17. 高一致性人物三视图设定表
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`consistency` `character-design` `turnaround` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -405,7 +438,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet?ref=github&case=consistent-character-3-view-sheet) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet?ref=github&case=consistent-character-3-view-sheet&action=hd)
 
-### 17. 抢先体验实测：8K 像素保真、角色一致性与多轮零偏色修图（源自 @IamEmily2050）
+### 18. 抢先体验实测：8K 像素保真、角色一致性与多轮零偏色修图（源自 @IamEmily2050）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`8k` `consistency` `style-reuse` `x-curated` ｜ **作者**：[Emily (@IamEmily2050)](https://x.com/IamEmily2050) ｜ **原帖**：[查看原帖](https://x.com/IamEmily2050/status/2130351856237031701)
 
@@ -426,7 +459,7 @@ Editorial portrait and style-consistent 8K study showcasing zero color shift, fi
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-iamemily2050-early-access-showcase?ref=github&case=x-iamemily2050-early-access-showcase) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-iamemily2050-early-access-showcase?ref=github&case=x-iamemily2050-early-access-showcase&action=hd)
 
-### 18. 一次性胶片机画中画自递归黑胶唱片店实拍（源自 @fofrAI 爆款 Prompt）
+### 19. 一次性胶片机画中画自递归黑胶唱片店实拍（源自 @fofrAI 爆款 Prompt）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`recursive` `film-photo` `consistency` `x-curated` ｜ **作者**：[fofr (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130355228239122825)
 
@@ -452,7 +485,7 @@ make a self-recursive disposable camera photo of a woman at a thrift store pulli
 
 高传播度的盲盒手办、等距微缩场景与可直接印刷的贴纸素材。
 
-### 19. 3D 盲盒潮玩手办桌面实拍感
+### 20. 3D 盲盒潮玩手办桌面实拍感
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`3d` `figurine` `blind-box` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -475,7 +508,7 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine&action=hd)
 
-### 20. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
+### 21. 原生透明底 PNG 精准 HEX 色值模切贴纸官方公式（源自 @khulandav / Google Cloud）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`transparent-png` `stickers` `hex-brand` `x-curated` ｜ **作者**：[Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) ｜ **原帖**：[查看原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts)
 
@@ -496,7 +529,7 @@ Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in e
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout&action=hd)
 
-### 21. 笔记与创意一键转多格连环漫画（源自 @Gemini_Notebook，42万浏览）
+### 22. 笔记与创意一键转多格连环漫画（源自 @Gemini_Notebook，42万浏览）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`comics` `storyboard` `consistency` `x-curated` ｜ **作者**：[Gemini Notebook (@Gemini_Notebook)](https://x.com/Gemini_Notebook) ｜ **原帖**：[查看原帖](https://x.com/Gemini_Notebook/status/2130352308068524537)
 
@@ -522,7 +555,7 @@ Turn these notes into a clean 4-panel (2x2) multi-panel comic strip with crisp w
 
 自然语言局部重绘、光影重打、背景替换，严格保留主体细节不走形。
 
-### 22. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
+### 23. 4 层海报原生拆解与多层堆栈工作流（源自 @ghumare64 深度实测）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`layer-splitting` `poster` `workflow` `x-curated` ｜ **作者**：[Rohit Ghumare (@ghumare64)](https://x.com/ghumare64) ｜ **原帖**：[查看原帖](https://x.com/ghumare64/status/2130379021024116909)
 
@@ -543,7 +576,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition&action=hd)
 
-### 23. 自然语言精准重打光与换装
+### 24. 自然语言精准重打光与换装
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editing` `relighting` `portrait` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -566,7 +599,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/precision-golden-hour-relighting?ref=github&case=precision-golden-hour-relighting) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/precision-golden-hour-relighting?ref=github&case=precision-golden-hour-relighting&action=hd)
 
-### 24. 前卫现代摄影画册铜版纸实拍内页与印刷图注（源自 @fofrAI 爆款 Prompt）
+### 25. 前卫现代摄影画册铜版纸实拍内页与印刷图注（源自 @fofrAI 爆款 Prompt）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`editorial` `photography` `print` `x-curated` ｜ **作者**：[fofr (@fofrAI)](https://x.com/fofrAI) ｜ **原帖**：[查看原帖](https://x.com/fofrAI/status/2130381776535347616)
 
@@ -592,7 +625,7 @@ Consider the most unusual modern photography books, show me a photo page from on
 
 同 Prompt 并排实测对比，检验密集文字排版、光影物理与细节保真度。
 
-### 25. 高密度多语言文字海报排版基准测试
+### 26. 高密度多语言文字海报排版基准测试
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `typography` `poster` ｜ **作者**：[Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -613,7 +646,7 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
 
-### 26. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
+### 27. Multi-Image Edit 榜单第 2 & 3D 建模编辑第 1 实测跑分（源自 @arena）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `multi-image-edit` `3d` `x-curated` ｜ **作者**：[Arena.ai (@arena)](https://x.com/arena) ｜ **原帖**：[查看原帖](https://x.com/arena/status/2130431738749055058)
 
@@ -634,7 +667,7 @@ Multi-Image Edit Arena benchmark evaluation: Gemini Nano Banana 3 achieves #2 ov
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard&action=hd)
 
-### 27. VLM 图像分割掩码基准实测：71.3% Mask F1@50，更快更便宜（源自 @skalskip92）
+### 28. VLM 图像分割掩码基准实测：71.3% Mask F1@50，更快更便宜（源自 @skalskip92）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`benchmark` `segmentation` `vlm` `x-curated` ｜ **作者**：[Piotr Skalski (SkalskiP) (@skalskip92)](https://x.com/skalskip92) ｜ **原帖**：[查看原帖](https://x.com/skalskip92/status/2130449930921844847)
 
@@ -655,7 +688,7 @@ Generate an exact pixel-aligned instance segmentation mask for the uploaded imag
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks&action=hd)
 
-### 28. 夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览）
+### 29. 夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览）
 
 > **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`realism` `iphone-flash` `benchmark` `json-prompt` `x-curated` ｜ **作者**：[Kate Deyneka (@katedeyneka)](https://x.com/katedeyneka) ｜ **原帖**：[查看原帖](https://x.com/katedeyneka/status/2130373826408226819)
 
