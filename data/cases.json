@@ -699,6 +699,31 @@
         "handle": "@gtanczyk",
         "url": "https://x.com/gtanczyk"
       }
+    },
+    {
+      "slug": "x-katedeyneka-candid-iphone-flash-realism",
+      "category": "benchmarks",
+      "title_en": "Candid iPhone Flash Nightlife Realism: NB3 vs GPT-Image-2.5 (via @katedeyneka)",
+      "title_zh": "夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "realism",
+        "iphone-flash",
+        "benchmark",
+        "json-prompt",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": "assets/previews/x-katedeyneka-gpt-iphone-flash.webp",
+      "outputImage": "assets/previews/x-katedeyneka-nb3-iphone-flash.webp",
+      "prompt": "A real candid photo a friend took on an iPhone at dinner. Seated right next to her at eye level on a plush dusty-pink velvet restaurant banquette, the camera is angled slightly down with the iPhone flash turned on. A woman in her late 20s with long blonde hair parted in the middle, blue-green eyes, and natural skin with visible texture and slight shine from the flash leans her left arm casually along the top of the pink velvet backrest, turning toward the lens with a relaxed closed-mouth smile. She wears a sleeveless black satin V-neck dress with a pale pink ruffle detail at the left shoulder, a long crystal drop earring, multiple rings on both hands, and light pink manicured nails. Beside her is a long dining table draped in a patterned pink tablecloth cluttered with lit white taper candles in silver holders, wine glasses, cut-glass tumblers, and bottles, with blurred diners further down the table. Behind her are two tall frosted stone pillar lamps with dark fringed shades against a textured brown wall and warm amber sconces. Hard direct iPhone flash lighting mixed with dim warm ambient candlelight showing slight handheld motion trails. The look of an iPhone photo: crisp foreground focus, punchy HDR, slight wide-angle distortion at the edges, and true-to-life colors. CRITICAL: not a fashion editorial, no studio light, no cinematic colour grade, no artificial bokeh, no airbrushed skin, no readable brand names.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/katedeyneka/status/2130373826408226819",
+      "author": {
+        "name": "Kate Deyneka",
+        "handle": "@katedeyneka",
+        "url": "https://x.com/katedeyneka"
+      }
     }
   ]
 }

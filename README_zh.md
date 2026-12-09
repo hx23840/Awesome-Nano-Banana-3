@@ -8,7 +8,7 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/Cases-27-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
+[![Cases](https://img.shields.io/badge/Cases-28-facc15?style=for-the-badge&labelColor=111827)](#目录导航)
 [![Online Playground](https://img.shields.io/badge/▶_Online_Playground-awesomenanobanana3.com-22c55e?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge)
 [![8K & PNG Ready](https://img.shields.io/badge/8K_%26_Transparent_PNG-Ready-38bdf8?style=for-the-badge&labelColor=111827)](https://awesomenanobanana3.com/8k?ref=github&src=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=111827)](LICENSE)
@@ -46,7 +46,7 @@
 - 👤 [人物与 IP 一致性](#character-consistency) (3)
 - 🎨 [3D 盲盒手办、微缩景观与贴纸](#3d-stickers) (3)
 - ✏️ [自然语言精准修图与重打光](#editing) (3)
-- 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (3)
+- 🆚 [模型横评对比（v3 vs v2.1）](#benchmarks) (4)
 
 ---
 
@@ -654,6 +654,29 @@ Generate an exact pixel-aligned instance segmentation mask for the uploaded imag
 ```
 
 ⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks&action=hd)
+
+### 28. 夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览）
+
+> **模型**：Nano Banana 3 (gemini-nano-banana-3) ｜ **标签**：`realism` `iphone-flash` `benchmark` `json-prompt` `x-curated` ｜ **作者**：[Kate Deyneka (@katedeyneka)](https://x.com/katedeyneka) ｜ **原帖**：[查看原帖](https://x.com/katedeyneka/status/2130373826408226819)
+
+<table>
+  <tr>
+    <th align="center">输入参考图 (Input)</th>
+    <th align="center">生成效果预览 (Output)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-katedeyneka-gpt-iphone-flash.webp" alt="夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览） input" width="360" /></td>
+    <td align="center"><img src="assets/previews/x-katedeyneka-nb3-iphone-flash.webp" alt="夜间 iPhone 闪光灯真实抓拍横评：NB3 vs GPT-Image-2.5（源自 @katedeyneka，3.6万浏览） output" width="360" /></td>
+  </tr>
+</table>
+
+**Prompt（完整可复制）：**
+
+```text
+A real candid photo a friend took on an iPhone at dinner. Seated right next to her at eye level on a plush dusty-pink velvet restaurant banquette, the camera is angled slightly down with the iPhone flash turned on. A woman in her late 20s with long blonde hair parted in the middle, blue-green eyes, and natural skin with visible texture and slight shine from the flash leans her left arm casually along the top of the pink velvet backrest, turning toward the lens with a relaxed closed-mouth smile. She wears a sleeveless black satin V-neck dress with a pale pink ruffle detail at the left shoulder, a long crystal drop earring, multiple rings on both hands, and light pink manicured nails. Beside her is a long dining table draped in a patterned pink tablecloth cluttered with lit white taper candles in silver holders, wine glasses, cut-glass tumblers, and bottles, with blurred diners further down the table. Behind her are two tall frosted stone pillar lamps with dark fringed shades against a textured brown wall and warm amber sconces. Hard direct iPhone flash lighting mixed with dim warm ambient candlelight showing slight handheld motion trails. The look of an iPhone photo: crisp foreground focus, punchy HDR, slight wide-angle distortion at the edges, and true-to-life colors. CRITICAL: not a fashion editorial, no studio light, no cinematic colour grade, no artificial bokeh, no airbrushed skin, no readable brand names.
+```
+
+⚡ [一键在线做同款 (Remix)](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism) &nbsp;｜&nbsp; 🔍 [查看 8K 原图 / 下载透明底 PNG](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism&action=hd)
 
 ---
 
