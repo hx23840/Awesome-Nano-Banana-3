@@ -627,6 +627,78 @@
         "handle": "@fofrAI",
         "url": "https://x.com/fofrAI"
       }
+    },
+    {
+      "slug": "x-gemini-notebook-multi-panel-comics",
+      "category": "3d-stickers",
+      "title_en": "Notes & Ideas to Multi-Panel Comic Strips (via @Gemini_Notebook)",
+      "title_zh": "笔记与创意一键转多格连环漫画（源自 @Gemini_Notebook，42万浏览）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "comics",
+        "storyboard",
+        "consistency",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-gemini-notebook-multi-panel-comics.webp",
+      "prompt": "Turn these notes into a clean 4-panel (2x2) multi-panel comic strip with crisp white gutters, expressive consistent characters across every panel, legible hand-lettered speech bubbles with zero typos, and vibrant modern graphic novel ink-and-color shading.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/Gemini_Notebook/status/2130352308068524537",
+      "author": {
+        "name": "Gemini Notebook",
+        "handle": "@Gemini_Notebook",
+        "url": "https://x.com/Gemini_Notebook"
+      }
+    },
+    {
+      "slug": "x-fofrai-self-recursive-vinyl-photo",
+      "category": "character-consistency",
+      "title_en": "Self-Recursive Disposable Camera Vinyl Store Photo (via @fofrAI)",
+      "title_zh": "一次性胶片机画中画自递归黑胶唱片店实拍（源自 @fofrAI 爆款 Prompt）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "recursive",
+        "film-photo",
+        "consistency",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-fofrai-self-recursive-vinyl-photo.webp",
+      "prompt": "make a self-recursive disposable camera photo of a woman at a thrift store pulling a worn vinyl record sleeve out of a wooden crate and holding it angled toward the camera, having just noticed the album cover art is this exact photo of her holding the record in the store, no datestamp, she's holding it slightly rotated, include a logo \"Recursive Records\", vibrant and modern fashion choices in a modern store. she is wearing a patterned wooly top that has a repeating 3x bunch of bananas motif, she is wearing thick yellow rimmed glasses, her long hair has a yellow highlight strip, there's an old and faded \"Nano\" tattoo visible on her forearm, she has large golden monstera leaf earrings",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/fofrAI/status/2130355228239122825",
+      "author": {
+        "name": "fofr",
+        "handle": "@fofrAI",
+        "url": "https://x.com/fofrAI"
+      }
+    },
+    {
+      "slug": "x-gtanczyk-skeleton-rig-pixel-animation",
+      "category": "new-in-v3",
+      "title_en": "Skeleton Rig Sketch to Pixel Art Animation Sprite Sheet (via @gtanczyk)",
+      "title_zh": "骨骼草图逆向生成像素风角色动画帧（源自 @gtanczyk，447赞）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "pixel-art",
+        "game-sprites",
+        "skeleton-rig",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-gtanczyk-skeleton-rig-pixel-animation.webp",
+      "prompt": "Use the uploaded 2D animation skeleton rig sketch as exact frame-by-frame pose guidance: render a crisp 16-bit pixel art cat character cleanly painted directly on top of each skeleton pose, preserving exact joint positions, frame spacing, proportions, and consistent pixel palette on a pure transparent PNG background with zero skeleton lines remaining.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/gtanczyk/status/2130382657250886054",
+      "author": {
+        "name": "Grzegorz Tańczyk",
+        "handle": "@gtanczyk",
+        "url": "https://x.com/gtanczyk"
+      }
     }
   ]
 }
