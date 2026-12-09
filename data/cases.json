@@ -553,6 +553,30 @@
         "handle": "@IamEmily2050",
         "url": "https://x.com/IamEmily2050"
       }
+    },
+    {
+      "slug": "x-vercel-ship-on-fresh-powder-poster",
+      "category": "new-in-v3",
+      "title_en": "Minimalist Typography Poster 'Ship on Fresh Powder' via AI Gateway (via @vercel_dev)",
+      "title_zh": "Vercel AI Gateway 一键生成极简排版海报 'Ship on Fresh Powder'（源自 @vercel_dev）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "poster",
+        "typography",
+        "vercel",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-vercel-ship-on-fresh-powder-poster.webp",
+      "prompt": "poster 'Ship on Fresh Powder' — sharp Swiss minimalist editorial typography poster generated with google/gemini-nano-banana-3 via Vercel AI Gateway (npx ai-cli image).",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/vercel_dev/status/2130401456436171011",
+      "author": {
+        "name": "Vercel Developers",
+        "handle": "@vercel_dev",
+        "url": "https://x.com/vercel_dev"
+      }
     }
   ]
 }
