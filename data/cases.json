@@ -602,6 +602,31 @@
         "handle": "@LexnLin",
         "url": "https://x.com/LexnLin"
       }
+    },
+    {
+      "slug": "x-fofrai-blog-to-infographic-summary",
+      "category": "new-in-v3",
+      "title_en": "Blog Post to 4K Visual Summary Infographic in One Shot (via @fofrAI)",
+      "title_zh": "一篇长文一键生成 4K 可视化总结信息图（源自 @fofrAI）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "infographic",
+        "summary",
+        "typography",
+        "4k",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-fofrai-blog-to-infographic-summary.webp",
+      "prompt": "Read the attached blog post or pasted key points and design a crisp, publication-ready 16:9 visual summary infographic. Include a bold top headline, clearly numbered feature cards with clean vector-style illustrations, exact legible bullet typography with zero garbled glyphs, and balanced whitespace.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/fofrAI/status/2130348639533092909",
+      "author": {
+        "name": "fofr",
+        "handle": "@fofrAI",
+        "url": "https://x.com/fofrAI"
+      }
     }
   ]
 }
