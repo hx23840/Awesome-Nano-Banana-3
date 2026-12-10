@@ -1130,6 +1130,133 @@
         "handle": "@azed_ai",
         "url": "https://x.com/azed_ai"
       }
+    },
+    {
+      "slug": "live2d-forge-single-image",
+      "category": "new-in-v3",
+      "title_en": "Single Portrait to 60fps Rigged Live2D Avatar & Layered PSD (live2d-forge)",
+      "title_zh": "单张二次元立绘直出 60fps Live2D 绑定与多图层 PSD（live2d-forge）",
+      "model": "Nano Banana 3",
+      "tags": [
+        "live2d",
+        "layer-splitting",
+        "transparent-png",
+        "psd",
+        "vtuber",
+        "rigging"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/live2d-forge-single-image.webp",
+      "prompt": "Split a front-facing symmetrical anime VTuber portrait into 6 pixel-locked native RGBA layers (back hair with occlusion inpainting, torso, head base with clean eye sockets, eyes, front bangs, and open mouth) at 1K + TRANSPARENT for 60fps Live2D rigging. Try live at awesomenanobanana3.com/live2d-studio.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/pengx17/status/2130716634713330156",
+      "author": {
+        "name": "Peng",
+        "handle": "@pengx17",
+        "url": "https://x.com/pengx17"
+      }
+    },
+    {
+      "slug": "google-flow-layer-extraction",
+      "category": "new-in-v3",
+      "title_en": "Interactive Layer Splitting & Surgical HEX Recoloring (Google Flow / OpenBananaFlow)",
+      "title_zh": "交互式图像图层拆分与精确 HEX 局部编辑（Google Flow / OpenBananaFlow）",
+      "model": "Nano Banana 3",
+      "tags": [
+        "layer-splitting",
+        "openbananaflow",
+        "hex-color",
+        "transparent-png",
+        "psd"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/google-flow-layer-extraction.webp",
+      "prompt": "Extract individual subjects and props onto 0px coordinate-locked native RGBA layers, recolor garments with exact HEX codes (#C19A6B), and seamlessly inpaint the background for PSD export. Try our open-source browser version at awesomenanobanana3.com/OpenBananaFlow/.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/hituji_1234/status/2130505970568827383",
+      "author": {
+        "name": "hituji",
+        "handle": "@hituji_1234",
+        "url": "https://x.com/hituji_1234"
+      }
+    },
+    {
+      "slug": "notoro-psd-layer-split",
+      "category": "new-in-v3",
+      "title_en": "Flat Photo to Multi-Layer PSD Decomposition (0px Coordinate Lock)",
+      "title_zh": "单张平面照片拆解为 0px 对齐多图层 PSD",
+      "model": "Nano Banana 3",
+      "tags": [
+        "layer-splitting",
+        "psd",
+        "inpainting",
+        "transparent-png",
+        "editing"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/notoro-psd-layer-split.webp",
+      "prompt": "Decompose a single flat photograph into Layer 0 (cleanly inpainted background), Layer 1 (foreground subject RGBA), and Layer 2 (isolated prop RGBA) with 0px positional drift.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/notoro_ai/status/2130382276039213359",
+      "author": {
+        "name": "Notoro AI",
+        "handle": "@notoro_ai",
+        "url": "https://x.com/notoro_ai"
+      }
+    },
+    {
+      "slug": "demolab-parallax-scroll-skill",
+      "category": "new-in-v3",
+      "title_en": "2.5D Scroll Parallax Storytelling Websites (google-gemini/demolab Skill)",
+      "title_zh": "官方开源 2.5D 视差滚动网页技能（google-gemini/demolab）",
+      "model": "Nano Banana 3",
+      "tags": [
+        "parallax",
+        "transparent-png",
+        "web-design",
+        "demolab",
+        "open-source"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/demolab-parallax-scroll-skill.webp",
+      "prompt": "Generate multi-depth transparent RGBA foreground, midground, and background watercolor landscape layers with Nano Banana 3 for scroll-driven 2.5D parallax storytelling websites (npx skills add google-gemini/demolab --skill nano-banana-parallax).",
+      "curatedFrom": "x",
+      "sourceUrl": "https://github.com/google-gemini/demolab",
+      "author": {
+        "name": "Jack Wotherspoon",
+        "handle": "@JackWoth98",
+        "url": "https://x.com/JackWoth98"
+      }
+    },
+    {
+      "slug": "sphere-360-interactive-world",
+      "category": "new-in-v3",
+      "title_en": "Sphere 360° Interactive Equirectangular Worlds + Relit, Depth & Normal Maps",
+      "title_zh": "Sphere 360° 互动全景世界 + 重打光、深度图与法线图实时切换",
+      "model": "Nano Banana 3",
+      "tags": [
+        "360-panorama",
+        "vr",
+        "depth-map",
+        "normal-map",
+        "relighting",
+        "webgl"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/sphere-360-interactive-world.webp",
+      "prompt": "Seamless 360-degree equirectangular VR panorama (2:1 spherical projection, horizon centered at 50%) with pixel-aligned Relit, metric Depth, and 3D Surface Normal maps. Explore live in 60fps WebGL at awesomenanobanana3.com/360-world.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/Angaisb_",
+      "author": {
+        "name": "Angel",
+        "handle": "@Angaisb_",
+        "url": "https://x.com/Angaisb_"
+      }
     }
   ]
 }

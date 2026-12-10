@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3
 
-> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 44 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-10.
+> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 49 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-10.
 
 ## Key Facts & DeepMind Benchmarks
 - Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)
@@ -25,7 +25,7 @@
 - [Curated Prompt Library](https://awesomenanobanana3.com/prompts): Browse and 1-click remix all verified prompts
 
 ## Repository Files & Translations
-- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (44 cases)
+- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (49 cases)
 - [3-Way Benchmarks](https://github.com/hx23840/Awesome-Nano-Banana-3/tree/main/benchmarks): Raw outputs & reproducible comparison scripts
 - [English README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README.md)
 - [简体中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh.md)
@@ -37,14 +37,14 @@
 - [Deutsch README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_de-DE.md)
 
 ## Categories
-- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 16 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
+- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 21 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
 - E-commerce & Product Design (`ecommerce`, 7 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 - Character & Identity Consistency (`character-consistency`, 5 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 - 3D Figurines, Isometric & Stickers (`3d-stickers`, 4 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
 - Precision Image Editing (`editing`, 5 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
 - Model Benchmarks (v3 vs v2.1) (`benchmarks`, 7 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-## All Verified Cases (44)
+## All Verified Cases (49)
 
 ### 1. 2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)
 - Slug: `x-fofr-transparent-game-sprites` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
@@ -353,3 +353,38 @@
 - Tags: 8k, brand-identity, grid, packaging, typography, commercial, design
 - Remix URL: https://awesomenanobanana3.com/remix/brand-identity-grid-8k
 - Prompt: Nano Banana 3 prompt share: Create a brand identity grid in 8K (see full thread & 10-image showcase on X).
+
+### 45. Single Portrait to 60fps Rigged Live2D Avatar & Layered PSD (live2d-forge)
+- Slug: `live2d-forge-single-image` | Category: `new-in-v3` | Model: Nano Banana 3
+- Author: @pengx17 | Source: https://x.com/pengx17/status/2130716634713330156
+- Tags: live2d, layer-splitting, transparent-png, psd, vtuber, rigging
+- Remix URL: https://awesomenanobanana3.com/remix/live2d-forge-single-image
+- Prompt: Split a front-facing symmetrical anime VTuber portrait into 6 pixel-locked native RGBA layers (back hair with occlusion inpainting, torso, head base with clean eye sockets, eyes, front bangs, and open mouth) at 1K + TRANSPARENT for 60fps Live2D rigging. Try live at awesomenanobanana3.com/live2d-studio.
+
+### 46. Interactive Layer Splitting & Surgical HEX Recoloring (Google Flow / OpenBananaFlow)
+- Slug: `google-flow-layer-extraction` | Category: `new-in-v3` | Model: Nano Banana 3
+- Author: @hituji_1234 | Source: https://x.com/hituji_1234/status/2130505970568827383
+- Tags: layer-splitting, openbananaflow, hex-color, transparent-png, psd
+- Remix URL: https://awesomenanobanana3.com/remix/google-flow-layer-extraction
+- Prompt: Extract individual subjects and props onto 0px coordinate-locked native RGBA layers, recolor garments with exact HEX codes (#C19A6B), and seamlessly inpaint the background for PSD export. Try our open-source browser version at awesomenanobanana3.com/OpenBananaFlow/.
+
+### 47. Flat Photo to Multi-Layer PSD Decomposition (0px Coordinate Lock)
+- Slug: `notoro-psd-layer-split` | Category: `new-in-v3` | Model: Nano Banana 3
+- Author: @notoro_ai | Source: https://x.com/notoro_ai/status/2130382276039213359
+- Tags: layer-splitting, psd, inpainting, transparent-png, editing
+- Remix URL: https://awesomenanobanana3.com/remix/notoro-psd-layer-split
+- Prompt: Decompose a single flat photograph into Layer 0 (cleanly inpainted background), Layer 1 (foreground subject RGBA), and Layer 2 (isolated prop RGBA) with 0px positional drift.
+
+### 48. 2.5D Scroll Parallax Storytelling Websites (google-gemini/demolab Skill)
+- Slug: `demolab-parallax-scroll-skill` | Category: `new-in-v3` | Model: Nano Banana 3
+- Author: @JackWoth98 | Source: https://github.com/google-gemini/demolab
+- Tags: parallax, transparent-png, web-design, demolab, open-source
+- Remix URL: https://awesomenanobanana3.com/remix/demolab-parallax-scroll-skill
+- Prompt: Generate multi-depth transparent RGBA foreground, midground, and background watercolor landscape layers with Nano Banana 3 for scroll-driven 2.5D parallax storytelling websites (npx skills add google-gemini/demolab --skill nano-banana-parallax).
+
+### 49. Sphere 360° Interactive Equirectangular Worlds + Relit, Depth & Normal Maps
+- Slug: `sphere-360-interactive-world` | Category: `new-in-v3` | Model: Nano Banana 3
+- Author: @Angaisb_ | Source: https://x.com/Angaisb_
+- Tags: 360-panorama, vr, depth-map, normal-map, relighting, webgl
+- Remix URL: https://awesomenanobanana3.com/remix/sphere-360-interactive-world
+- Prompt: Seamless 360-degree equirectangular VR panorama (2:1 spherical projection, horizon centered at 50%) with pixel-aligned Relit, metric Depth, and 3D Surface Normal maps. Explore live in 60fps WebGL at awesomenanobanana3.com/360-world.
