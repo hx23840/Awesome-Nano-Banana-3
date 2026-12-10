@@ -1103,6 +1103,33 @@
         "handle": "@eliza_huang",
         "url": "https://x.com/eliza_huang"
       }
+    },
+    {
+      "slug": "brand-identity-grid-8k",
+      "category": "ecommerce",
+      "title_en": "8K Brand Identity Grid System (10-Slide Commercial Branding Showcase)",
+      "title_zh": "8K 商业品牌视觉识别（VI）网格系统（10 张全套实测）",
+      "model": "Nano Banana 3",
+      "tags": [
+        "8k",
+        "brand-identity",
+        "grid",
+        "packaging",
+        "typography",
+        "commercial",
+        "design"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/brand-identity-grid-8k.webp",
+      "prompt": "Nano Banana 3 prompt share: Create a brand identity grid in 8K (see full thread & 10-image showcase on X).",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/azed_ai/status/2130711561324945765",
+      "author": {
+        "name": "Amira Zairi",
+        "handle": "@azed_ai",
+        "url": "https://x.com/azed_ai"
+      }
     }
   ]
 }
