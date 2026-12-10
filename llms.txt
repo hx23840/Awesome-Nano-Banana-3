@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3
 
-> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 41 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-09.
+> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 42 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-10.
 
 ## Key Facts & DeepMind Benchmarks
 - Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)
@@ -25,7 +25,7 @@
 - [Curated Prompt Library](https://awesomenanobanana3.com/prompts): Browse and 1-click remix all verified prompts
 
 ## Repository Files & Translations
-- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (41 cases)
+- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (42 cases)
 - [3-Way Benchmarks](https://github.com/hx23840/Awesome-Nano-Banana-3/tree/main/benchmarks): Raw outputs & reproducible comparison scripts
 - [English README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README.md)
 - [简体中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh.md)
@@ -41,10 +41,10 @@
 - E-commerce & Product Design (`ecommerce`, 6 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 - Character & Identity Consistency (`character-consistency`, 5 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 - 3D Figurines, Isometric & Stickers (`3d-stickers`, 4 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
-- Precision Image Editing (`editing`, 4 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
+- Precision Image Editing (`editing`, 5 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
 - Model Benchmarks (v3 vs v2.1) (`benchmarks`, 7 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-## All Verified Cases (41)
+## All Verified Cases (42)
 
 ### 1. 2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)
 - Slug: `x-fofr-transparent-game-sprites` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
@@ -332,3 +332,10 @@
 - Tags: editing, background-swap, outfit-recolor, 8k, character-consistency
 - Remix URL: https://awesomenanobanana3.com/remix/design-file-precision-christmas-edit
 - Prompt: ナノバナナ3、マジで「デザインファイル」だったッス🍌 同じ1枚から ・背景だけ雪のクリスマスに ・服の色だけクリムゾン×ホワイトに キャラはそのまま、変えたいとこだけピンポイントで変わるッス。 ネイティブ1K/2K、最大8Kまでアップスケール。 しかも今なら12/31まで50%オフでコスパえぐいッス…！ 動画の画像は全部SousakuAIのNano Banana 3で作ったッス👇 https://sousaku.ai/create/image/nano-banana-3 まだの人はここから始めてほしいッス✨ https://sousaku.ai/signin?share_code=QPDYDA #SousakuAI #NanoBanana3 @sousakuai
+
+### 42. Audio Editing via FFT Spectrogram Image (Denoise, Birdsong & Inpainting)
+- Slug: `audio-editing-fft-spectrogram` | Category: `editing` | Model: Nano Banana 3
+- Author: @rikard_io | Source: https://x.com/rikard_io/status/2130413584966365362
+- Tags: audio, spectrogram, fft, editing, inpainting, denoise, creative-lab
+- Remix URL: https://awesomenanobanana3.com/remix/audio-editing-fft-spectrogram
+- Prompt: Can you use Nano Banana 3 to edit audio? Yes! Should you? Probably not. Still pretty cool. 1. Turn audio into a spectrogram image (FFT) 2. Send the image or a part of it to NB3 with a prompt for edits. In this clip I try it on a noisy recording example – adding bird song, removing background noise, re-generate a deleted part of the audio.

@@ -3,7 +3,7 @@
     "brand": "Awesome Nano Banana 3",
     "baseUrl": "https://awesomenanobanana3.com",
     "repoSlug": "hx23840/Awesome-Nano-Banana-3",
-    "lastUpdated": "2026-12-09"
+    "lastUpdated": "2026-12-10"
   },
   "categories": [
     {
@@ -1048,6 +1048,33 @@
         "name": "SZOU☆チャンネル | ISC | TRONglobalfriends",
         "handle": "@szounft",
         "url": "https://x.com/szounft"
+      }
+    },
+    {
+      "slug": "audio-editing-fft-spectrogram",
+      "category": "editing",
+      "title_en": "Audio Editing via FFT Spectrogram Image (Denoise, Birdsong & Inpainting)",
+      "title_zh": "用 Nano Banana 3 编辑音频：FFT 频谱图降噪、添加鸟鸣与缺失音频补全",
+      "model": "Nano Banana 3",
+      "tags": [
+        "audio",
+        "spectrogram",
+        "fft",
+        "editing",
+        "inpainting",
+        "denoise",
+        "creative-lab"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/audio-editing-fft-spectrogram.webp",
+      "prompt": "Can you use Nano Banana 3 to edit audio? Yes! Should you? Probably not. Still pretty cool. 1. Turn audio into a spectrogram image (FFT) 2. Send the image or a part of it to NB3 with a prompt for edits. In this clip I try it on a noisy recording example – adding bird song, removing background noise, re-generate a deleted part of the audio.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/rikard_io/status/2130413584966365362",
+      "author": {
+        "name": "Rikard Lindström",
+        "handle": "@rikard_io",
+        "url": "https://x.com/rikard_io"
       }
     }
   ]

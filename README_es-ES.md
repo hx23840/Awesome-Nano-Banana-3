@@ -8,17 +8,17 @@
 
 Biblioteca verificada de prompts de **Nano Banana 3** (`gemini-nano-banana-3` / `GEMPIX 3`) — resultados reales tras el lanzamiento, atribución a creadores de X, benchmarks y estudio online en 1 clic.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-41-facc15?style=flat&labelColor=111827)](#tabla-de-contenidos) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-42-facc15?style=flat&labelColor=111827)](#tabla-de-contenidos) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
 
 [![English](https://img.shields.io/badge/English-334155?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-334155?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-F5D033?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
 
 **[🌐 Browse Prompt Library](https://awesomenanobanana3.com/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ Open NB3 Online Studio](https://awesomenanobanana3.com/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D Sprite Sheet Generator](https://awesomenanobanana3.com/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 Prompt Guide](https://awesomenanobanana3.com/prompt-guide?ref=github)**
 
-**41** Post-Launch Verified Real Cases (100% Source-Attributed) · **8** Core Capabilities · **8** Languages · AI-Ready [`llms.txt`](llms.txt) · Updated `2026-12-09`
+**42** Post-Launch Verified Real Cases (100% Source-Attributed) · **8** Core Capabilities · **8** Languages · AI-Ready [`llms.txt`](llms.txt) · Updated `2026-12-10`
 
 </div>
 
-> **🚀 Nano Banana 3 Officially Released! (Updated 2026-12-09 · Official Model ID: `gemini-nano-banana-3` / `GEMPIX 3`)**
+> **🚀 Nano Banana 3 Officially Released! (Updated 2026-12-10 · Official Model ID: `gemini-nano-banana-3` / `GEMPIX 3`)**
 > - **Official Release**: [Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) | [Try in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)
 > - **6 Headline Upgrades**: **Native 3–6 Layer Splitting** (smart background inpainting), **Layered SVG with Live Editable Text** (adaptive lighting, shadows & 3D wrapping, zero surcharge), **Native Transparent PNG** (`0.930` vs `0.429` NB 2.1), **2K/4K/8K Resolution** (`$0.0336`–`$0.3402`), **Multi-Turn Sketch/Mask Edits** (`0.824`), and **HEX Color & Font Brand Control**.
 > - **Official DeepMind Evaluations**: Layer Decomposition `1109 Elo` (vs GPT-Image-2.5 `997`) | Layered SVG `1093 Elo` (vs `994`) | Transparency `0.930` (2.17× NB 2.1) | Agentic Thinking `0.601` (3× NB 2.1) | Character & Product Lock `1053 Elo`.
@@ -87,7 +87,7 @@ Cada ejemplo es un **resultado real post-lanzamiento** de `gemini-nano-banana-3`
 | 🛍️ [**E-commerce & Product Design**](#ecommerce) | **6** | Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes. | [Browse Cases](#ecommerce) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=ecommerce) |
 | 👤 [**Character & Identity Consistency**](#character-consistency) | **5** | Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers. | [Browse Cases](#character-consistency) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=character-consistency) |
 | 🎨 [**3D Figurines, Isometric & Stickers**](#3d-stickers) | **4** | Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing. | [Browse Cases](#3d-stickers) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=3d-stickers) |
-| ✏️ [**Precision Image Editing**](#editing) | **4** | Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity. | [Browse Cases](#editing) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=editing) |
+| ✏️ [**Precision Image Editing**](#editing) | **5** | Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity. | [Browse Cases](#editing) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=editing) |
 | 🆚 [**Model Benchmarks (v3 vs v2.1)**](#benchmarks) | **7** | Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity. | [Browse Cases](#benchmarks) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=benchmarks) |
 
 ## 🚀 Inicio Rápido (Cómo usar Nano Banana 3)
@@ -115,7 +115,7 @@ Cada ejemplo es un **resultado real post-lanzamiento** de `gemini-nano-banana-3`
 - 🛍️ [E-commerce & Product Design](#ecommerce) (6)
 - 👤 [Character & Identity Consistency](#character-consistency) (5)
 - 🎨 [3D Figurines, Isometric & Stickers](#3d-stickers) (4)
-- ✏️ [Precision Image Editing](#editing) (4)
+- ✏️ [Precision Image Editing](#editing) (5)
 - 🆚 [Model Benchmarks (v3 vs v2.1)](#benchmarks) (7)
 
 ---
@@ -921,12 +921,33 @@ https://sousaku.ai/signin?share_code=QPDYDA
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/design-file-precision-christmas-edit?ref=github&case=design-file-precision-christmas-edit) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/design-file-precision-christmas-edit?ref=github&case=design-file-precision-christmas-edit&action=hd)
 
+### 35. Audio Editing via FFT Spectrogram Image (Denoise, Birdsong & Inpainting)
+
+> **Model**: Nano Banana 3 | **Tags**: `audio` `spectrogram` `fft` `editing` `inpainting` `denoise` `creative-lab` | **Author**: [Rikard Lindström (@rikard_io)](https://x.com/rikard_io) | **Source**: [Original Post](https://x.com/rikard_io/status/2130413584966365362)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/audio-editing-fft-spectrogram.webp" alt="Audio Editing via FFT Spectrogram Image (Denoise, Birdsong &amp; Inpainting) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Can you use Nano Banana 3 to edit audio? Yes! Should you? Probably not. Still pretty cool. 1. Turn audio into a spectrogram image (FFT) 2. Send the image or a part of it to NB3 with a prompt for edits. In this clip I try it on a noisy recording example – adding bird song, removing background noise, re-generate a deleted part of the audio.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/audio-editing-fft-spectrogram?ref=github&case=audio-editing-fft-spectrogram) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/audio-editing-fft-spectrogram?ref=github&case=audio-editing-fft-spectrogram&action=hd)
+
 <a id="benchmarks"></a>
 ## 🆚 Model Benchmarks (v3 vs v2.1)
 
 Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-### 35. Dense Multilingual Typography Poster Benchmark
+### 36. Dense Multilingual Typography Poster Benchmark
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `typography` `poster` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -947,7 +968,7 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
 
-### 36. Multi-Image Edit Arena #2 & 3D Imaging #1 Benchmark (via @arena)
+### 37. Multi-Image Edit Arena #2 & 3D Imaging #1 Benchmark (via @arena)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `multi-image-edit` `3d` `x-curated` | **Author**: [Arena.ai (@arena)](https://x.com/arena) | **Source**: [Original Post](https://x.com/arena/status/2130431738749055058)
 
@@ -968,7 +989,7 @@ Multi-Image Edit Arena benchmark evaluation: Gemini Nano Banana 3 achieves #2 ov
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard&action=hd)
 
-### 37. Segmentation Mask VLM Benchmark: 71.3% Mask F1@50 at $0.12/Image (via @skalskip92)
+### 38. Segmentation Mask VLM Benchmark: 71.3% Mask F1@50 at $0.12/Image (via @skalskip92)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `segmentation` `vlm` `x-curated` | **Author**: [Piotr Skalski (SkalskiP) (@skalskip92)](https://x.com/skalskip92) | **Source**: [Original Post](https://x.com/skalskip92/status/2130449930921844847)
 
@@ -989,7 +1010,7 @@ Generate an exact pixel-aligned instance segmentation mask for the uploaded imag
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks&action=hd)
 
-### 38. Candid iPhone Flash Nightlife Realism: NB3 vs GPT-Image-2.5 (via @katedeyneka)
+### 39. Candid iPhone Flash Nightlife Realism: NB3 vs GPT-Image-2.5 (via @katedeyneka)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `realism` `iphone-flash` `benchmark` `json-prompt` `x-curated` | **Author**: [Kate Deyneka (@katedeyneka)](https://x.com/katedeyneka) | **Source**: [Original Post](https://x.com/katedeyneka/status/2130373826408226819)
 
@@ -1012,7 +1033,7 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism&action=hd)
 
-### 39. 9-Scene Head-to-Head Benchmark: Nano Banana 3 vs GPT Image 2.6 (Thinking High)
+### 40. 9-Scene Head-to-Head Benchmark: Nano Banana 3 vs GPT Image 2.6 (Thinking High)
 
 > **Model**: Nano Banana 3 vs GPT Image 2.6 | **Tags**: `benchmark` `gpt-image-2.6` `photorealism` `physics` `portraits` | **Author**: [Zondark (@ZondarkAI)](https://x.com/ZondarkAI) | **Source**: [Original Post](https://x.com/ZondarkAI/status/2130381504899666001)
 
@@ -1033,7 +1054,7 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark&action=hd)
 
-### 40. Artificial Analysis Text-to-Image Leaderboard Debut (#4)
+### 41. Artificial Analysis Text-to-Image Leaderboard Debut (#4)
 
 > **Model**: Nano Banana 3 | **Tags**: `benchmark` `leaderboard` `artificial-analysis` `evaluation` | **Author**: [Artificial Analysis (@ArtificialAnlys)](https://x.com/ArtificialAnlys) | **Source**: [Original Post](https://x.com/ArtificialAnlys/status/2130782301030424605)
 
@@ -1066,7 +1087,7 @@ See below for our analysis and example outputs from Nano Banana 3 in the Artific
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/artificial-analysis-t2i-leaderboard?ref=github&case=artificial-analysis-t2i-leaderboard) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/artificial-analysis-t2i-leaderboard?ref=github&case=artificial-analysis-t2i-leaderboard&action=hd)
 
-### 41. Nano Banana 3 vs GPT Image 2.6 Same-Prompt Style Split
+### 42. Nano Banana 3 vs GPT Image 2.6 Same-Prompt Style Split
 
 > **Model**: Nano Banana 3 | **Tags**: `benchmark` `gpt-image-2.6` `comparison` `style` | **Author**: [Lumina (@LuminaBench)](https://x.com/LuminaBench) | **Source**: [Original Post](https://x.com/LuminaBench/status/2130346171570814993)
 
