@@ -1076,6 +1076,33 @@
         "handle": "@rikard_io",
         "url": "https://x.com/rikard_io"
       }
+    },
+    {
+      "slug": "shadow-puppetry-live2d-rigging",
+      "category": "new-in-v3",
+      "title_en": "Chinese Shadow Puppetry (皮影戏) Live2D Rigging & Image2Game with Antigravity + NB3",
+      "title_zh": "Antigravity + Nano Banana 3 打造中国皮影戏 Live2D 骨骼绑定与互动游戏",
+      "model": "Nano Banana 3",
+      "tags": [
+        "live2d",
+        "image2game",
+        "shadow-puppetry",
+        "rigging",
+        "transparent",
+        "antigravity",
+        "deepmind"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/shadow-puppetry-live2d-rigging.webp",
+      "prompt": "heard live2d + image2game is catching on with antigravity + nano banana 3. having so much fun rigging 皮影戏. ngl you met me at a very chinese time in my life",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/eliza_huang/status/2130831040499642559",
+      "author": {
+        "name": "Eliza Huang",
+        "handle": "@eliza_huang",
+        "url": "https://x.com/eliza_huang"
+      }
     }
   ]
 }
