@@ -8,17 +8,17 @@
 
 정식 출시 후 실측 검증된 **Nano Banana 3** (`gemini-nano-banana-3` / `GEMPIX 3`) 프롬프트 라이브러리 — 실제 X 크리에이터 결과물, 3종 모델 벤치마크, 원클릭 온라인 스튜디오.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-49-facc15?style=flat&labelColor=111827)](#목차) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/hx23840/Awesome-Nano-Banana-3?style=flat&logo=github&color=F5D033)](https://github.com/hx23840/Awesome-Nano-Banana-3/stargazers) [![Verified Cases](https://img.shields.io/badge/Verified_Cases-55-facc15?style=flat&labelColor=111827)](#목차) [![Online Playground](https://img.shields.io/badge/▶_Playground-awesomenanobanana3.com-22c55e?style=flat&labelColor=111827)](https://awesomenanobanana3.com/?ref=github&src=badge) [![llms.txt](https://img.shields.io/badge/GEO-llms.txt-38bdf8?style=flat&labelColor=111827)](llms.txt) [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=flat&labelColor=111827)](LICENSE)
 
 [![English](https://img.shields.io/badge/English-334155?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-334155?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-F5D033?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
 
-**[🌐 Browse Prompt Library](https://awesomenanobanana3.com/prompts?ref=github)** &nbsp;•&nbsp; **[⚡ Open NB3 Online Studio](https://awesomenanobanana3.com/generate?ref=github)** &nbsp;•&nbsp; **[🎮 2D Sprite Sheet Generator](https://awesomenanobanana3.com/sprite-sheet?ref=github)** &nbsp;•&nbsp; **[📖 Prompt Guide](https://awesomenanobanana3.com/prompt-guide?ref=github)**
+**[🎭 Live2D Studio](https://awesomenanobanana3.com/live2d-studio?ref=github)** &nbsp;•&nbsp; **[✏️ Live SVG Studio](https://awesomenanobanana3.com/svg-studio?ref=github)** &nbsp;•&nbsp; **[🎮 Sprite Studio](https://awesomenanobanana3.com/sprite-studio?ref=github)** &nbsp;•&nbsp; **[🌐 360° World](https://awesomenanobanana3.com/360-world?ref=github)** &nbsp;•&nbsp; **[🧩 OpenBananaFlow](https://awesomenanobanana3.com/OpenBananaFlow/?ref=github)** &nbsp;•&nbsp; **[📚 Prompts](https://awesomenanobanana3.com/prompts?ref=github)**
 
-**49** Post-Launch Verified Real Cases (100% Source-Attributed) · **8** Core Capabilities · **8** Languages · AI-Ready [`llms.txt`](llms.txt) · Updated `2026-12-10`
+**55** Post-Launch Verified Real Cases (100% Source-Attributed) · **8** Core Capabilities · **8** Languages · AI-Ready [`llms.txt`](llms.txt) · Updated `2026-12-11`
 
 </div>
 
-> **🚀 Nano Banana 3 Officially Released! (Updated 2026-12-10 · Official Model ID: `gemini-nano-banana-3` / `GEMPIX 3`)**
+> **🚀 Nano Banana 3 Officially Released! (Updated 2026-12-11 · Official Model ID: `gemini-nano-banana-3` / `GEMPIX 3`)**
 > - **Official Release**: [Google DeepMind — Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) | [Try in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)
 > - **6 Headline Upgrades**: **Native 3–6 Layer Splitting** (smart background inpainting), **Layered SVG with Live Editable Text** (adaptive lighting, shadows & 3D wrapping, zero surcharge), **Native Transparent PNG** (`0.930` vs `0.429` NB 2.1), **2K/4K/8K Resolution** (`$0.0336`–`$0.3402`), **Multi-Turn Sketch/Mask Edits** (`0.824`), and **HEX Color & Font Brand Control**.
 > - **Official DeepMind Evaluations**: Layer Decomposition `1109 Elo` (vs GPT-Image-2.5 `997`) | Layered SVG `1093 Elo` (vs `994`) | Transparency `0.930` (2.17× NB 2.1) | Agentic Thinking `0.601` (3× NB 2.1) | Character & Product Lock `1053 Elo`.
@@ -71,19 +71,19 @@
 | # | Core Capability | Benchmark / Spec | Live Tool |
 | :---: | :--- | :--- | :--- |
 | 01 | **Native 4-Channel Transparent PNG** | `0.930` alpha accuracy (2.17× vs NB 2.1 `0.429`) — zero post-processing cutouts | [Transparent PNG](https://awesomenanobanana3.com/transparent-png?ref=github) |
-| 02 | **Native 3–6 Layer Decomposition** | `1109 Elo` (vs GPT-Image-2.5 `997`) with automatic smart background inpainting | [AI Studio](https://awesomenanobanana3.com/generate?ref=github) |
-| 03 | **Layered Editable SVG** | `1093 Elo` (vs `994`) with live editable text nodes, adaptive lighting & 3D wrapping | [Prompt Guide](https://awesomenanobanana3.com/prompt-guide?ref=github) |
+| 02 | **Native 3–6 Layer Decomposition** | `1109 Elo` (vs GPT-Image-2.5 `997`) with automatic smart background inpainting | [OpenBananaFlow](https://awesomenanobanana3.com/OpenBananaFlow/?ref=github) · [Live2D Studio](https://awesomenanobanana3.com/live2d-studio?ref=github) |
+| 03 | **Layered Editable SVG** | `1093 Elo` (vs `994`) with live editable text nodes, adaptive lighting & 3D wrapping | [Live SVG Studio](https://awesomenanobanana3.com/svg-studio?ref=github) |
 | 04 | **Exact HEX Color & Font Lock** | Pixel-accurate brand HEX matching (`#FFE629`, `#FF4D00`) and named font rendering | [Prompt Library](https://awesomenanobanana3.com/prompts?ref=github) |
 | 05 | **Native 2K / 4K / 8K Ultra-HD** | True 8K macro detail & lossless upscaling preserving skin pores, metal grain & paper fibers | [8K Studio](https://awesomenanobanana3.com/8k?ref=github) |
 | 06 | **Precision Mask & Multi-Turn Edits** | `0.824` multi-turn consistency for local isolation, restyling, glass refraction & relighting | [Image Editor](https://awesomenanobanana3.com/edit?ref=github) |
-| 07 | **2D Game Sprite Sheets & Pixel Rigs** | 3×3 / 4×1 transparent animation strips & skeleton-rig-to-pixel workflows for Godot / Unity | [Sprite Sheet](https://awesomenanobanana3.com/sprite-sheet?ref=github) |
-| 08 | **Visual Perception, QR Ads & 4K Infographics** | Scannable QR posters, blog-to-4K infographics, segmentation & multi-panel comics | [QR Ads](https://awesomenanobanana3.com/qr-code?ref=github) · [Infographic](https://awesomenanobanana3.com/infographic?ref=github) · [Comics](https://awesomenanobanana3.com/comic-generator?ref=github) |
+| 07 | **2D Game Sprite Sheets & Pixel Rigs** | 3×3 / 4×1 transparent animation strips & skeleton-rig-to-pixel workflows for Godot / Unity | [Sprite Studio](https://awesomenanobanana3.com/sprite-studio?ref=github) · [Sprite Sheet](https://awesomenanobanana3.com/sprite-sheet?ref=github) |
+| 08 | **360° Worlds, Visual Perception & 4K Infographics** | 360° panoramas with Depth/Normal maps, scannable QR posters & blog-to-4K infographics | [360° World](https://awesomenanobanana3.com/360-world?ref=github) · [QR Ads](https://awesomenanobanana3.com/qr-code?ref=github) · [Infographic](https://awesomenanobanana3.com/infographic?ref=github) |
 
 ## 🎯 상업 워크플로우별 탐색
 
 | Commercial Scene | Verified Cases | Best For | Launch |
 | :--- | :---: | :--- | :--- |
-| 🔥 [**New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)**](#new-in-v3) | **21** | Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG. | [Browse Cases](#new-in-v3) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=new-in-v3) |
+| 🔥 [**New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)**](#new-in-v3) | **27** | Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG. | [Browse Cases](#new-in-v3) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=new-in-v3) |
 | 🛍️ [**E-commerce & Product Design**](#ecommerce) | **7** | Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes. | [Browse Cases](#ecommerce) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=ecommerce) |
 | 👤 [**Character & Identity Consistency**](#character-consistency) | **5** | Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers. | [Browse Cases](#character-consistency) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=character-consistency) |
 | 🎨 [**3D Figurines, Isometric & Stickers**](#3d-stickers) | **4** | Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing. | [Browse Cases](#3d-stickers) · [Open Studio →](https://awesomenanobanana3.com/generate?ref=github&cat=3d-stickers) |
@@ -95,7 +95,22 @@
 | Option | Best For | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **Google AI Studio / Vertex AI (Official)** | Developers with GCP accounts | Official API & developer console; requires API key & quota setup | [aistudio.google.com](https://aistudio.google.com/) |
-| **Awesome Nano Banana 3 Playground** | Designers & creators (zero setup) | No API key needed, 1-click remix for every case in this repo, 8K & transparent PNG workflows | [Generate](https://awesomenanobanana3.com/generate?ref=github) · [Edit](https://awesomenanobanana3.com/edit?ref=github) · [8K Studio](https://awesomenanobanana3.com/8k?ref=github) · [Transparent PNG](https://awesomenanobanana3.com/transparent-png?ref=github) |
+| **Awesome Nano Banana 3 Playground** | Designers & creators (zero setup) | No API key needed, 1-click remix for every case in this repo, Live2D, SVG, 360° Worlds, 8K & transparent PNG | [Live2D](https://awesomenanobanana3.com/live2d-studio?ref=github) · [SVG](https://awesomenanobanana3.com/svg-studio?ref=github) · [Sprite](https://awesomenanobanana3.com/sprite-studio?ref=github) · [360°](https://awesomenanobanana3.com/360-world?ref=github) · [8K](https://awesomenanobanana3.com/8k?ref=github) |
+
+## 🧩 Open-Source Ecosystem & Interactive Studios
+
+| Project / Tool | Category | Highlights | Link |
+| :--- | :--- | :--- | :--- |
+| **Live2D Avatar Studio** | Interactive Studio | Single portrait → 2-phase anchored 6-layer RGBA split, 60fps preview & layered `.PSD` export | [awesomenanobanana3.com/live2d-studio](https://awesomenanobanana3.com/live2d-studio?ref=github) |
+| **Live SVG Studio** | Interactive Studio | Hybrid editable posters & pure vector SVGs ready for Figma / Illustrator | [awesomenanobanana3.com/svg-studio](https://awesomenanobanana3.com/svg-studio?ref=github) |
+| **OpenBananaFlow** | Layer Editor | Interactive layer decomposition, drag/rotate/font editing & `.PSD` export | [awesomenanobanana3.com/OpenBananaFlow/](https://awesomenanobanana3.com/OpenBananaFlow/?ref=github) |
+| **360° World Studio** | Interactive Studio | Text → 360° equirectangular WebGL sphere + Relit, Depth & Normal maps + HTML export | [awesomenanobanana3.com/360-world](https://awesomenanobanana3.com/360-world?ref=github) |
+| **banana3-25d-parallax** (`@maobao_ai`) | Open-Source Skill | Single image → RGBA layers + depth map → 60fps zero-flicker 2.5D parallax video | [github.com/maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) |
+| **koma-rig** (`@makeryinc` pick) | Open-Source Live2D | Open-source Live2D auto-rigging powered by NB3 transparent layers | [github.com/haskaomni/koma-rig](https://github.com/haskaomni/koma-rig) |
+| **ai-studio-skill** (`@lucass0x`) | Open-Source Skill | NB3 + Claude web design workflow replacing Figma/Webflow mockups | [github.com/scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) |
+| **TerraBanana / Tidal Marsh** (`@gokayfem`) | WebGL Demo | Sketch → NB3 depth + normal maps → interactive browser 3D terrain | [gokayfem.github.io/tidal-marsh](https://gokayfem.github.io/tidal-marsh/) |
+| **Google Flow SVG & Layer Tools** (`@FlowbyGoogle`) | Official Tool | Official Google Flow SVG Editor & Image/Layer Extraction tools | [x.com/FlowbyGoogle](https://x.com/FlowbyGoogle/status/2131146909243031880) |
+| **ComfyUI Nano Banana 3 Nodes** | Community Nodes | Native alpha transparency, 1K–8K presets & up to 14 reference images | [comfy.org](https://www.comfy.org/) |
 
 ## 🆚 3종 모델 동일 프롬프트 벤치마크 (NB 2.1 vs NB 3 vs GPT Image 2.6)
 
@@ -111,7 +126,7 @@
 
 ## 📚 목차
 
-- 🔥 [New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)](#new-in-v3) (21)
+- 🔥 [New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG)](#new-in-v3) (27)
 - 🛍️ [E-commerce & Product Design](#ecommerce) (7)
 - 👤 [Character & Identity Consistency](#character-consistency) (5)
 - 🎨 [3D Figurines, Isometric & Stickers](#3d-stickers) (4)
@@ -568,12 +583,138 @@ Seamless 360-degree equirectangular VR panorama (2:1 spherical projection, horiz
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/sphere-360-interactive-world?ref=github&case=sphere-360-interactive-world) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/sphere-360-interactive-world?ref=github&case=sphere-360-interactive-world&action=hd)
 
+### 22. Single Portrait to 6-Layer Coordinate-Locked Live2D .PSD Rig (via @makeryinc)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `live2d` `transparent-png` `layer-splitting` `psd` `x-curated` | **Author**: [makery, inc. (@makeryinc)](https://x.com/makeryinc) | **Source**: [Original Post](https://x.com/makeryinc/status/2130937311437484291)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-live2d-two-phase-rig.webp" alt="Single Portrait to 6-Layer Coordinate-Locked Live2D .PSD Rig (via @makeryinc) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Two-phase anchored Live2D pipeline: Phase 1 extracts Back Hair, Torso, clean Head Base (front bangs removed, scalp/hairline preserved), and Front Bangs on native 4-channel transparent RGBA. Phase 2 edits Wink/Blink and Talking Mouth in-place from the Head Base so facial scale stays locked within 1px.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-live2d-two-phase-anchored-rig?ref=github&case=x-live2d-two-phase-anchored-rig) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-live2d-two-phase-anchored-rig?ref=github&case=x-live2d-two-phase-anchored-rig&action=hd)
+
+### 23. Live Editable SVG (svg_layering) & Figma Poster Workflow (via @fofrAI & @FlowbyGoogle)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `svg` `editable-text` `figma` `new-in-v3` `x-curated` | **Author**: [fofr (@fofrAI)](https://x.com/fofrAI) | **Source**: [Original Post](https://x.com/fofrAI/status/2131035955192820028)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-svg-live-editable-studio.webp" alt="Live Editable SVG (svg_layering) &amp; Figma Poster Workflow (via @fofrAI &amp; @FlowbyGoogle) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Minimalist Swiss modernist launch poster background in deep obsidian #111318 with glowing neon banana-yellow #FFE629 architectural centerpiece, generous clean negative space for live editable <text> SVG headline and subtitle nodes ready for Figma and Illustrator.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-fofrai-live-svg-layering-workflow?ref=github&case=x-fofrai-live-svg-layering-workflow) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-fofrai-live-svg-layering-workflow?ref=github&case=x-fofrai-live-svg-layering-workflow&action=hd)
+
+### 24. Single Image to 60fps Zero-Flicker 2.5D Parallax Video (via @maobao_ai)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `transparent-png` `parallax` `depth-map` `open-source` `x-curated` | **Author**: [猫宝 (@maobao_ai)](https://x.com/maobao_ai) | **Source**: [Original Post](https://x.com/maobao_ai/status/2130814761554288987)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/demolab-parallax-scroll-skill.webp" alt="Single Image to 60fps Zero-Flicker 2.5D Parallax Video (via @maobao_ai) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Split this illustration into 4 native transparent RGBA depth layers (foreground prop, hero character, midground architecture, sky backdrop) plus a metric depth map for smooth 60fps 2.5D camera parallax animation with zero diffusion flicker.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-maobao-25d-parallax-video?ref=github&case=x-maobao-25d-parallax-video) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-maobao-25d-parallax-video?ref=github&case=x-maobao-25d-parallax-video&action=hd)
+
+### 25. Roboflow Visual Perception & Auto-Labeling with NB3 Masks/Depth (via @skalskip92)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `visual-perception` `segmentation` `depth-map` `roboflow` `x-curated` | **Author**: [Piotr Skalski (@skalskip92)](https://x.com/skalskip92) | **Source**: [Original Post](https://x.com/skalskip92/status/2130791771118436749)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/x-skalskip92-segmentation-masks.webp" alt="Roboflow Visual Perception &amp; Auto-Labeling with NB3 Masks/Depth (via @skalskip92) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Generate pixel-accurate instance segmentation masks, metric depth map, and surface normal map for every object in this urban street scene for automated computer-vision dataset labeling.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-skalskip92-roboflow-auto-labeling?ref=github&case=x-skalskip92-roboflow-auto-labeling) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-skalskip92-roboflow-auto-labeling?ref=github&case=x-skalskip92-roboflow-auto-labeling&action=hd)
+
+### 26. Sketch to Interactive Browser 3D Terrain via Depth & Normal Maps (via @gokayfem)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `3d-terrain` `depth-map` `normal-map` `webgl` `x-curated` | **Author**: [gokaygokay (@gokayfem)](https://x.com/gokayfem) | **Source**: [Original Post](https://x.com/gokayfem/status/2131008522548908462)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/sphere-360-interactive-world.webp" alt="Sketch to Interactive Browser 3D Terrain via Depth &amp; Normal Maps (via @gokayfem) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Convert this top-down coastal marsh sketch into a photorealistic aerial albedo texture, aligned 16-bit style height/depth map, and tangent-space surface normal map ready for real-time WebGL 3D terrain displacement.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-gokayfem-3d-terrain-depth-normal?ref=github&case=x-gokayfem-3d-terrain-depth-normal) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-gokayfem-3d-terrain-depth-normal?ref=github&case=x-gokayfem-3d-terrain-depth-normal&action=hd)
+
+### 27. 4000x6000 Full-Act Hamlet Dense Typography Poster (via @emollick)
+
+> **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `typography` `8k` `poster` `dense-text` `x-curated` | **Author**: [Ethan Mollick (@emollick)](https://x.com/emollick) | **Source**: [Original Post](https://x.com/emollick/status/2131131371724959961)
+
+<table>
+  <tr>
+    <th align="center">Output Preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/previews/nb3-poster.webp" alt="4000x6000 Full-Act Hamlet Dense Typography Poster (via @emollick) output" width="520" /></td>
+  </tr>
+</table>
+
+**Prompt (Copy & Paste):**
+
+```text
+Design an ultra-high-resolution 4000x6000 archival theatrical poster setting the complete text of Hamlet Act I in crisp, legible multi-column serif typography with classical gold-foil border ornaments on deep charcoal archival paper, zero garbled glyphs.
+```
+
+⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-emollick-hamlet-4000x6000-poster?ref=github&case=x-emollick-hamlet-4000x6000-poster) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-emollick-hamlet-4000x6000-poster?ref=github&case=x-emollick-hamlet-4000x6000-poster&action=hd)
+
 <a id="ecommerce"></a>
 ## 🛍️ E-commerce & Product Design
 
 Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 
-### 22. 8K Luxury Chronograph Watch Macro Studio Shot
+### 28. 8K Luxury Chronograph Watch Macro Studio Shot
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `8k` `ecommerce` `macro` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -594,7 +735,7 @@ Transform the uploaded watch photo into an ultra-detailed 8K commercial macro st
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/8k-luxury-watch-macro?ref=github&case=8k-luxury-watch-macro) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/8k-luxury-watch-macro?ref=github&case=8k-luxury-watch-macro&action=hd)
 
-### 23. Curved 3D Aluminum Can Packaging Wrap with Exact HEX Colors (via @khulandav / Google Cloud)
+### 29. Curved 3D Aluminum Can Packaging Wrap with Exact HEX Colors (via @khulandav / Google Cloud)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `ecommerce` `packaging` `hex-brand` `x-curated` | **Author**: [Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) | **Source**: [Original Post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#brand-control)
 
@@ -615,7 +756,7 @@ Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-khulandav-hex-packaging-wrap?ref=github&case=x-khulandav-hex-packaging-wrap&action=hd)
 
-### 24. Scannable QR Code Embedded in London Underground Ad (via @fofrAI)
+### 30. Scannable QR Code Embedded in London Underground Ad (via @fofrAI)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `qr-code` `advertising` `ecommerce` `x-curated` | **Author**: [fofr (@fofrAI)](https://x.com/fofrAI) | **Source**: [Original Post](https://x.com/fofrAI/status/2130366047903740068)
 
@@ -636,7 +777,7 @@ generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano B
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&case=x-fofrai-qr-underground-ad) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-fofrai-qr-underground-ad?ref=github&case=x-fofrai-qr-underground-ad&action=hd)
 
-### 25. Dynamic [BRAND NAME] Luxury Collector's Authenticity Card Mockup
+### 31. Dynamic [BRAND NAME] Luxury Collector's Authenticity Card Mockup
 
 > **Model**: Nano Banana 3 | **Tags**: `branding` `mockup` `ecommerce` `luxury` `x-curated` | **Author**: [AmirMušić (@AmirMushich)](https://x.com/AmirMushich) | **Source**: [Original Post](https://x.com/AmirMushich/status/2130392121224081425)
 
@@ -669,7 +810,7 @@ Camera & Composition: Shot straight overhead on a medium-format camera with a 10
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&case=x-amirmushich-branding-mockup) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-amirmushich-branding-mockup?ref=github&case=x-amirmushich-branding-mockup&action=hd)
 
-### 26. Editable Multi-Layer Brand Mockup Workflow
+### 32. Editable Multi-Layer Brand Mockup Workflow
 
 > **Model**: Nano Banana 3 | **Tags**: `mockup` `branding` `ecommerce` `layer-splitting` `psd` | **Author**: [Rahul Singh Bhadoriya (@rahulbhadoriiya)](https://x.com/rahulbhadoriiya) | **Source**: [Original Post](https://x.com/rahulbhadoriiya/status/2130613896532693250)
 
@@ -702,7 +843,7 @@ Reference by @wannathis3d They have amazing mokcup
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/editable-layered-brand-mockups?ref=github&case=editable-layered-brand-mockups) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/editable-layered-brand-mockups?ref=github&case=editable-layered-brand-mockups&action=hd)
 
-### 27. Cylindrical Can Curvature & Label Wrapping Precision
+### 33. Cylindrical Can Curvature & Label Wrapping Precision
 
 > **Model**: Nano Banana 3 | **Tags**: `ecommerce` `packaging` `curvature` `editing` `precision` | **Author**: [Intelligence (DesignArena) (@Intelligence_ai)](https://x.com/Intelligence_ai) | **Source**: [Original Post](https://x.com/Intelligence_ai/status/2130405887844164092)
 
@@ -731,7 +872,7 @@ Congrats to the @GoogleDeepMind team on the launch!
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/cylindrical-can-curvature-editing?ref=github&case=cylindrical-can-curvature-editing) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/cylindrical-can-curvature-editing?ref=github&case=cylindrical-can-curvature-editing&action=hd)
 
-### 28. 8K Brand Identity Grid System (10-Slide Commercial Branding Showcase)
+### 34. 8K Brand Identity Grid System (10-Slide Commercial Branding Showcase)
 
 > **Model**: Nano Banana 3 | **Tags**: `8k` `brand-identity` `grid` `packaging` `typography` `commercial` `design` | **Author**: [Amira Zairi (@azed_ai)](https://x.com/azed_ai) | **Source**: [Original Post](https://x.com/azed_ai/status/2130711561324945765)
 
@@ -757,7 +898,7 @@ Nano Banana 3 prompt share: Create a brand identity grid in 8K (see full thread 
 
 Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 
-### 29. Consistent Character 3-View Turnaround Sheet
+### 35. Consistent Character 3-View Turnaround Sheet
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `consistency` `character-design` `turnaround` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -780,7 +921,7 @@ Create a clean professional character design turnaround sheet based on the refer
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet?ref=github&case=consistent-character-3-view-sheet) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/consistent-character-3-view-sheet?ref=github&case=consistent-character-3-view-sheet&action=hd)
 
-### 30. Early-Access 8K Fidelity, Consistent Characters & Style Reuse Showcase (via @IamEmily2050)
+### 36. Early-Access 8K Fidelity, Consistent Characters & Style Reuse Showcase (via @IamEmily2050)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `8k` `consistency` `style-reuse` `x-curated` | **Author**: [Emily (@IamEmily2050)](https://x.com/IamEmily2050) | **Source**: [Original Post](https://x.com/IamEmily2050/status/2130351856237031701)
 
@@ -801,7 +942,7 @@ Editorial portrait and style-consistent 8K study showcasing zero color shift, fi
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-iamemily2050-early-access-showcase?ref=github&case=x-iamemily2050-early-access-showcase) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-iamemily2050-early-access-showcase?ref=github&case=x-iamemily2050-early-access-showcase&action=hd)
 
-### 31. Self-Recursive Disposable Camera Vinyl Store Photo (via @fofrAI)
+### 37. Self-Recursive Disposable Camera Vinyl Store Photo (via @fofrAI)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `recursive` `film-photo` `consistency` `x-curated` | **Author**: [fofr (@fofrAI)](https://x.com/fofrAI) | **Source**: [Original Post](https://x.com/fofrAI/status/2130355228239122825)
 
@@ -822,7 +963,7 @@ make a self-recursive disposable camera photo of a woman at a thrift store pulli
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-fofrai-self-recursive-vinyl-photo?ref=github&case=x-fofrai-self-recursive-vinyl-photo) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-fofrai-self-recursive-vinyl-photo?ref=github&case=x-fofrai-self-recursive-vinyl-photo&action=hd)
 
-### 32. Editorial New Year Photoshoot Directed in Figma Weave (via @gizakdag)
+### 38. Editorial New Year Photoshoot Directed in Figma Weave (via @gizakdag)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `photoshoot` `editorial` `figma-weave` `consistency` `x-curated` | **Author**: [Gizem Akdag (@gizakdag)](https://x.com/gizakdag) | **Source**: [Original Post](https://x.com/gizakdag/status/2130371543054049599)
 
@@ -843,7 +984,7 @@ Direct a complete editorial New Year fashion photoshoot using Gemini Nano Banana
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-gizakdag-new-year-photoshoot?ref=github&case=x-gizakdag-new-year-photoshoot) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-gizakdag-new-year-photoshoot?ref=github&case=x-gizakdag-new-year-photoshoot&action=hd)
 
-### 33. 47-Part Pixel-Aligned Live2D Character Rig Decomposition
+### 39. 47-Part Pixel-Aligned Live2D Character Rig Decomposition
 
 > **Model**: Nano Banana 3 | **Tags**: `live2d` `layer-splitting` `vtuber` `transparent-png` `character-consistency` | **Author**: [misakagogogo (@misakagogogo)](https://x.com/misakagogogo) | **Source**: [Original Post](https://x.com/misakagogogo/status/2130546112713179347)
 
@@ -869,7 +1010,7 @@ Nano Banana 3 just changed Live2D creation forever. 🍌✨From a single charact
 
 Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
 
-### 34. 3D Blind-Box Collectible Figurine on Desk
+### 40. 3D Blind-Box Collectible Figurine on Desk
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `3d` `figurine` `blind-box` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -892,7 +1033,7 @@ Turn the subject from the reference photo into a cute chibi vinyl blind-box coll
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/3d-blind-box-cyberpunk-figurine?ref=github&case=3d-blind-box-cyberpunk-figurine&action=hd)
 
-### 35. Die-Cut Matte Vinyl Sticker on Native Transparent PNG with Exact HEX (via @khulandav / Google Cloud)
+### 41. Die-Cut Matte Vinyl Sticker on Native Transparent PNG with Exact HEX (via @khulandav / Google Cloud)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `transparent-png` `stickers` `hex-brand` `x-curated` | **Author**: [Khulan Davaajav (Google Cloud, via @fofrAI) (@khulandav)](https://x.com/khulandav) | **Source**: [Original Post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts)
 
@@ -913,7 +1054,7 @@ Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in e
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-khulandav-transparent-sticker-cutout?ref=github&case=x-khulandav-transparent-sticker-cutout&action=hd)
 
-### 36. Notes & Ideas to Multi-Panel Comic Strips (via @Gemini_Notebook)
+### 42. Notes & Ideas to Multi-Panel Comic Strips (via @Gemini_Notebook)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `comics` `storyboard` `consistency` `x-curated` | **Author**: [Gemini Notebook (@Gemini_Notebook)](https://x.com/Gemini_Notebook) | **Source**: [Original Post](https://x.com/Gemini_Notebook/status/2130352308068524537)
 
@@ -934,7 +1075,7 @@ Turn these notes into a clean 4-panel (2x2) multi-panel comic strip with crisp w
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-gemini-notebook-multi-panel-comics?ref=github&case=x-gemini-notebook-multi-panel-comics) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-gemini-notebook-multi-panel-comics?ref=github&case=x-gemini-notebook-multi-panel-comics&action=hd)
 
-### 37. 4-View Character Turnaround to Tripo 3.5 3D Model
+### 43. 4-View Character Turnaround to Tripo 3.5 3D Model
 
 > **Model**: Nano Banana 3 | **Tags**: `3d` `turnaround` `character-consistency` `tripo` `multiview` | **Author**: [Lovis Odin (@OdinLovis)](https://x.com/OdinLovis) | **Source**: [Original Post](https://x.com/OdinLovis/status/2130424945025106326)
 
@@ -965,7 +1106,7 @@ Tripo 3.5 multiview: https://fal.ai/models/tripo3d/h3.5/multiview-to-3d
 
 Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
 
-### 38. 4-Layer Poster Decomposition & Multi-Layer Stack Workflow (via @ghumare64)
+### 44. 4-Layer Poster Decomposition & Multi-Layer Stack Workflow (via @ghumare64)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `layer-splitting` `poster` `workflow` `x-curated` | **Author**: [Rohit Ghumare (@ghumare64)](https://x.com/ghumare64) | **Source**: [Original Post](https://x.com/ghumare64/status/2130379021024116909)
 
@@ -986,7 +1127,7 @@ Isometric 3D exploded layer-stack visualization showing a modern Swiss design po
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-ghumare-4-layer-poster-decomposition?ref=github&case=x-ghumare-4-layer-poster-decomposition&action=hd)
 
-### 39. Precision Golden Hour Relighting & Wardrobe Swap
+### 45. Precision Golden Hour Relighting & Wardrobe Swap
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `editing` `relighting` `portrait` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -1009,7 +1150,7 @@ Keep the person's exact face, expression, hair, and pose unchanged. Relight the 
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/precision-golden-hour-relighting?ref=github&case=precision-golden-hour-relighting) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/precision-golden-hour-relighting?ref=github&case=precision-golden-hour-relighting&action=hd)
 
-### 40. Unusual Modern Glossy Photography Book Page with Printed Caption (via @fofrAI)
+### 46. Unusual Modern Glossy Photography Book Page with Printed Caption (via @fofrAI)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `editorial` `photography` `print` `x-curated` | **Author**: [fofr (@fofrAI)](https://x.com/fofrAI) | **Source**: [Original Post](https://x.com/fofrAI/status/2130381776535347616)
 
@@ -1030,7 +1171,7 @@ Consider the most unusual modern photography books, show me a photo page from on
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-fofrai-modern-photography-book?ref=github&case=x-fofrai-modern-photography-book) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-fofrai-modern-photography-book?ref=github&case=x-fofrai-modern-photography-book&action=hd)
 
-### 41. Design-File Precision Editing: Snow Background & Crimson Outfit Swap
+### 47. Design-File Precision Editing: Snow Background & Crimson Outfit Swap
 
 > **Model**: Nano Banana 3 | **Tags**: `editing` `background-swap` `outfit-recolor` `8k` `character-consistency` | **Author**: [SZOU☆チャンネル | ISC | TRONglobalfriends (@szounft)](https://x.com/szounft) | **Source**: [Original Post](https://x.com/szounft/status/2130598577382871413)
 
@@ -1068,7 +1209,7 @@ https://sousaku.ai/signin?share_code=QPDYDA
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/design-file-precision-christmas-edit?ref=github&case=design-file-precision-christmas-edit) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/design-file-precision-christmas-edit?ref=github&case=design-file-precision-christmas-edit&action=hd)
 
-### 42. Audio Editing via FFT Spectrogram Image (Denoise, Birdsong & Inpainting)
+### 48. Audio Editing via FFT Spectrogram Image (Denoise, Birdsong & Inpainting)
 
 > **Model**: Nano Banana 3 | **Tags**: `audio` `spectrogram` `fft` `editing` `inpainting` `denoise` `creative-lab` | **Author**: [Rikard Lindström (@rikard_io)](https://x.com/rikard_io) | **Source**: [Original Post](https://x.com/rikard_io/status/2130413584966365362)
 
@@ -1094,7 +1235,7 @@ Can you use Nano Banana 3 to edit audio? Yes! Should you? Probably not. Still pr
 
 Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-### 43. Dense Multilingual Typography Poster Benchmark
+### 49. Dense Multilingual Typography Poster Benchmark
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `typography` `poster` | **Author**: [Awesome Nano Banana 3](https://awesomenanobanana3.com)
 
@@ -1115,7 +1256,7 @@ A Swiss modernist exhibition poster in 3:4 aspect ratio on textured off-white pa
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/typography-poster-v3-vs-v21?ref=github&case=typography-poster-v3-vs-v21&action=hd)
 
-### 44. Multi-Image Edit Arena #2 & 3D Imaging #1 Benchmark (via @arena)
+### 50. Multi-Image Edit Arena #2 & 3D Imaging #1 Benchmark (via @arena)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `multi-image-edit` `3d` `x-curated` | **Author**: [Arena.ai (@arena)](https://x.com/arena) | **Source**: [Original Post](https://x.com/arena/status/2130431738749055058)
 
@@ -1136,7 +1277,7 @@ Multi-Image Edit Arena benchmark evaluation: Gemini Nano Banana 3 achieves #2 ov
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-arena-multi-image-edit-leaderboard?ref=github&case=x-arena-multi-image-edit-leaderboard&action=hd)
 
-### 45. Segmentation Mask VLM Benchmark: 71.3% Mask F1@50 at $0.12/Image (via @skalskip92)
+### 51. Segmentation Mask VLM Benchmark: 71.3% Mask F1@50 at $0.12/Image (via @skalskip92)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `benchmark` `segmentation` `vlm` `x-curated` | **Author**: [Piotr Skalski (SkalskiP) (@skalskip92)](https://x.com/skalskip92) | **Source**: [Original Post](https://x.com/skalskip92/status/2130449930921844847)
 
@@ -1157,7 +1298,7 @@ Generate an exact pixel-aligned instance segmentation mask for the uploaded imag
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-skalskip92-segmentation-masks?ref=github&case=x-skalskip92-segmentation-masks&action=hd)
 
-### 46. Candid iPhone Flash Nightlife Realism: NB3 vs GPT-Image-2.5 (via @katedeyneka)
+### 52. Candid iPhone Flash Nightlife Realism: NB3 vs GPT-Image-2.5 (via @katedeyneka)
 
 > **Model**: Nano Banana 3 (gemini-nano-banana-3) | **Tags**: `realism` `iphone-flash` `benchmark` `json-prompt` `x-curated` | **Author**: [Kate Deyneka (@katedeyneka)](https://x.com/katedeyneka) | **Source**: [Original Post](https://x.com/katedeyneka/status/2130373826408226819)
 
@@ -1180,7 +1321,7 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-katedeyneka-candid-iphone-flash-realism?ref=github&case=x-katedeyneka-candid-iphone-flash-realism&action=hd)
 
-### 47. 9-Scene Head-to-Head Benchmark: Nano Banana 3 vs GPT Image 2.6 (Thinking High)
+### 53. 9-Scene Head-to-Head Benchmark: Nano Banana 3 vs GPT Image 2.6 (Thinking High)
 
 > **Model**: Nano Banana 3 vs GPT Image 2.6 | **Tags**: `benchmark` `gpt-image-2.6` `photorealism` `physics` `portraits` | **Author**: [Zondark (@ZondarkAI)](https://x.com/ZondarkAI) | **Source**: [Original Post](https://x.com/ZondarkAI/status/2130381504899666001)
 
@@ -1201,7 +1342,7 @@ A real candid photo a friend took on an iPhone at dinner. Seated right next to h
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/x-zondarkai-nb3-vs-gpt26-9scene-benchmark?ref=github&case=x-zondarkai-nb3-vs-gpt26-9scene-benchmark&action=hd)
 
-### 48. Artificial Analysis Text-to-Image Leaderboard Debut (#4)
+### 54. Artificial Analysis Text-to-Image Leaderboard Debut (#4)
 
 > **Model**: Nano Banana 3 | **Tags**: `benchmark` `leaderboard` `artificial-analysis` `evaluation` | **Author**: [Artificial Analysis (@ArtificialAnlys)](https://x.com/ArtificialAnlys) | **Source**: [Original Post](https://x.com/ArtificialAnlys/status/2130782301030424605)
 
@@ -1234,7 +1375,7 @@ See below for our analysis and example outputs from Nano Banana 3 in the Artific
 
 ⚡ [1-Click Remix this prompt online](https://awesomenanobanana3.com/remix/artificial-analysis-t2i-leaderboard?ref=github&case=artificial-analysis-t2i-leaderboard) &nbsp;|&nbsp; 🔍 [View full 8K original / Transparent PNG](https://awesomenanobanana3.com/remix/artificial-analysis-t2i-leaderboard?ref=github&case=artificial-analysis-t2i-leaderboard&action=hd)
 
-### 49. Nano Banana 3 vs GPT Image 2.6 Same-Prompt Style Split
+### 55. Nano Banana 3 vs GPT Image 2.6 Same-Prompt Style Split
 
 > **Model**: Nano Banana 3 | **Tags**: `benchmark` `gpt-image-2.6` `comparison` `style` | **Author**: [Lumina (@LuminaBench)](https://x.com/LuminaBench) | **Source**: [Original Post](https://x.com/LuminaBench/status/2130346171570814993)
 

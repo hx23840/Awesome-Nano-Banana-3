@@ -3,7 +3,7 @@
     "brand": "Awesome Nano Banana 3",
     "baseUrl": "https://awesomenanobanana3.com",
     "repoSlug": "hx23840/Awesome-Nano-Banana-3",
-    "lastUpdated": "2026-12-10"
+    "lastUpdated": "2026-12-11"
   },
   "categories": [
     {
@@ -1256,6 +1256,156 @@
         "name": "Angel",
         "handle": "@Angaisb_",
         "url": "https://x.com/Angaisb_"
+      }
+    },
+    {
+      "slug": "x-live2d-two-phase-anchored-rig",
+      "category": "new-in-v3",
+      "title_en": "Single Portrait to 6-Layer Coordinate-Locked Live2D .PSD Rig (via @makeryinc)",
+      "title_zh": "单图两阶段锚点拆 6 层零错位 Live2D 虚拟主播 .PSD（源自 @makeryinc 盘点）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "live2d",
+        "transparent-png",
+        "layer-splitting",
+        "psd",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-live2d-two-phase-rig.webp",
+      "prompt": "Two-phase anchored Live2D pipeline: Phase 1 extracts Back Hair, Torso, clean Head Base (front bangs removed, scalp/hairline preserved), and Front Bangs on native 4-channel transparent RGBA. Phase 2 edits Wink/Blink and Talking Mouth in-place from the Head Base so facial scale stays locked within 1px.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/makeryinc/status/2130937311437484291",
+      "author": {
+        "name": "makery, inc.",
+        "handle": "@makeryinc",
+        "url": "https://x.com/makeryinc"
+      }
+    },
+    {
+      "slug": "x-fofrai-live-svg-layering-workflow",
+      "category": "new-in-v3",
+      "title_en": "Live Editable SVG (svg_layering) & Figma Poster Workflow (via @fofrAI & @FlowbyGoogle)",
+      "title_zh": "可编辑活文字 SVG（svg_layering）直导 Figma 海报工作流（源自 @fofrAI & @FlowbyGoogle）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "svg",
+        "editable-text",
+        "figma",
+        "new-in-v3",
+        "x-curated"
+      ],
+      "featured": true,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-svg-live-editable-studio.webp",
+      "prompt": "Minimalist Swiss modernist launch poster background in deep obsidian #111318 with glowing neon banana-yellow #FFE629 architectural centerpiece, generous clean negative space for live editable <text> SVG headline and subtitle nodes ready for Figma and Illustrator.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/fofrAI/status/2131035955192820028",
+      "author": {
+        "name": "fofr",
+        "handle": "@fofrAI",
+        "url": "https://x.com/fofrAI"
+      }
+    },
+    {
+      "slug": "x-maobao-25d-parallax-video",
+      "category": "new-in-v3",
+      "title_en": "Single Image to 60fps Zero-Flicker 2.5D Parallax Video (via @maobao_ai)",
+      "title_zh": "单图转 60fps 零闪烁 2.5D 视差短视频（源自 @maobao_ai 开源 Skill）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "transparent-png",
+        "parallax",
+        "depth-map",
+        "open-source",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/demolab-parallax-scroll-skill.webp",
+      "prompt": "Split this illustration into 4 native transparent RGBA depth layers (foreground prop, hero character, midground architecture, sky backdrop) plus a metric depth map for smooth 60fps 2.5D camera parallax animation with zero diffusion flicker.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/maobao_ai/status/2130814761554288987",
+      "author": {
+        "name": "猫宝",
+        "handle": "@maobao_ai",
+        "url": "https://x.com/maobao_ai"
+      }
+    },
+    {
+      "slug": "x-skalskip92-roboflow-auto-labeling",
+      "category": "new-in-v3",
+      "title_en": "Roboflow Visual Perception & Auto-Labeling with NB3 Masks/Depth (via @skalskip92)",
+      "title_zh": "Roboflow 接入 NB3 实例分割/深度图实现数据集自动标注（源自 @skalskip92）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "visual-perception",
+        "segmentation",
+        "depth-map",
+        "roboflow",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-skalskip92-segmentation-masks.webp",
+      "prompt": "Generate pixel-accurate instance segmentation masks, metric depth map, and surface normal map for every object in this urban street scene for automated computer-vision dataset labeling.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/skalskip92/status/2130791771118436749",
+      "author": {
+        "name": "Piotr Skalski",
+        "handle": "@skalskip92",
+        "url": "https://x.com/skalskip92"
+      }
+    },
+    {
+      "slug": "x-gokayfem-3d-terrain-depth-normal",
+      "category": "new-in-v3",
+      "title_en": "Sketch to Interactive Browser 3D Terrain via Depth & Normal Maps (via @gokayfem)",
+      "title_zh": "草图转 NB3 深度/法线图驱动浏览器交互式 3D 地形（源自 @gokayfem）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "3d-terrain",
+        "depth-map",
+        "normal-map",
+        "webgl",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/sphere-360-interactive-world.webp",
+      "prompt": "Convert this top-down coastal marsh sketch into a photorealistic aerial albedo texture, aligned 16-bit style height/depth map, and tangent-space surface normal map ready for real-time WebGL 3D terrain displacement.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/gokayfem/status/2131008522548908462",
+      "author": {
+        "name": "gokaygokay",
+        "handle": "@gokayfem",
+        "url": "https://x.com/gokayfem"
+      }
+    },
+    {
+      "slug": "x-emollick-hamlet-4000x6000-poster",
+      "category": "new-in-v3",
+      "title_en": "4000x6000 Full-Act Hamlet Dense Typography Poster (via @emollick)",
+      "title_zh": "4000×6000 整幕《哈姆雷特》原文超密排版海报（源自 @emollick）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "typography",
+        "8k",
+        "poster",
+        "dense-text",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/nb3-poster.webp",
+      "prompt": "Design an ultra-high-resolution 4000x6000 archival theatrical poster setting the complete text of Hamlet Act I in crisp, legible multi-column serif typography with classical gold-foil border ornaments on deep charcoal archival paper, zero garbled glyphs.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/emollick/status/2131131371724959961",
+      "author": {
+        "name": "Ethan Mollick",
+        "handle": "@emollick",
+        "url": "https://x.com/emollick"
       }
     }
   ]
