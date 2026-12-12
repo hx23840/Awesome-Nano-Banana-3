@@ -1407,6 +1407,158 @@
         "handle": "@emollick",
         "url": "https://x.com/emollick"
       }
+    },
+    {
+      "slug": "x-ryansael-world360-8k-vr-skill",
+      "category": "new-in-v3",
+      "title_en": "8K 360° VR Multi-Pass World Skill (Day/Night Relit + Depth + Normal + Occlusion Fill, via @RyanSael)",
+      "title_zh": "8K 360° VR 多遍渲染 Skill（白昼/夜间重打光+深度+法线+遮挡填充，Google 官方点名，源自 @RyanSael）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "360-world",
+        "vr",
+        "8k",
+        "depth-map",
+        "normal-map",
+        "skill",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/sphere-360-interactive-world.webp",
+      "prompt": "Generate a synchronized 8K 2:1 equirectangular 360-degree VR world pack from one scene brief: daylight panorama, night relit pass, metric 3D depth map, tangent-space surface normal map, bloom/glow pass, and 8K occlusion infill for true stereoscopic head-parallax VR.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/RyanSael/status/2131299932535509147",
+      "author": {
+        "name": "Ryan Sael",
+        "handle": "@RyanSael",
+        "url": "https://x.com/RyanSael"
+      }
+    },
+    {
+      "slug": "x-kogugamedev-uv-texture-rewrite",
+      "category": "new-in-v3",
+      "title_en": "Direct Unwrapped 3D UV Texture Map Rewriting While Preserving UV Islands (via @koguGameDev)",
+      "title_zh": "直接改写已展开的 3D 模型 UV 贴图且保持 UV 岛坐标不变（源自 @koguGameDev）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "3d-uv",
+        "game-dev",
+        "texture",
+        "precision-edit",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-gracepursuits-granular-controls.webp",
+      "prompt": "Retexture this unwrapped 3D character UV texture atlas into weathered hand-painted medieval armor with brushed brass trim and leather stitching while strictly locking every UV island boundary, seam alignment, and background padding pixel.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/koguGameDev/status/2131315359429136642",
+      "author": {
+        "name": "kogu",
+        "handle": "@koguGameDev",
+        "url": "https://x.com/koguGameDev"
+      }
+    },
+    {
+      "slug": "x-berryxia-179-image-benchmark",
+      "category": "benchmarks",
+      "title_en": "22-Prompt 179-Image Benchmark: NB3 vs GPT Image 2.6 vs Seedream 5.5 (4.3% vs 30.7% 5-Turn Drift, via @berryxia)",
+      "title_zh": "22 题 179 张图横评：NB3 vs GPT Image 2.6 vs Seedream 5.5（5 轮连改漂移 4.3% vs 30.7%，源自 @berryxia）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "benchmark",
+        "multi-turn-edit",
+        "outpaint",
+        "typography",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-zondarkai-nb3-vs-gpt26-benchmark.webp",
+      "prompt": "Across 5 consecutive localized edits on a commercial poster (price swap, lighting tweak, prop addition, 16:9 outpaint, badge update), preserve all unedited typography, product geometry, and background pixels with minimal drift (4.3% vs 30.7% on GPT Image 2.6).",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/berryxia/status/2131373345732018300",
+      "author": {
+        "name": "Berryxia.AI",
+        "handle": "@berryxia",
+        "url": "https://x.com/berryxia"
+      }
+    },
+    {
+      "slug": "x-skalskip-roboflow-instance-seg-guide",
+      "category": "new-in-v3",
+      "title_en": "Roboflow Technical Guide: Decoding NB3 Color-Coded Instance Segmentation Masks (via @skalskip92)",
+      "title_zh": "Roboflow 实战技术博客：解码 NB3 彩色编码实例分割掩码（源自 @skalskip92）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "instance-segmentation",
+        "roboflow",
+        "computer-vision",
+        "masks",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-skalskip92-segmentation-masks.webp",
+      "prompt": "Generate a pixel-aligned color-coded instance segmentation mask for every target object using text, bounding-box, or point prompts, outputting clean flat-color regions ready for automated polygon decoding in Roboflow.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/skalskip92/status/2131426536838361218",
+      "author": {
+        "name": "Piotr Skalski",
+        "handle": "@skalskip92",
+        "url": "https://x.com/skalskip92"
+      }
+    },
+    {
+      "slug": "x-tetumemo-single-photo-threejs-walkable",
+      "category": "new-in-v3",
+      "title_en": "Single NB3 Photo to Walkable Three.js 3D Kabukicho / Kowloon Space (via @tetumemo)",
+      "title_zh": "单张 NB3 静止图直出 Three.js 可行走 3D 歌舞伎町/九龙城空间（源自 @tetumemo）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "threejs",
+        "3d-scene",
+        "depth-map",
+        "walkable",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/sphere-360-interactive-world.webp",
+      "prompt": "Transform a single atmospheric neon alley photograph generated by Nano Banana 3 into depth-displaced layered geometry and real-time walkable Three.js WebGPU 3D space without 3D scanning or manual Blender modeling.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/tetumemo/status/2131661720955609225",
+      "author": {
+        "name": "テツメモ",
+        "handle": "@tetumemo",
+        "url": "https://x.com/tetumemo"
+      }
+    },
+    {
+      "slug": "x-makeryinc-60fps-mesh-physics-loop",
+      "category": "new-in-v3",
+      "title_en": "Single Illustration to 60fps 12s Seamless Live2D-Style Mesh Physics Loop Without Cubism (via @makeryinc)",
+      "title_zh": "单张插画拆件转 PSD + Python/C++ 网格变形与物理运算输出 60fps 无缝循环动画（源自 @makeryinc）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "live2d",
+        "psd",
+        "mesh-physics",
+        "60fps",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-live2d-two-phase-rig.webp",
+      "prompt": "Split a single anime illustration into clean transparent RGBA parts using Nano Banana 3, assemble a layered PSD, and drive real-time mesh deformation, hair sway physics, blinking, and breathing into a 12-second 60fps seamless loop.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/makeryinc/status/2131618364045074517",
+      "author": {
+        "name": "makery, inc.",
+        "handle": "@makeryinc",
+        "url": "https://x.com/makeryinc"
+      }
     }
   ]
 }

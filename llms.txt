@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3
 
-> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 55 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-11.
+> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 61 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-11.
 
 ## Key Facts & DeepMind Benchmarks
 - Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)
@@ -25,7 +25,7 @@
 - [Curated Prompt Library](https://awesomenanobanana3.com/prompts): Browse and 1-click remix all verified prompts
 
 ## Repository Files & Translations
-- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (55 cases)
+- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (61 cases)
 - [3-Way Benchmarks](https://github.com/hx23840/Awesome-Nano-Banana-3/tree/main/benchmarks): Raw outputs & reproducible comparison scripts
 - [English README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README.md)
 - [简体中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh.md)
@@ -37,14 +37,14 @@
 - [Deutsch README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_de-DE.md)
 
 ## Categories
-- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 27 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
+- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 32 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
 - E-commerce & Product Design (`ecommerce`, 7 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 - Character & Identity Consistency (`character-consistency`, 5 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 - 3D Figurines, Isometric & Stickers (`3d-stickers`, 4 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
 - Precision Image Editing (`editing`, 5 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
-- Model Benchmarks (v3 vs v2.1) (`benchmarks`, 7 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
+- Model Benchmarks (v3 vs v2.1) (`benchmarks`, 8 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-## All Verified Cases (55)
+## All Verified Cases (61)
 
 ### 1. 2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)
 - Slug: `x-fofr-transparent-game-sprites` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
@@ -430,3 +430,45 @@
 - Tags: typography, 8k, poster, dense-text, x-curated
 - Remix URL: https://awesomenanobanana3.com/remix/x-emollick-hamlet-4000x6000-poster
 - Prompt: Design an ultra-high-resolution 4000x6000 archival theatrical poster setting the complete text of Hamlet Act I in crisp, legible multi-column serif typography with classical gold-foil border ornaments on deep charcoal archival paper, zero garbled glyphs.
+
+### 56. 8K 360° VR Multi-Pass World Skill (Day/Night Relit + Depth + Normal + Occlusion Fill, via @RyanSael)
+- Slug: `x-ryansael-world360-8k-vr-skill` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @RyanSael | Source: https://x.com/RyanSael/status/2131299932535509147
+- Tags: 360-world, vr, 8k, depth-map, normal-map, skill, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-ryansael-world360-8k-vr-skill
+- Prompt: Generate a synchronized 8K 2:1 equirectangular 360-degree VR world pack from one scene brief: daylight panorama, night relit pass, metric 3D depth map, tangent-space surface normal map, bloom/glow pass, and 8K occlusion infill for true stereoscopic head-parallax VR.
+
+### 57. Direct Unwrapped 3D UV Texture Map Rewriting While Preserving UV Islands (via @koguGameDev)
+- Slug: `x-kogugamedev-uv-texture-rewrite` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @koguGameDev | Source: https://x.com/koguGameDev/status/2131315359429136642
+- Tags: 3d-uv, game-dev, texture, precision-edit, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-kogugamedev-uv-texture-rewrite
+- Prompt: Retexture this unwrapped 3D character UV texture atlas into weathered hand-painted medieval armor with brushed brass trim and leather stitching while strictly locking every UV island boundary, seam alignment, and background padding pixel.
+
+### 58. 22-Prompt 179-Image Benchmark: NB3 vs GPT Image 2.6 vs Seedream 5.5 (4.3% vs 30.7% 5-Turn Drift, via @berryxia)
+- Slug: `x-berryxia-179-image-benchmark` | Category: `benchmarks` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @berryxia | Source: https://x.com/berryxia/status/2131373345732018300
+- Tags: benchmark, multi-turn-edit, outpaint, typography, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-berryxia-179-image-benchmark
+- Prompt: Across 5 consecutive localized edits on a commercial poster (price swap, lighting tweak, prop addition, 16:9 outpaint, badge update), preserve all unedited typography, product geometry, and background pixels with minimal drift (4.3% vs 30.7% on GPT Image 2.6).
+
+### 59. Roboflow Technical Guide: Decoding NB3 Color-Coded Instance Segmentation Masks (via @skalskip92)
+- Slug: `x-skalskip-roboflow-instance-seg-guide` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @skalskip92 | Source: https://x.com/skalskip92/status/2131426536838361218
+- Tags: instance-segmentation, roboflow, computer-vision, masks, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-skalskip-roboflow-instance-seg-guide
+- Prompt: Generate a pixel-aligned color-coded instance segmentation mask for every target object using text, bounding-box, or point prompts, outputting clean flat-color regions ready for automated polygon decoding in Roboflow.
+
+### 60. Single NB3 Photo to Walkable Three.js 3D Kabukicho / Kowloon Space (via @tetumemo)
+- Slug: `x-tetumemo-single-photo-threejs-walkable` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @tetumemo | Source: https://x.com/tetumemo/status/2131661720955609225
+- Tags: threejs, 3d-scene, depth-map, walkable, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-tetumemo-single-photo-threejs-walkable
+- Prompt: Transform a single atmospheric neon alley photograph generated by Nano Banana 3 into depth-displaced layered geometry and real-time walkable Three.js WebGPU 3D space without 3D scanning or manual Blender modeling.
+
+### 61. Single Illustration to 60fps 12s Seamless Live2D-Style Mesh Physics Loop Without Cubism (via @makeryinc)
+- Slug: `x-makeryinc-60fps-mesh-physics-loop` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @makeryinc | Source: https://x.com/makeryinc/status/2131618364045074517
+- Tags: live2d, psd, mesh-physics, 60fps, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-makeryinc-60fps-mesh-physics-loop
+- Prompt: Split a single anime illustration into clean transparent RGBA parts using Nano Banana 3, assemble a layered PSD, and drive real-time mesh deformation, hair sway physics, blinking, and breathing into a 12-second 60fps seamless loop.
