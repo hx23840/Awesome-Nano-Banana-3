@@ -1559,6 +1559,106 @@
         "handle": "@makeryinc",
         "url": "https://x.com/makeryinc"
       }
+    },
+    {
+      "slug": "x-lnkiai-vtuber-cubism-agent-kit",
+      "category": "new-in-v3",
+      "title_en": "Single Illustration to VTuber Model: NB3 Part Splitting + AI Agent Automating Live2D Cubism (via @lnkiai)",
+      "title_zh": "单图直出 VTuber 模型：NB3 部件拆分 + AI Agent 自动操作 Live2D Cubism（源自 @lnkiai）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "live2d",
+        "vtuber",
+        "cubism",
+        "agent",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-live2d-two-phase-rig.webp",
+      "prompt": "Split a single front-facing anime VTuber illustration into clean coordinate-locked transparent RGBA parts (back hair, torso, head base, eyes, mouth, front bangs) ready for automated Live2D Cubism Editor rigging.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/lnkiai/status/2132045621020533192",
+      "author": {
+        "name": "いのり",
+        "handle": "@lnkiai",
+        "url": "https://x.com/lnkiai"
+      }
+    },
+    {
+      "slug": "x-stefan3dai-unity-foliage-plugin",
+      "category": "new-in-v3",
+      "title_en": "Single Photo to Paintable Unity Game Foliage Plugin via GPT-6.3 Astra + NB3 + Meshy (via @Stefan_3D_AI)",
+      "title_zh": "单张照片直出可绘制 Unity 游戏植被插件：GPT-6.3 Astra + NB3 + Meshy（源自 @Stefan_3D_AI）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "unity",
+        "game-dev",
+        "3d-foliage",
+        "transparent-png",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/nb3-3d-figurine.webp",
+      "prompt": "Extract clean, shadow-free, native transparent RGBA botanical foliage cards and matching PBR diffuse textures from a single real-world plant photo for direct Unity terrain brush import.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/Stefan_3D_AI/status/2132073866931712415",
+      "author": {
+        "name": "Stefan 3D AI",
+        "handle": "@Stefan_3D_AI",
+        "url": "https://x.com/Stefan_3D_AI"
+      }
+    },
+    {
+      "slug": "x-dereknee-17-mountain-playable-flight",
+      "category": "new-in-v3",
+      "title_en": "Zero Video Diffusion: 17 NB3 Mountain Views Rendered Into 30s Flight Video & Playable 3D Game (via @tetumemo / @DerekNee)",
+      "title_zh": "零视频扩散模型：NB3 绘 17 张山景图 + 代码渲染 30 秒高空飞行视频与可玩 3D 游戏（源自 @tetumemo / @DerekNee）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "3d-scene",
+        "playable-game",
+        "multi-view",
+        "webgl",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/sphere-360-interactive-world.webp",
+      "prompt": "Generate 17 consistent atmospheric alpine mountain ridge views with matching sunlight direction, fog density, and snowline geometry for code-driven 3D camera flight and playable WebGL terrain.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/tetumemo/status/2131554667679371646",
+      "author": {
+        "name": "テツメモ / Derek Nee",
+        "handle": "@tetumemo",
+        "url": "https://x.com/tetumemo"
+      }
+    },
+    {
+      "slug": "x-justsharon7-json-split-memory-poster",
+      "category": "new-in-v3",
+      "title_en": "Structured JSON Prompt: 3:4 Photo + Hand-Drawn Cartoon Split-Screen Memory Poster (via @Just_sharon7)",
+      "title_zh": "结构化 JSON 提示词：3:4 真实照片 + 手绘卡通分屏回忆海报（源自 @Just_sharon7）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "json-prompt",
+        "poster",
+        "split-screen",
+        "illustration",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/nb3-poster.webp",
+      "prompt": "Using a structured 3:4 vertical split-screen poster layout, place the original candid memory photograph on the top half and a warm minimalist hand-drawn cartoon reinterpretation of the exact same pose and moment on the bottom half, framed with clean archival typography.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/Just_sharon7/status/2132088972541145300",
+      "author": {
+        "name": "Sharon Riley",
+        "handle": "@Just_sharon7",
+        "url": "https://x.com/Just_sharon7"
+      }
     }
   ]
 }
