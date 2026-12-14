@@ -1659,6 +1659,131 @@
         "handle": "@Just_sharon7",
         "url": "https://x.com/Just_sharon7"
       }
+    },
+    {
+      "slug": "x-youart-3x3-gaze-grid-cursor-follow",
+      "category": "new-in-v3",
+      "title_en": "Single 3x3 Head-Turn Gaze Grid to Live Cursor-Following Interactive Avatar (via @YouArtStudio)",
+      "title_zh": "单张 3×3 九宫格转头图直出鼠标跟随互动头像（源自 @YouArtStudio）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "live2d",
+        "3x3-grid",
+        "cursor-follow",
+        "interactive",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-live2d-two-phase-rig.webp",
+      "prompt": "Generate a seamless 3x3 grid of 9 head-turn and gaze directions (up-left, up, up-right, left, center, right, down-left, down, down-right) of the same character with identical outfit, lighting, and scale and zero borders so a browser canvas can swap cells as the cursor moves.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/YouArtStudio/status/2132295281358036997",
+      "author": {
+        "name": "YouArt",
+        "handle": "@YouArtStudio",
+        "url": "https://x.com/YouArtStudio"
+      }
+    },
+    {
+      "slug": "x-cayden-2d-pixel-sprite-skill",
+      "category": "new-in-v3",
+      "title_en": "Open-Source 2D Pixel RPG Character Skill: 12 Master Templates + CC0 8-Dir/4-Dir Bases (via @Cayden970207)",
+      "title_zh": "开源 Nano Banana 3 纯 2D 像素角色 Skill：12 套母版 + CC0 八向/四向白模（源自 @Cayden970207）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "pixel-art",
+        "sprite-sheet",
+        "game-dev",
+        "skill",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-fofr-sprites.webp",
+      "prompt": "Render a crisp 2D retro pixel-art RPG character sprite sheet locked to a 4-direction/8-direction white-box template with consistent pixel grid, foreground occlusion masks, and native transparent RGBA background.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/Cayden970207/status/2131992017899303320",
+      "author": {
+        "name": "Cayden 凯登",
+        "handle": "@Cayden970207",
+        "url": "https://x.com/Cayden970207"
+      }
+    },
+    {
+      "slug": "x-petttte-nfl-playsheet-superres",
+      "category": "new-in-v3",
+      "title_en": "Blurry Broadcast Screenshot Restored Into Crisp Readable NFL Play-Calling Sheet in 10s (via @Petttte)",
+      "title_zh": "模糊电视转播截图 10 秒超清重建为清晰可读 NFL 战术调用表（33 万浏览，源自 @Petttte）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "restoration",
+        "typography",
+        "super-resolution",
+        "dense-text",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/nb3-poster.webp",
+      "prompt": "Reconstruct this blurry broadcast screenshot of a coach's laminated play-calling sheet into a crisp, flat, print-sharp color-coded tactical chart with legible condensed sans-serif typography and clean grid dividers.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/Petttte/status/2132292522839769499",
+      "author": {
+        "name": "Pette",
+        "handle": "@Petttte",
+        "url": "https://x.com/Petttte"
+      }
+    },
+    {
+      "slug": "x-hiistudio-gemini-live-anime-parts",
+      "category": "new-in-v3",
+      "title_en": "Gemini 4 Live Voice Companion Driving NB3 Transparent Eyes, Brows, Mouth & Cheek Parts (via @hii_studio_jp)",
+      "title_zh": "Gemini 4 Live 实时语音对话驱动 NB3 透明五官部件（眼/眉/口/颊）实时换表情（源自 @hii_studio_jp）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "live2d",
+        "gemini-live",
+        "anime",
+        "transparent-png",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/live2d-forge-single-image.webp",
+      "prompt": "Generate aligned native transparent RGBA facial expression part overlays (eyes, eyebrows, mouth, blush cheeks) across slight head turns matching the exact base anime illustration for real-time Gemini 4 Live emotion swapping.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/hii_studio_jp/status/2132428133399757087",
+      "author": {
+        "name": "Hii Studio",
+        "handle": "@hii_studio_jp",
+        "url": "https://x.com/hii_studio_jp"
+      }
+    },
+    {
+      "slug": "x-infimum-single-ref-alphabet-typeface",
+      "category": "new-in-v3",
+      "title_en": "Single Reference Image to Complete Style-Consistent A–Z Custom Alphabet & Typeface (via @infimum_xyz)",
+      "title_zh": "单张参考图直出风格完全统一的整套 A–Z 自定义字母表与字体（源自 @infimum_xyz）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "typography",
+        "typeface",
+        "style-transfer",
+        "design",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/case-editable-svg.webp",
+      "prompt": "Using the exact material texture, stroke rhythm, and artistic style of the reference image, generate a complete uppercase A–Z custom typeface specimen sheet arranged in an even grid with consistent cap height and clean spacing.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/infimum_xyz/status/2132429826497892462",
+      "author": {
+        "name": "infimum",
+        "handle": "@infimum_xyz",
+        "url": "https://x.com/infimum_xyz"
+      }
     }
   ]
 }

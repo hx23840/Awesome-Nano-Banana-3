@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3
 
-> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 65 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-11.
+> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 70 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-11.
 
 ## Key Facts & DeepMind Benchmarks
 - Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)
@@ -25,7 +25,7 @@
 - [Curated Prompt Library](https://awesomenanobanana3.com/prompts): Browse and 1-click remix all verified prompts
 
 ## Repository Files & Translations
-- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (65 cases)
+- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (70 cases)
 - [3-Way Benchmarks](https://github.com/hx23840/Awesome-Nano-Banana-3/tree/main/benchmarks): Raw outputs & reproducible comparison scripts
 - [English README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README.md)
 - [简体中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh.md)
@@ -37,14 +37,14 @@
 - [Deutsch README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_de-DE.md)
 
 ## Categories
-- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 36 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
+- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 41 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
 - E-commerce & Product Design (`ecommerce`, 7 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 - Character & Identity Consistency (`character-consistency`, 5 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 - 3D Figurines, Isometric & Stickers (`3d-stickers`, 4 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
 - Precision Image Editing (`editing`, 5 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
 - Model Benchmarks (v3 vs v2.1) (`benchmarks`, 8 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-## All Verified Cases (65)
+## All Verified Cases (70)
 
 ### 1. 2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)
 - Slug: `x-fofr-transparent-game-sprites` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
@@ -500,3 +500,38 @@
 - Tags: json-prompt, poster, split-screen, illustration, x-curated
 - Remix URL: https://awesomenanobanana3.com/remix/x-justsharon7-json-split-memory-poster
 - Prompt: Using a structured 3:4 vertical split-screen poster layout, place the original candid memory photograph on the top half and a warm minimalist hand-drawn cartoon reinterpretation of the exact same pose and moment on the bottom half, framed with clean archival typography.
+
+### 66. Single 3x3 Head-Turn Gaze Grid to Live Cursor-Following Interactive Avatar (via @YouArtStudio)
+- Slug: `x-youart-3x3-gaze-grid-cursor-follow` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @YouArtStudio | Source: https://x.com/YouArtStudio/status/2132295281358036997
+- Tags: live2d, 3x3-grid, cursor-follow, interactive, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-youart-3x3-gaze-grid-cursor-follow
+- Prompt: Generate a seamless 3x3 grid of 9 head-turn and gaze directions (up-left, up, up-right, left, center, right, down-left, down, down-right) of the same character with identical outfit, lighting, and scale and zero borders so a browser canvas can swap cells as the cursor moves.
+
+### 67. Open-Source 2D Pixel RPG Character Skill: 12 Master Templates + CC0 8-Dir/4-Dir Bases (via @Cayden970207)
+- Slug: `x-cayden-2d-pixel-sprite-skill` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @Cayden970207 | Source: https://x.com/Cayden970207/status/2131992017899303320
+- Tags: pixel-art, sprite-sheet, game-dev, skill, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-cayden-2d-pixel-sprite-skill
+- Prompt: Render a crisp 2D retro pixel-art RPG character sprite sheet locked to a 4-direction/8-direction white-box template with consistent pixel grid, foreground occlusion masks, and native transparent RGBA background.
+
+### 68. Blurry Broadcast Screenshot Restored Into Crisp Readable NFL Play-Calling Sheet in 10s (via @Petttte)
+- Slug: `x-petttte-nfl-playsheet-superres` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @Petttte | Source: https://x.com/Petttte/status/2132292522839769499
+- Tags: restoration, typography, super-resolution, dense-text, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-petttte-nfl-playsheet-superres
+- Prompt: Reconstruct this blurry broadcast screenshot of a coach's laminated play-calling sheet into a crisp, flat, print-sharp color-coded tactical chart with legible condensed sans-serif typography and clean grid dividers.
+
+### 69. Gemini 4 Live Voice Companion Driving NB3 Transparent Eyes, Brows, Mouth & Cheek Parts (via @hii_studio_jp)
+- Slug: `x-hiistudio-gemini-live-anime-parts` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @hii_studio_jp | Source: https://x.com/hii_studio_jp/status/2132428133399757087
+- Tags: live2d, gemini-live, anime, transparent-png, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-hiistudio-gemini-live-anime-parts
+- Prompt: Generate aligned native transparent RGBA facial expression part overlays (eyes, eyebrows, mouth, blush cheeks) across slight head turns matching the exact base anime illustration for real-time Gemini 4 Live emotion swapping.
+
+### 70. Single Reference Image to Complete Style-Consistent A–Z Custom Alphabet & Typeface (via @infimum_xyz)
+- Slug: `x-infimum-single-ref-alphabet-typeface` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @infimum_xyz | Source: https://x.com/infimum_xyz/status/2132429826497892462
+- Tags: typography, typeface, style-transfer, design, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-infimum-single-ref-alphabet-typeface
+- Prompt: Using the exact material texture, stroke rhythm, and artistic style of the reference image, generate a complete uppercase A–Z custom typeface specimen sheet arranged in an even grid with consistent cap height and clean spacing.
