@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3
 
-> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 70 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-11.
+> Curated open-source prompt library and real post-launch showcase archive for Google's Nano Banana 3 (`gemini-nano-banana-3` / `GEMPIX 3`). Contains 75 verified community cases with original X creator attribution, reproducible 3-way benchmarks (NB 2.1 vs NB 3 vs GPT Image 2.6), and 1-click online workflows at https://awesomenanobanana3.com. Updated 2026-12-11.
 
 ## Key Facts & DeepMind Benchmarks
 - Official Model ID: `gemini-nano-banana-3` (also referenced as Nano Banana 3 / GEMPIX 3)
@@ -25,7 +25,7 @@
 - [Curated Prompt Library](https://awesomenanobanana3.com/prompts): Browse and 1-click remix all verified prompts
 
 ## Repository Files & Translations
-- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (70 cases)
+- [Structured JSON Dataset](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/data/cases.json): Machine-readable source of truth (75 cases)
 - [3-Way Benchmarks](https://github.com/hx23840/Awesome-Nano-Banana-3/tree/main/benchmarks): Raw outputs & reproducible comparison scripts
 - [English README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README.md)
 - [简体中文 README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_zh.md)
@@ -37,14 +37,14 @@
 - [Deutsch README](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/main/README_de-DE.md)
 
 ## Categories
-- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 41 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
+- New in Nano Banana 3 (8K, Layer Splitting, Editable SVG & Transparent PNG) (`new-in-v3`, 45 cases): Official Nano Banana 3 (gemini-nano-banana-3) flagship workflows: 8K upscaling, native transparent PNG cutouts, 3–6 layer decomposition, and layered editable SVG.
 - E-commerce & Product Design (`ecommerce`, 7 cases): Studio product photography, macro shots, packaging mockups, and high-converting commercial scenes.
 - Character & Identity Consistency (`character-consistency`, 5 cases): Multi-angle character turnaround sheets, wardrobe swaps, and identity-preserving scene transfers.
 - 3D Figurines, Isometric & Stickers (`3d-stickers`, 4 cases): Collectible blind-box figurines, isometric dioramas, and die-cut sticker sheets ready for social sharing.
 - Precision Image Editing (`editing`, 5 cases): Relighting, wardrobe changes, background replacement, and fine-grained local edits without breaking subject identity.
-- Model Benchmarks (v3 vs v2.1) (`benchmarks`, 8 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
+- Model Benchmarks (v3 vs v2.1) (`benchmarks`, 9 cases): Same-prompt side-by-side comparisons testing dense typography, anatomy, lighting, and fine texture fidelity.
 
-## All Verified Cases (70)
+## All Verified Cases (75)
 
 ### 1. 2D Game Sprite Sheet on Native 4-Channel Transparent PNG (via @fofrAI)
 - Slug: `x-fofr-transparent-game-sprites` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
@@ -535,3 +535,38 @@
 - Tags: typography, typeface, style-transfer, design, x-curated
 - Remix URL: https://awesomenanobanana3.com/remix/x-infimum-single-ref-alphabet-typeface
 - Prompt: Using the exact material texture, stroke rhythm, and artistic style of the reference image, generate a complete uppercase A–Z custom typeface specimen sheet arranged in an even grid with consistent cap height and clean spacing.
+
+### 71. banana3-25d-parallax v1.1: Auto-Aligned RGBA Layers + Error Detection (96.9% Fidelity, 6x Faster, via @maobao_ai)
+- Slug: `x-maobao-25d-parallax-v1-1` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @maobao_ai | Source: https://x.com/maobao_ai/status/2132770236403232828
+- Tags: 2.5d-parallax, layer-split, auto-align, skill, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-maobao-25d-parallax-v1-1
+- Prompt: Split a single character illustration into pixel-aligned transparent RGBA layers and metric depth map, run automated subject re-projection error detection (96.9% fidelity), and render a 60fps 8-second 2.5D parallax vertical video in 26 seconds.
+
+### 72. img2live2d-skill: Resumable NB3 Layer Splitting + Occluded Infill to PSD, Web Studio & VTube Studio Packs (via @dextune)
+- Slug: `x-dextune-img2live2d-skill` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @dextune | Source: https://x.com/dextune/status/2132770136927195377
+- Tags: live2d, vtube-studio, psd, skill, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-dextune-img2live2d-skill
+- Prompt: Decompose a single anime character portrait into reusable transparent Live2D parts with clean occluded-area infill, supporting resumable partial redraws and direct export to layered PSD, Web Studio, and VTube Studio model bundles.
+
+### 73. Full Pixel Battle Arena Game Built Entirely From NB3 Images (Maps, Sprites, Spells & SFX Spectrograms, via @kevin_t_ngo)
+- Slug: `x-kevinngo-pixel-arena-all-image` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @kevin_t_ngo | Source: https://x.com/kevin_t_ngo/status/2131041299927339474
+- Tags: game-dev, pixel-art, sprite-sheet, audio-spectrogram, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-kevinngo-pixel-arena-all-image
+- Prompt: Generate unified 16-bit pixel battle arena assets—top-down tilemaps, native transparent RGBA fighter sprite sheets, spell VFX strips, and time-aligned audio spectrograms—from one consistent Nano Banana 3 visual pipeline.
+
+### 74. Nano Banana 3 Transparent Layers + MotionSites 1-Prompt Cinematic Scroll Website (via @viktoroddy)
+- Slug: `x-viktoroddy-motionsites-scroll-layers` | Category: `new-in-v3` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @viktoroddy | Source: https://x.com/viktoroddy/status/2130698688486068344
+- Tags: web-design, transparent-png, parallax, claude-code, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-viktoroddy-motionsites-scroll-layers
+- Prompt: Generate coordinated foreground, midground, and background transparent RGBA hero layers in Nano Banana 3 so Claude Code and MotionSites can assemble a depth-driven cinematic scroll landing page in one pass.
+
+### 75. 180° Reverse Camera Angle Interior Room Reconstruction: NB3 vs GPT Image 2.6 (via @DailyAIObserver)
+- Slug: `x-dailyaiobserver-reverse-camera-room` | Category: `benchmarks` | Model: Nano Banana 3 (gemini-nano-banana-3)
+- Author: @DailyAIObserver | Source: https://x.com/DailyAIObserver/status/2132816225868845234
+- Tags: interior-design, spatial-logic, camera-angle, benchmark, x-curated
+- Remix URL: https://awesomenanobanana3.com/remix/x-dailyaiobserver-reverse-camera-room
+- Prompt: Reconstruct this modern living room from the exact 180-degree opposite camera angle while preserving true furniture proportions, floor wood grain continuity, window daylight direction, and realistic spatial depth.

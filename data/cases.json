@@ -1784,6 +1784,131 @@
         "handle": "@infimum_xyz",
         "url": "https://x.com/infimum_xyz"
       }
+    },
+    {
+      "slug": "x-maobao-25d-parallax-v1-1",
+      "category": "new-in-v3",
+      "title_en": "banana3-25d-parallax v1.1: Auto-Aligned RGBA Layers + Error Detection (96.9% Fidelity, 6x Faster, via @maobao_ai)",
+      "title_zh": "banana3-25d-parallax v1.1：拆层自动对齐+主体贴回+误差检测（还原度 96.9%，提速 6 倍，源自 @maobao_ai）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "2.5d-parallax",
+        "layer-split",
+        "auto-align",
+        "skill",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/demolab-parallax-scroll-skill.webp",
+      "prompt": "Split a single character illustration into pixel-aligned transparent RGBA layers and metric depth map, run automated subject re-projection error detection (96.9% fidelity), and render a 60fps 8-second 2.5D parallax vertical video in 26 seconds.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/maobao_ai/status/2132770236403232828",
+      "author": {
+        "name": "猫宝",
+        "handle": "@maobao_ai",
+        "url": "https://x.com/maobao_ai"
+      }
+    },
+    {
+      "slug": "x-dextune-img2live2d-skill",
+      "category": "new-in-v3",
+      "title_en": "img2live2d-skill: Resumable NB3 Layer Splitting + Occluded Infill to PSD, Web Studio & VTube Studio Packs (via @dextune)",
+      "title_zh": "img2live2d-skill：支持断点续跑的 NB3 拆层与遮挡补绘，输出 PSD / Web Studio / VTube Studio 模型包（源自 @dextune）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "live2d",
+        "vtube-studio",
+        "psd",
+        "skill",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-live2d-two-phase-rig.webp",
+      "prompt": "Decompose a single anime character portrait into reusable transparent Live2D parts with clean occluded-area infill, supporting resumable partial redraws and direct export to layered PSD, Web Studio, and VTube Studio model bundles.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/dextune/status/2132770136927195377",
+      "author": {
+        "name": "DEXTUNE",
+        "handle": "@dextune",
+        "url": "https://x.com/dextune"
+      }
+    },
+    {
+      "slug": "x-kevinngo-pixel-arena-all-image",
+      "category": "new-in-v3",
+      "title_en": "Full Pixel Battle Arena Game Built Entirely From NB3 Images (Maps, Sprites, Spells & SFX Spectrograms, via @kevin_t_ngo)",
+      "title_zh": "全图驱动像素战斗竞技场游戏：地图、精灵、法术甚至音效频谱全由 NB3 生成（3,200 赞，源自 @kevin_t_ngo）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "game-dev",
+        "pixel-art",
+        "sprite-sheet",
+        "audio-spectrogram",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/sprite-sheet-audio-spectrogram.webp",
+      "prompt": "Generate unified 16-bit pixel battle arena assets—top-down tilemaps, native transparent RGBA fighter sprite sheets, spell VFX strips, and time-aligned audio spectrograms—from one consistent Nano Banana 3 visual pipeline.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/kevin_t_ngo/status/2131041299927339474",
+      "author": {
+        "name": "Kevin Ngo",
+        "handle": "@kevin_t_ngo",
+        "url": "https://x.com/kevin_t_ngo"
+      }
+    },
+    {
+      "slug": "x-viktoroddy-motionsites-scroll-layers",
+      "category": "new-in-v3",
+      "title_en": "Nano Banana 3 Transparent Layers + MotionSites 1-Prompt Cinematic Scroll Website (via @viktoroddy)",
+      "title_zh": "NB3 透明图层 + Claude Code MotionSites 一条指令生成电影级滚动官网（源自 @viktoroddy）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "web-design",
+        "transparent-png",
+        "parallax",
+        "claude-code",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-genevieve-parallax.webp",
+      "prompt": "Generate coordinated foreground, midground, and background transparent RGBA hero layers in Nano Banana 3 so Claude Code and MotionSites can assemble a depth-driven cinematic scroll landing page in one pass.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/viktoroddy/status/2130698688486068344",
+      "author": {
+        "name": "Viktor Oddy",
+        "handle": "@viktoroddy",
+        "url": "https://x.com/viktoroddy"
+      }
+    },
+    {
+      "slug": "x-dailyaiobserver-reverse-camera-room",
+      "category": "benchmarks",
+      "title_en": "180° Reverse Camera Angle Interior Room Reconstruction: NB3 vs GPT Image 2.6 (via @DailyAIObserver)",
+      "title_zh": "单张室内照片反打 180° 机位重建房间空间深度：NB3 vs GPT Image 2.6 实测（源自 @DailyAIObserver）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "interior-design",
+        "spatial-logic",
+        "camera-angle",
+        "benchmark",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/nb3-lighting-edit.webp",
+      "prompt": "Reconstruct this modern living room from the exact 180-degree opposite camera angle while preserving true furniture proportions, floor wood grain continuity, window daylight direction, and realistic spatial depth.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/DailyAIObserver/status/2132816225868845234",
+      "author": {
+        "name": "Sawyer",
+        "handle": "@DailyAIObserver",
+        "url": "https://x.com/DailyAIObserver"
+      }
     }
   ]
 }
