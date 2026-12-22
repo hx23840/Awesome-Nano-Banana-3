@@ -1909,6 +1909,185 @@
         "handle": "@DailyAIObserver",
         "url": "https://x.com/DailyAIObserver"
       }
+    },
+    {
+      "slug": "x-gokayfem-glsl-product-label",
+      "category": "ecommerce",
+      "title_en": "Pixel-Accurate Video Product Labels: NB3 Depth/Normal + Muse Video 2 + SAM 3.1 + GLSL (via @gokayfem)",
+      "title_zh": "彻底解决 AI 视频产品小字乱码：NB3 空白图/深度/法线 + Muse Video 2 + SAM 3.1 + GLSL 逐帧贴图（源自 @gokayfem）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "ecommerce",
+        "glsl",
+        "depth-map",
+        "normal-map",
+        "video-pipeline",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/cylindrical-can-curvature-editing.webp",
+      "prompt": "Generate a clean unbranded product photo alongside its aligned metric depth map and surface normal map in Nano Banana 3, animate motion with Muse Video 2, mask with SAM 3.1, estimate rotation via optical flow, and wrap the crisp original label onto every frame with a GLSL shader.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/gokayfem/status/2134361626182602796",
+      "author": {
+        "name": "gokaygokay",
+        "handle": "@gokayfem",
+        "url": "https://x.com/gokayfem"
+      }
+    },
+    {
+      "slug": "x-cayden-pixel-character-craft",
+      "category": "character-consistency",
+      "title_en": "nb3-pixel-character-craft: 1,000-Star Open-Source Pixel Character & Isometric Scene Skill (via @Cayden970207)",
+      "title_zh": "nb3-pixel-character-craft：4 天破千星开源像素角色与等距像素场景 Agent Skill（源自 @Cayden970207）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "pixel-art",
+        "sprite-sheet",
+        "game-dev",
+        "agent-skill",
+        "open-source",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-gtanczyk-skeleton-rig-pixel-animation.webp",
+      "prompt": "Redraw a pixel-art game hero in Nano Banana 3 with locked virtual pixel scale, bind to a 2-bone IK walk skeleton, slice clean engine-ready sprite sheet frames, and compose isometric scenes with foreground occlusion, depth, height, and collision.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/Cayden970207/status/2133568054445429193",
+      "author": {
+        "name": "Cayden 凯登",
+        "handle": "@Cayden970207",
+        "url": "https://x.com/Cayden970207"
+      }
+    },
+    {
+      "slug": "x-dextune-live2d-25-parts",
+      "category": "new-in-v3",
+      "title_en": "nano-banana-3-live2d-rig: 25 Transparent RGBA Parts + WebGL2 Depth Parallax & 2.5D Exploded View (via @dextune)",
+      "title_zh": "nano-banana-3-live2d-rig：25 个透明 RGBA 部件 + WebGL2 深度视差与 2.5D 爆炸视图（源自 @dextune）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "live2d",
+        "transparent-png",
+        "webgl2",
+        "vtuber",
+        "spring-physics",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/live2d-47-part-rig-decomposition.webp",
+      "prompt": "Decompose an anime character portrait into 25 transparent RGBA Live2D parts in Nano Banana 3 and drive real-time WebGL2 head rotation, eye/brow/mouth depth parallax, hair/ear/tail spring physics, and a 2.5D exploded layer inspector.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/dextune/status/2135103009566912939",
+      "author": {
+        "name": "DEXTUNE",
+        "handle": "@dextune",
+        "url": "https://x.com/dextune"
+      }
+    },
+    {
+      "slug": "x-craftcapitallab-3d-apose-symmetry",
+      "category": "character-consistency",
+      "title_en": "3D Modeling Reference A-Pose & Facial Symmetry Cleanup in Nano Banana 3 (via @craftcapitallab)",
+      "title_zh": "3D 角色建模参考图 A-Pose 姿势修正与脸部左右对称化精修（源自 @craftcapitallab）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "3d-modeling",
+        "a-pose",
+        "character-sheet",
+        "symmetry",
+        "editing",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/four-view-turnaround-tripo-3d.webp",
+      "prompt": "Refine this A-pose character reference sheet for 3D modeling: straighten inward-angled thighs into neutral stance, enforce strict left-right facial symmetry, and slim down the high collar while preserving exact costume details and art style.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/craftcapitallab/status/2135014779244925155",
+      "author": {
+        "name": "ててつろう",
+        "handle": "@craftcapitallab",
+        "url": "https://x.com/craftcapitallab"
+      }
+    },
+    {
+      "slug": "x-fofr-hidden-word-illusion",
+      "category": "editing",
+      "title_en": "Hidden-Word Optical Illusion Photography in Nano Banana 3 (via @fofrAI)",
+      "title_zh": "隐藏单词视觉错觉摄影：发现前看不出、发现后再也无法视而不见（源自 @fofrAI）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "optical-illusion",
+        "typography",
+        "creative-prompt",
+        "photography",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/x-fofrai-qr-underground-ad.webp",
+      "prompt": "Make a realistic photograph with a hidden word naturally embedded so that it is hard to spot at first glance, yet impossible to unsee once discovered. Spell the word using natural subjects arranged organically across the scene.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/fofrAI/status/2135004822864892292",
+      "author": {
+        "name": "fofr",
+        "handle": "@fofrAI",
+        "url": "https://x.com/fofrAI"
+      }
+    },
+    {
+      "slug": "x-vamsibatchuk-on-loan-museum",
+      "category": "editing",
+      "title_en": "On Loan: Famous Painting Object Leaves Its Frame & Takes a Day Job (via @vamsibatchuk)",
+      "title_zh": "《借出》概念系列：名画里的物体走出画框留下空白轮廓并在旁边打工（源自 @vamsibatchuk）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "concept-art",
+        "surrealism",
+        "museum",
+        "storytelling",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/nb3-lighting-edit.webp",
+      "prompt": "Create a gallery photograph from the On Loan series: a single iconic object has stepped out of a famous framed oil painting—leaving behind a clean blank canvas silhouette inside the frame—and is working an ordinary everyday job right beside the gallery wall.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/vamsibatchuk/status/2135041453206524076",
+      "author": {
+        "name": "Vamsi Batchu",
+        "handle": "@vamsibatchuk",
+        "url": "https://x.com/vamsibatchuk"
+      }
+    },
+    {
+      "slug": "x-vamsibatchuk-household-animals",
+      "category": "3d-stickers",
+      "title_en": "15 Animal Portraits Composed Purely from Unmodified Household Objects (via @vamsibatchuk)",
+      "title_zh": "不塑形不画眼：纯靠未经改造的日常家居物品摆拍 15 幅动物肖像（源自 @vamsibatchuk）",
+      "model": "Nano Banana 3 (gemini-nano-banana-3)",
+      "tags": [
+        "still-life",
+        "creative-direction",
+        "spatial-logic",
+        "minimalism",
+        "x-curated"
+      ],
+      "featured": false,
+      "inputImage": null,
+      "outputImage": "assets/previews/nb3-3d-figurine.webp",
+      "prompt": "Create an overhead studio still-life portrait of a penguin composed exclusively from unmodified everyday household objects—no reshaped parts, no drawn eyes, purely clever placement, scale, and lighting.",
+      "curatedFrom": "x",
+      "sourceUrl": "https://x.com/vamsibatchuk/status/2135156323142550011",
+      "author": {
+        "name": "Vamsi Batchu",
+        "handle": "@vamsibatchuk",
+        "url": "https://x.com/vamsibatchuk"
+      }
     }
   ]
 }
